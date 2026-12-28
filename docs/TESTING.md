@@ -1,6 +1,6 @@
 # Verification and evidence
 
-Thirty implemented and verified live, fixed target240. Hosted strict TypeScript, actual native browser and Pages gates passed through Folios A–E. Independent direct byte-wide HTTP/404 checks remain separately deferred.
+Thirty-six implemented, thirty previously verified live, fixed target240. Hosted strict TypeScript, actual native browser and Pages gates passed through Folios A–E; Folio F pending verification. Independent direct byte-wide HTTP/404 checks remain separately deferred.
 
 ## Local gates
 
@@ -83,3 +83,9 @@ At exact repaired Folio E source `40d22bfcfbf56c9bc6d3e466609f68199d5a6c01`, [Pa
 Stitch Legend Cascade initially showed ochre/Cell, form tones [indigo,null,ochre] selected2. Clear produced indigo/Collection, [indigo,null,null] selected2. Choosing Panel Linen and then Cell produced linen/Panel, [indigo,linen,null] selected2. Choosing root returned indigo/Collection selected0, actual Inherit option and Clear disabled, native form valid. Window Census Ribbon initial 2/4, max3@3. Start End set start8, count2/4. Width End12 clamped start0, count6/12, max6@1 with canonical native form. Reset restored width4/start0, count2/4.
 
 All four actual open security alert lists were empty. The evidence-only revision sets the static and dynamic gallery count to 30 verified live / fixed target240 with the exact gallery.js content version and existing hosted dynamic-label regressions. Independent direct byte-wide HTTP and exact custom404 checks remain deferred due host access boundary; no result is asserted. No release, public registry or licensing grant.
+
+## Folio E final verification; Folio F local gates
+
+Exact final E evidence source `d3e9d18233f2e15faccd545e897efe481e391076` passed [native/Pages](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52406422073) and [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52406422050). Actual normal public reload settled at 30 verified live / 240 fixed target · source preview, 30/30 entries; About30, website, 16 topics, Discussions and auto-delete verified. Only main, no open PRs or issues. Independent wide direct HTTP byte and exact custom404 checks remain deferred due host access boundary; no result asserted.
+
+Folio F candidate adds six original native instruments, 36 implemented/30 previously verified live, fixed target240. All 330 protected earlier component/source/art/demos/types/guide/provenance paths remain exact. 37 intended canonical routes. The actual local source-model oracle covers 108,926 independent F state combinations. Native browser/strict TypeScript and Pages/CodeQL verification for these six is pending. The preview has no distribution, license or registry claim. [F models](../tests/model-f.mjs), [F native browser](../tests/browser-f.mjs), [F strict declarations](../tests/types-f.ts). Exact content-hash gallery URL and native settled dynamic regressions retained. Explicit numeric option values and direct native option disabled semantics from earlier fixtures preserved. Actual per-control state/physical geometry/rejection/rollback checks are not replaced with local-only evidence.
