@@ -1,0 +1,5 @@
+# Contributing to a source preview
+
+No general reuse or contribution license is granted. Discuss intended contribution rights and scope with the owner before submitting material. New controls must represent actual distinct native behavior, not recolored variants or placeholder counts. Use one self-contained original runtime, explicit native property/form/event contract, independent state, disabled and reset semantics, typed declarations, responsive demo and real verification. Original art requires exact prompt and decoded crop provenance. Exclude copied assets, external audio and high-risk or sensitive use.
+
+Run `npm run check` and `python provenance/folio-a/check-crops.py`. Use an existing authorized Chrome executable for actual interaction verification; no installer in workflows. Include exact revisions and evidence without asserting unrun tests. Preserve existing source paths and license boundary; do not create an artificial PR/issue or merge unreviewed changes. See [architecture](docs/ARCHITECTURE.md), [testing](docs/TESTING.md), [accessibility](docs/ACCESSIBILITY.md).
