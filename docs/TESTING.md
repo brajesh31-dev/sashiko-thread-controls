@@ -1,6 +1,6 @@
 # Verification and evidence
 
-Eighteen implemented and verified live, fixed target240. Hosted strict TypeScript, actual native browser and Pages gates passed through Folios A–C; independent direct byte-wide HTTP/404 checks remain separately deferred.
+Twenty-four implemented, eighteen previously verified live, fixed target240. Hosted strict TypeScript, actual native browser and Pages gates passed through Folios A–C; Folio D pending verification. Independent direct byte-wide HTTP/404 checks remain separately deferred.
 
 ## Local gates
 
@@ -55,3 +55,9 @@ At exact repaired Folio C source `4afd16e33800deac5bdf2ced783cec8c4c877d2b`, [Pa
 Independent live browser interaction: Chart Reading Shuttle default ordinal index5, serpentine, displayed row2/column3/B; straight traversal displayed row2/column2/A with unchanged index5; serpentine restored B. Next selected index6, displayed row2/column2/A; native reset restored index5/B. Darning Patch Planner began 0/7 repaired, 0 overlap. Place at row0/column0 produced 3/7, duplicate Place disabled. Select displayed row2/column2 (actual values1,1), Place produced 6/7, 1 overlapping cell; Cell6 showed two coverings, committed anchors [{row:0,col:0},{row:1,col:1}], duplicate Place disabled. Remove returned 3/7, 0 overlap; native reset restored 0, empty anchors and draft0,0.
 
 All four actual open security alert lists were empty, only main remained, no open PRs/issues, 16 topics, website, Discussions and auto-delete confirmed. The status-only evidence revision changes the static and dynamic gallery label to 18 verified live / fixed target240 and uses the exact gallery.js SHA-256 short content version, with a hosted dynamic-label regression. Independent direct byte-wide HTTP and exact custom404 evidence remain deferred due host access boundary; no result is asserted. This is a source preview, with no licensing grant, public registry or release claim.
+
+## Folio C final verification; Folio D local gates
+
+Exact final C evidence source `2290ef77e82920a72e97b0f857369c9506efa41c` passed [native/Pages](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52393563606) and [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52393563638). Actual public reload settled at 18 verified live / 240 fixed target · source preview, 18/18 entries; About18, website, 16 topics, Discussions and auto-delete confirmed. Independent wide direct HTTP byte and exact custom404 verification deferred due host access boundary; no result asserted.
+
+Folio D candidate adds six original native instruments, 24 implemented/18 previously verified live, fixed target240. All 192 protected earlier component/source/art/demos/types/guide/provenance paths remain exact. 25 intended canonical routes. The actual local source-model oracle covers 10,851 independent D state combinations. Native browser/strict TypeScript and Pages/CodeQL verification for these six is pending. The preview has no distribution, license or registry claim. [D model](../tests/model-d.mjs), [D native browser](../tests/browser-d.mjs), [D strict declarations](../tests/types-d.ts). The exact content-hash gallery URL and native settled dynamic label regression are retained. Numeric select tests use explicit option values; no weakening of C unique overlap assertions.
