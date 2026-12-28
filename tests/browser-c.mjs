@@ -1,0 +1,56 @@
+import assert from 'node:assert/strict';
+import {createServer} from 'node:http';
+import {readFile} from 'node:fs/promises';
+import {resolve,relative,extname} from 'node:path';
+import {createRequire} from 'node:module';
+import {ITEMS_C} from '../catalog-c.js';
+const {chromium}=createRequire(import.meta.url)('playwright');
+const root=resolve('.'),types={'.html':'text/html','.js':'text/javascript','.css':'text/css','.webp':'image/webp'};
+const server=createServer(async(req,res)=>{try{const raw=new URL(req.url,'http://localhost').pathname,p=resolve(root,'.'+raw+(raw.endsWith('/')?'index.html':''));if(relative(root,p).startsWith('..')){res.writeHead(403);res.end();return}const bytes=await readFile(p);res.writeHead(200,{'Content-Type':types[extname(p)]||'application/octet-stream'});res.end(bytes)}catch{res.writeHead(404);res.end()}});
+await new Promise(r=>server.listen(0,'127.0.0.1',r));
+const url='http://127.0.0.1:'+server.address().port,width=Number(process.env.SASHIKO_WIDTH||930),motion=process.env.SASHIKO_MOTION||'no-preference';let browser;const passed=[];
+try{
+ const executablePath=process.env.CHROMIUM_PATH;if(!executablePath)throw Error('Existing authorized Chrome executable required; no installer.');
+ browser=await chromium.launch({headless:true,executablePath});
+ const context=await browser.newContext({viewport:{width,height:900},reducedMotion:motion,hasTouch:width<=390}),page=await context.newPage(),errors=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ await page.goto(url+'/');await page.waitForFunction(()=>document.querySelector('#count').textContent==='18 / 18 controls');await page.locator('#search').fill('chart reading shuttle');await page.waitForFunction(()=>document.querySelector('#count').textContent==='1 / 18 controls');await page.locator('#search').fill('');await page.waitForFunction(()=>document.querySelector('#count').textContent==='18 / 18 controls');assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+ for(const item of ITEMS_C){
+  await page.goto(url+'/demos/'+item.slug+'/');const initialElement=page.locator(item.slug);await initialElement.waitFor();assert.equal(await initialElement.count(),1);await initialElement.evaluate(x=>x.id='primary-control');const e=page.locator('#primary-control');assert.equal(await e.count(),1);
+  const val=()=>e.evaluate(x=>x.value),form=()=>page.locator('form').evaluate(f=>new FormData(f).get('sample')),valid=()=>page.locator('form').evaluate(f=>f.checkValidity()),set=v=>e.evaluate((x,v)=>{x.value=v},v),expect=async v=>assert.deepEqual(await val(),v);
+  const initial=await val();await e.evaluate((x,tag)=>{let f=document.createElement('fieldset');f.id='companion-field';let c=document.createElement(tag);c.id='companion';f.append(c);x.parentNode.append(f)},item.slug);const companion=page.locator('#companion');assert.equal(await page.locator(item.slug).count(),2);assert.equal(await e.count(),1);assert.equal(await companion.count(),1);assert.deepEqual(await companion.evaluate(x=>x.value),initial);await page.locator('#companion-field').evaluate(x=>x.disabled=true);assert.equal(await companion.evaluate(x=>[...x.shadowRoot.querySelectorAll('button,input,select,textarea')].every(y=>y.disabled)),true);assert.equal(await e.evaluate((x,tag)=>typeof x.matches==='function'&&x.matches(tag)&&!x.matches('div'),item.slug),true);
+  await e.evaluate(x=>{x.addEventListener('input',()=>x.dataset.inputs=String(1+Number(x.dataset.inputs||0)));x.addEventListener('change',()=>x.dataset.changes=String(1+Number(x.dataset.changes||0)))});
+
+
+  assert.deepEqual(JSON.parse(await form()),initial);
+
+  assert.deepEqual(JSON.parse(await form()),initial);
+
+  assert.deepEqual(JSON.parse(await form()),initial);
+
+  assert.deepEqual(JSON.parse(await form()),initial);
+
+  assert.deepEqual(JSON.parse(await form()),initial);
+  switch(item.slug){
+   case 'sashiko-chart-reading-shuttle':{
+    assert.deepEqual(await e.evaluate(x=>x.coordinate),{row:1,col:2,symbol:'B'});await e.locator('select').selectOption('straight');assert.deepEqual(await e.evaluate(x=>x.coordinate),{row:1,col:1,symbol:'A'});await e.locator('select').selectOption('serpentine');await e.locator('.c7').press('Enter');await expect({mode:'serpentine',index:4});assert.deepEqual(await e.evaluate(x=>x.coordinate),{row:1,col:3,symbol:'B'});await e.locator('.next').click();assert.equal(await e.locator('.c6').getAttribute('aria-pressed'),'true');await page.waitForFunction(()=>{const r=document.querySelector('#primary-control').shadowRoot,a=r.querySelector('.shuttle').getBoundingClientRect(),b=r.querySelector('.c6').getBoundingClientRect();return Math.abs(a.left+a.width/2-b.left-b.width/2)<3&&a.top+a.height/2>=b.top&&a.top+a.height/2<=b.bottom});await e.locator('input').press('End');assert.equal(await e.locator('.next').isDisabled(),true);assert.deepEqual(await e.evaluate(x=>x.coordinate),{row:3,col:0,symbol:'B'});break}
+   case 'sashiko-darning-patch-planner':{
+    assert.equal(await e.evaluate(x=>x.repairedCount),0);await e.locator('.place').press('Enter');assert.deepEqual((await val()).anchors,[{row:0,col:0}]);assert.equal(await e.evaluate(x=>x.repairedCount),3);await e.locator('.row').selectOption('1');await e.locator('.col').selectOption('1');await e.locator('.place').click();assert.equal(await e.evaluate(x=>x.overlapCount),1);assert.equal(await e.evaluate(x=>x.repairedCount),6);assert.equal(await e.locator('.c5').getAttribute('data-count'),'2');assert.equal(await e.locator('.patch:visible').count(),2);const patchGeometry=await e.evaluate(x=>{const r=x.shadowRoot,f=r.querySelector('.field').getBoundingClientRect(),a=r.querySelector('.p0').getBoundingClientRect(),b=r.querySelector('.p1').getBoundingClientRect();return {widthA:a.width/f.width,widthB:b.width/f.width,dx:(b.left-a.left)/f.width,dy:(b.top-a.top)/f.height,overlap:(Math.min(a.right,b.right)-Math.max(a.left,b.left))*(Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top))/(f.width*f.height)}});assert.ok(Math.abs(patchGeometry.widthA-.5)<.015&&Math.abs(patchGeometry.widthB-.5)<.015&&Math.abs(patchGeometry.dx-.25)<.015&&Math.abs(patchGeometry.dy-.25)<.015&&Math.abs(patchGeometry.overlap-.0625)<.015);await e.locator('.remove').click();assert.equal(await e.evaluate(x=>x.overlapCount),0);assert.equal(await e.evaluate(x=>x.repairedCount),3);await e.locator('.remove').click();assert.equal(await e.locator('.remove').isDisabled(),true);break}
+   case 'sashiko-motif-legend-key':{
+    assert.deepEqual(await e.evaluate(x=>x.glyphCounts),{dash:5,cross:4,dot:3});await e.locator('.A').selectOption('dot');assert.deepEqual(await e.evaluate(x=>x.glyphCounts),{dash:0,cross:4,dot:8});assert.equal(await e.locator('.c0').textContent(),'●');assert.equal(await e.locator('.c1').textContent(),'+');await e.locator('.B').selectOption('dot');assert.deepEqual(await e.evaluate(x=>x.glyphCounts),{dash:0,cross:0,dot:12});assert.equal(await e.locator('.glyph[data-selected=true]').count(),4);break}
+   case 'sashiko-selvedge-sampling-rail':{
+    assert.deepEqual(await e.evaluate(x=>x.sampledIndices),[1,4,7,10]);await e.locator('.next').press('Enter');assert.equal(await e.evaluate(x=>x.selectedIndex),4);assert.equal(await e.locator('.s4').getAttribute('data-current'),'true');await e.locator('.step').press('End');await e.locator('.offset').press('End');assert.deepEqual(await e.evaluate(x=>x.sampledIndices),[5,11]);await e.locator('.next').click();assert.equal(await e.evaluate(x=>x.selectedIndex),11);await page.waitForFunction(()=>{let r=document.querySelector('#primary-control').shadowRoot,a=r.querySelector('.pin').getBoundingClientRect(),b=r.querySelector('.s11').getBoundingClientRect();return Math.abs(a.left+a.width/2-b.left-b.width/2)<3});assert.equal(await e.locator('.next').isDisabled(),true);break}
+   case 'sashiko-nested-stitch-expansion-card':{
+    assert.equal(await e.evaluate(x=>x.expanded.join('')),'ABABCABABC');assert.equal(await e.locator('.token:visible').count(),10);await e.locator('.first').press('End');await e.locator('.second').press('End');await e.locator('.outer').press('End');assert.equal(await e.locator('.token:visible').count(),27);assert.equal(await e.evaluate(x=>x.expanded.join('')),'ABABABCCCABABABCCCABABABCCC');assert.equal(await e.evaluate(x=>x.blockLength),9);await e.locator('.outer').press('Home');assert.equal(await e.locator('.token:visible').count(),9);break}
+   case 'sashiko-colorwork-float-inspector':{
+    assert.deepEqual(await e.evaluate(x=>x.runs),[{tone:false,start:0,end:1,length:2},{tone:true,start:2,end:4,length:3},{tone:false,start:5,end:5,length:1}]);assert.equal(await e.evaluate(x=>x.longestRun),3);assert.equal(await e.locator('.chart button[data-longest=true]').count(),3);const target=e.locator('.c1');await target.scrollIntoViewIfNeeded();let b=await target.boundingBox();if(width<=390)await page.touchscreen.tap(b.x+b.width/2,b.y+b.height/2);else await page.mouse.click(b.x+b.width/2,b.y+b.height/2);assert.equal(await e.evaluate(x=>x.longestRun),4);assert.equal(await e.locator('.chart button[data-longest=true]').count(),4);await page.waitForFunction(()=>{let e=document.querySelector('#primary-control'),r=e.shadowRoot,m=r.querySelector('.mark').getBoundingClientRect(),c=r.querySelector('.c'+e.lineCells[e.longestTies[0].start]).getBoundingClientRect();return Math.abs(m.left+m.width/2-c.left-c.width/2)<4&&m.top+m.height/2>=c.top-3&&m.top+m.height/2<c.bottom});await e.locator('.threshold').press('End');assert.equal(await e.evaluate(x=>x.flaggedRuns.length),0);
+    await e.locator('select').selectOption('column');await e.locator('.line').press('End');assert.deepEqual(await e.evaluate(x=>x.lineCells),[5,11,17,23]);await e.locator('.c23').press('Space');assert.equal((await val()).cells[23],true);assert.equal(await e.locator('.c23').getAttribute('aria-pressed'),'true');await page.waitForFunction(()=>{let e=document.querySelector('#primary-control'),r=e.shadowRoot,m=r.querySelector('.mark'),a=m.getBoundingClientRect(),c=r.querySelector('.c'+e.lineCells[e.longestTies[0].start]).getBoundingClientRect(),t=new DOMMatrix(getComputedStyle(m).transform);return Math.abs(a.top+a.height/2-c.top-c.height/2)<4&&Math.abs(t.b-1)<.03});break}
+  }
+  assert.deepEqual(JSON.parse(await form()),await val());assert.deepEqual(await companion.evaluate(x=>x.value),initial);assert.ok(await e.evaluate(x=>Number(x.dataset.inputs||0)+Number(x.dataset.changes||0)>0));assert.equal(await e.evaluate(x=>x.matches(x.tagName)),true);
+  await page.locator('form').evaluate(f=>f.reset());await expect(initial);assert.deepEqual(await companion.evaluate(x=>x.value),initial);assert.equal(await page.locator(item.slug).count(),2);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+  if(motion==='reduce')assert.equal(await e.evaluate(x=>[...x.shadowRoot.querySelectorAll('*')].every(n=>getComputedStyle(n).transitionDuration.split(',').every(v=>parseFloat(v)===0)&&getComputedStyle(n).animationDuration.split(',').every(v=>parseFloat(v)===0))),true);
+  assert.deepEqual(errors,[]);passed.push(item.slug);
+ }
+ console.log('Sashiko Folio C actual native gate',width,motion,passed);
+ await context.close();
+}finally{if(browser)await browser.close();await new Promise(r=>server.close(r))}
