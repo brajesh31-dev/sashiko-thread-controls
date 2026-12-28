@@ -25,7 +25,14 @@ All exact controls use `value` as an object. With an element named "sample" insi
 | sashiko-nested-stitch-expansion-card | first, second, outer | blockLength, expanded |
 | sashiko-colorwork-float-inspector | cells, axis, line, threshold | lineCells, runs, longestRun, longestTies, flaggedRuns, toggleCell |
 
-Each property range/reset and exact algorithm is documented in [Folio A](FOLIO-A.md), [Folio B](FOLIO-B.md), [Folio C](FOLIO-C.md) and each component guide. For TypeScript use the matching type-only declaration in the private development source. Native Element.matches stays intact; no shadow property collision.
+| sashiko-corner-stitch-register | horizontal, vertical, index | perimeterPoints, selectedPoint |
+| sashiko-patch-edge-match-tray | turns, selected | edgeSignatures, seams, matchCount |
+| sashiko-block-majority-proof | cells, tie, block | blocks, outputGrid, tieCount |
+| sashiko-parity-chart-proof | cells | rowParity, columnParity, oddRows, oddColumns, candidate, toggleCell |
+| sashiko-motif-period-finder | cells | period, repeats, groups, toggleCell |
+| sashiko-defect-region-inspector | cells, selected | regions, largestSize, largestTies, selectedRegion, toggleCell |
+
+Each property range/reset and exact algorithm is documented in [Folio A](FOLIO-A.md), [Folio B](FOLIO-B.md), [Folio C](FOLIO-C.md), [Folio D](FOLIO-D.md) and each component guide. For TypeScript use the matching type-only declaration in the private development source. Native Element.matches stays intact; no shadow property collision.
 
 No control executes a supplied string, submits a real form, or accesses remote services. Derived state arrays are defensive snapshots or newly computed arrays. A user-visible output may be rounded while canonical numeric values remain exact. The host should keep its own authoritative data model, form action and accessibility labels consistent with its application.
 
