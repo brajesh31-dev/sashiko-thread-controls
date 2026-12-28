@@ -1,6 +1,6 @@
 # Verification and evidence
 
-Six verified live controls, fixed target240. Actual hosted and interactive browser verification passed; independent direct byte-wide HTTP/404 checks are separately deferred.
+Twelve implemented, six Folio A controls verified live, fixed target240. Six additional Folio B controls await hosted strict TypeScript and actual browser/Pages verification. Prior A hosted and interactive browser verification passed; independent direct byte-wide HTTP/404 checks remain separately deferred.
 
 ## Local gates
 
@@ -24,3 +24,12 @@ Initial exact source `b2a7569d0635fe3f994ef01d00ffebd6e386ddb1` [hosted native r
 ## Actual repaired source hosted verification
 
 At exact repaired source revision `9ef663de3923ca094d82552c375f3eaa9033728a`, [Pages and native verification](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52372805648) passed static checks, strict TypeScript and all six actual Chrome viewport/motion jobs (930/390/320 CSS pixels × normal/reduced motion), including the repaired native HTMLElement.append/appendEyelet contract and official Pages deployment. [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52372805651) passed. The [live interactive gallery](https://brajesh31-dev.github.io/sashiko-thread-controls/) and deployed demos were independently opened in the actual browser. Running Stitch Seam default length8/gap5 displayed64 covered; keyboard End length15/gap5 displayed75; gap Home length15/gap2 displayed90 with actual native form `{length:15,gap:2}`; reset restored length8/gap5 and64. Embroidery Hoop Path default [0,2,4] displayed3 points/87.7; Eyelet6 append gave [0,2,4,5], 4 points/111.5; Close set true and168.8; Undo reopened with closed false and111.5; reset restored3 points/87.7. Four actual security alert lists were empty; main only, no open PRs or issues, 16 topics, Discussions, website and auto-delete setting confirmed. Six distinct controls are implemented and verified live, fixed target240. Independent byte-wide direct HTTP verification of all routes and exact custom404 is deferred due the environment's host access boundary; no exact HTTP byte/404 result is asserted. Actual hosted execution and independently observed interactive browser behavior are separate evidence. This is a verified source preview, not license, release or registry availability.
+
+## Folio B local verification
+
+All original A mechanism files, art, type declarations, demos and dedicated guides remain exact. [Folio B](FOLIO-B.md) contains six additional native contracts. [Source-model oracle](../tests/model-b.mjs) checks 1,564 actual isolated state combinations, [strict type fixture](../tests/types-b.ts) checks actual declared APIs and inherited native append/matches, and [native browser fixture](../tests/browser-b.mjs) requires actual mobile touch/keyboard, SVG geometry, reversible model state, form values, disabled companion/reset and reduced motion. Full local static and both model gates passed; B hosted execution pending.
+
+
+## Folio A final metadata verification and Folio B boundary
+
+Exact final A source `c80516ff83222f1d8cc5087d5470bd3497c3fadf` passed [native/Pages](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52377815526) and [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52377815385). Actual live gallery and About displayed six/240; website, 16 topics, Discussions and auto-delete confirmed. Initial live native interactions and zero open alert lists were previously observed. Independent direct byte-wide HTTP verification remains deferred due environment access boundary, no bypass or exact byte/404 claim. Folio B brings the local source count to12, six previously verified live until actual hosted verification.
