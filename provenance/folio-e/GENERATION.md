@@ -1,0 +1,3 @@
+# Original atlas and runtime provenance
+
+Two original fictional workshop PNGs, each actual 1536×1024 RGBA. Atlas A alpha-zero 430,547; Atlas B alpha-zero 850,285; both alpha range 0–254. Center of the hollow frame and ring transparent. Fifteen independent exact lossless RGBA crop files, eight optimized moving-layer derivatives; hollow frame retains full crop resolution to support width stretching. The original inputs and exact crop rectangles remain immutable. No existing artwork, external assets, protected material, sound, or actual textile artifacts. Prompts are stored in prompts.json. No browser-rendered quality claim until actual hosted verification.
