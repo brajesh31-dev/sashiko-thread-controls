@@ -22,3 +22,7 @@ Standalone runtimes reduced 18.1–36.4%; all original full-resolution source ma
 ## Folio B local runtime sizing
 
 The second folio uses two new independently generated original RGBA sources and twelve exact crop files, separate from A. Five oversized moving assets use separately tracked lossless LANCZOS runtime derivatives. Original art remains unchanged and rendered stage width stays bounded450. See [B original crop lineage](../provenance/folio-b/lineage.json), [B runtime measurements](../provenance/folio-b/runtime-lineage.json). At conservative DPR2 rectangles dark/light composite PSNR 48.041–53.49 dB, minimum alpha threshold IoU approximately0.99902, maximum alpha MAE approximately0.2759/255. This is offline measured evidence; actual B hosted Chrome checks and independently observed live browser interactions passed; those are separate from the offline numerical comparison.
+
+## Folio C local runtime sizing
+
+Two new original generated RGBA PNG sources (406,236 and 1,003,202 fully transparent pixels), twelve exact independent crops, and six separately tracked lossless moving-layer DPR2 derivatives. Prior A/B artworks remain exact. [C original lineage](../provenance/folio-c/lineage.json), [C measured derivatives](../provenance/folio-c/runtime-lineage.json): conservative DPR2 dark/light composite PSNR45.878–51.799dB, minimum alpha IoU approximately0.99754, maximum alpha MAE approximately0.4618/255. Actual hosted C visual checks pending.
