@@ -1,6 +1,6 @@
 # Folio C — six original native contracts
 
-Preparation only. Six additional distinct controls; integration and hosted verification pending. Fixed target240.
+Verified live source preview. Six additional distinct controls bring Folios A–C to eighteen verified live, fixed target240.
 
 ## [Chart Reading Shuttle](../controls/sashiko-chart-reading-shuttle/README.md)
 
@@ -39,3 +39,11 @@ Fixed initial 4×6 boolean chart, editable toggles of true linen/false indigo. A
 Native editable chart buttons, axis select and line/threshold ranges update actual selected line, longest first run and flags; floating original marker aligns to the earliest longest run, orientation changes for column. Text readout gives longest/ties/flags and pressed/accessibility labels represent tone. No actual weaving guidance or real-world material claims.
 
 See [source-model oracle](../tests/model-c.mjs), [native browser fixture](../tests/browser-c.mjs) and [original lineage](../provenance/folio-c/lineage.json).
+
+## Hosted and independent live evidence
+
+At exact repaired Folio C source `4afd16e33800deac5bdf2ced783cec8c4c877d2b`, [Pages and native verification](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52392370359) passed static checks, strict TypeScript, six actual Chrome viewport/motion jobs (930/390/320 CSS pixels × normal/reduced motion) and official deployment. [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52392370279) passed. The actual public gallery displayed all 18/18 entries.
+
+Independent live browser interaction: Chart Reading Shuttle default ordinal index5, serpentine, displayed row2/column3/B; straight traversal displayed row2/column2/A with unchanged index5; serpentine restored B. Next selected index6, displayed row2/column2/A; native reset restored index5/B. Darning Patch Planner began 0/7 repaired, 0 overlap. Place at row0/column0 produced 3/7, duplicate Place disabled. Select displayed row2/column2 (actual values1,1), Place produced 6/7, 1 overlapping cell; Cell6 showed two coverings, committed anchors [{row:0,col:0},{row:1,col:1}], duplicate Place disabled. Remove returned 3/7, 0 overlap; native reset restored 0, empty anchors and draft0,0.
+
+All four actual open security alert lists were empty, only main remained, no open PRs/issues, 16 topics, website, Discussions and auto-delete confirmed. The status-only evidence revision changes the static and dynamic gallery label to 18 verified live / fixed target240 and uses the exact gallery.js SHA-256 short content version, with a hosted dynamic-label regression. Independent direct byte-wide HTTP and exact custom404 evidence remain deferred due host access boundary; no result is asserted. This is a source preview, with no licensing grant, public registry or release claim.
