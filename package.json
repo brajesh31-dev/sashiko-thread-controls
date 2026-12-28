@@ -1,0 +1,43 @@
+{
+  "name": "sashiko-thread-controls",
+  "version": "0.0.0-preview",
+  "type": "module",
+  "private": true,
+  "license": "UNLICENSED",
+  "description": "Original fictional textile UI controls, source preview, 240 fixed target",
+  "exports": {
+    "./sashiko-running-stitch-seam": {
+      "types": "./controls/sashiko-running-stitch-seam/index.d.ts",
+      "default": "./controls/sashiko-running-stitch-seam/index.js"
+    },
+    "./sashiko-pleat-fold-rack": {
+      "types": "./controls/sashiko-pleat-fold-rack/index.d.ts",
+      "default": "./controls/sashiko-pleat-fold-rack/index.js"
+    },
+    "./sashiko-weave-interlacer": {
+      "types": "./controls/sashiko-weave-interlacer/index.d.ts",
+      "default": "./controls/sashiko-weave-interlacer/index.js"
+    },
+    "./sashiko-button-spacing-placket": {
+      "types": "./controls/sashiko-button-spacing-placket/index.d.ts",
+      "default": "./controls/sashiko-button-spacing-placket/index.js"
+    },
+    "./sashiko-embroidery-hoop-path": {
+      "types": "./controls/sashiko-embroidery-hoop-path/index.d.ts",
+      "default": "./controls/sashiko-embroidery-hoop-path/index.js"
+    },
+    "./sashiko-spool-winder": {
+      "types": "./controls/sashiko-spool-winder/index.d.ts",
+      "default": "./controls/sashiko-spool-winder/index.js"
+    }
+  },
+  "scripts": {
+    "check": "node tests/check-a.mjs && node tests/model-a.mjs",
+    "test": "node tests/browser-a.mjs",
+    "typecheck": "tsc --noEmit -p tests/tsconfig-a.json"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1",
+    "typescript": "5.9.3"
+  }
+}
