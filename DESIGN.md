@@ -15,3 +15,7 @@ At each width 930/390/320, inspect shadow DOM geometry, actual moving piece regi
 ## Folio B physical registration
 
 The lower linen raster strip shifts with actual motif phase and vector repeat; the upper original linen strip remains fixed. The independent ring follows the selected stepped rectangular hem inset. Thread colors are proportional ordered segments, and the separate guide marks their exact active midpoint. Two original indigo strip layers move against actual fixed notches; the four separately oriented brass corner pieces follow real inset geometry. Two actual periodic strand paths and crossing markers follow signed phase, with a detached original rotary index. These are local fictional mathematical states, not real garment fabrication or traditional craft instructions.
+
+## Folio C physical mechanisms
+
+The chart shuttle moves to the actual traversed cell rather than illustrating a static chart. Distinct original overlapping patches represent actual placement transactions and coverage counts remain readable. The legend tab follows the selected source symbol while visual glyph mapping changes without mutating identities. The sampling pin tracks actual selected sampled slot; original individual token tiles represent each literal expanded symbol; run inspector marker follows the earliest actual longest row/column run, with real tie/threshold readouts. All six new models are explicitly fictional and independent of real textile instructions.
