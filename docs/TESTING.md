@@ -1,6 +1,6 @@
 # Verification and evidence
 
-Twelve implemented and verified live across Folios A and B, fixed target240. Six additional Folio B controls passed hosted strict TypeScript and actual browser/Pages verification. Prior A hosted and interactive browser verification passed; independent direct byte-wide HTTP/404 checks remain separately deferred.
+Eighteen implemented, twelve Folio A/B controls verified live, fixed target240. Six new Folio C controls await hosted strict TypeScript and actual browser/Pages verification. Prior A hosted and interactive browser verification passed; independent direct byte-wide HTTP/404 checks remain separately deferred.
 
 ## Local gates
 
@@ -38,3 +38,12 @@ Exact final A source `c80516ff83222f1d8cc5087d5470bd3497c3fadf` passed [native/P
 ## Actual Folio B hosted verification
 
 At exact Folio B source revision `a95d76b60df195cc1f6366c9a9fa0e59e32f83bd`, [Pages and native verification](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52383390426) passed static checks, strict TypeScript and six actual Chrome viewport/motion jobs (930/390/320 CSS pixels × normal/reduced motion), with official Pages deployment. [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52383390317) passed. The [live gallery](https://brajesh31-dev.github.io/sashiko-thread-controls/) and deployed controls were observed in an actual browser. Motif Phase Register started phase7/align−7; keyboard End phase19/align1, native form phase19. Shift+1 wrapped to phase0/align0, Shift−1 wrapped to19/align1, Align returned phase0; actual independent linen strips and visible motifs aligned. Thread Color Splice began 8 indigo/8 linen/8 ochre, three segments conserving24; Split produced 4+4 indigo,8 linen,8 ochre, four segments conserving24; Merge next same tone restored three segments; Undo restored four; native reset restored three, with actual native form values matching state. Four actual open security alert lists were empty; main only, no open PRs or issues, 16 topics, website, Discussions and auto-delete verified. All twelve controls are implemented and verified live, fixed target240. Independent wide direct HTTP byte and custom404 verification remains deferred due environment host access boundary; no exact bytes or custom404 outcome is asserted. Actual hosted execution and separately observed live native interactions are distinct verified evidence. No license, release or public registry availability.
+
+## Folio C local verification
+
+All 128 protected prior A/B source/art/types/demos/guides/provenance paths remain exact. [Folio C](FOLIO-C.md), [source-model oracle](../tests/model-c.mjs) 2,828 actual isolated state combinations, [strict type fixture](../tests/types-c.ts) preserving native HTMLElement append/matches, and [actual browser fixture](../tests/browser-c.mjs) prepared. The C fixture verifies actual visible shuttle position, patch physical overlap, sample pointer, longest-run inspection marker and true native form/keyboard/touch/disabled/reset/independence at all widths/motion modes. Full local source gates passed. The gallery version query uses actual SHA-256 short digest of gallery.js, checked statically; prior B native gallery status regression remains and expects the accurate candidate state. Hosted C execution pending.
+
+
+## Folio B final metadata/cache verification and Folio C boundary
+
+Exact cache-repaired final B source `999334e811724e5004997bd64804d64eef934e7d` passed [native/Pages](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52385755905) and [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52385755823). Actual settled live gallery dynamic text was twelve verified live / 240 fixed target, all 12/12 entries present; About12, website, 16 topics, Discussions and auto-delete confirmed. Direct byte-wide HTTP/404 remains explicitly deferred across host access boundary, no bypass or exact result claim. Folio C has 18 implemented source controls, twelve previously verified live until actual hosted verification.
