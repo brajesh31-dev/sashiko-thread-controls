@@ -1,6 +1,6 @@
 # Folio E — six original native contracts
 
-Integrated source candidate. Six additional local controls bring the implemented collection to 30; twenty-four previously verified live. Hosted verification pending. Fixed target240.
+Verified live source preview. Six additional original controls bring the implemented and verified live collection to 30. Fixed target240.
 
 ## [Stitch Legend Cascade](../controls/sashiko-stitch-legend-cascade/README.md)
 
@@ -42,4 +42,12 @@ See [source model](../tests/model-e.mjs), [native browser fixture](../tests/brow
 
 ## Verification boundary
 
-Folio E candidate adds six original native instruments, 30 implemented/24 previously verified live, fixed target240. All 262 protected earlier component/source/art/demos/types/guide/provenance paths remain exact. 31 intended canonical routes. The actual local source-model oracle covers 127,072 independent E state combinations. Native browser/strict TypeScript and Pages/CodeQL verification for these six is pending. The preview has no distribution, license or registry claim.
+Folio E adds six original native instruments, all 30 implemented and verified live, fixed target240. All 262 protected earlier component/source/art/demos/types/guide/provenance paths remain exact. 31 intended canonical routes. The actual local source-model oracle covers 127,072 independent E state combinations. Native browser/strict TypeScript and Pages/CodeQL verification passed. The preview has no distribution, license or registry claim.
+
+## Folio E hosted and independent live evidence
+
+At exact repaired Folio E source `40d22bfcfbf56c9bc6d3e466609f68199d5a6c01`, [Pages and native verification](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52404894492) passed static checks, strict TypeScript, six actual Chrome viewport/motion jobs (930/390/320 CSS pixels × normal/reduced motion) and official Pages deployment. [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52404894409) passed. Actual independent deployed native interactions were observed.
+
+Stitch Legend Cascade initially showed ochre/Cell, form tones [indigo,null,ochre] selected2. Clear produced indigo/Collection, [indigo,null,null] selected2. Choosing Panel Linen and then Cell produced linen/Panel, [indigo,linen,null] selected2. Choosing root returned indigo/Collection selected0, actual Inherit option and Clear disabled, native form valid. Window Census Ribbon initial 2/4, max3@3. Start End set start8, count2/4. Width End12 clamped start0, count6/12, max6@1 with canonical native form. Reset restored width4/start0, count2/4.
+
+All four actual open security alert lists were empty. The evidence-only revision sets the static and dynamic gallery count to 30 verified live / fixed target240 with the exact gallery.js content version and existing hosted dynamic-label regressions. Independent direct byte-wide HTTP and exact custom404 checks remain deferred due host access boundary; no result is asserted. No release, public registry or licensing grant.
