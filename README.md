@@ -2,9 +2,9 @@
 
 ![Original indigo workshop hoop](assets/sashiko-a-embroidery-hoop-path.webp)
 
-**A seam is a state.** Twenty-four independent native textile-inspired instruments extend a fixed target of 240. The collection is an original fictional material study, not a claim of an authentic historical textile artifact or instructions for real craft fabrication. The Japanese textile term is used as broad inspiration for indigo, stitching and repair, without copying cultural artifacts or protected designs.
+**A seam is a state.** Thirty independent native textile-inspired instruments extend a fixed target of 240. The collection is an original fictional material study, not a claim of an authentic historical textile artifact or instructions for real craft fabrication. The Japanese textile term is used as broad inspiration for indigo, stitching and repair, without copying cultural artifacts or protected designs.
 
-**Source-preview status:** Twenty-four implemented and verified live through Folios A–D, including successful hosted strict TypeScript, actual browser and Pages gates. 240 is the fixed target, never a completed count. Private manifest, unlicensed; no public package or release availability.
+**Source-preview status:** Thirty implemented; twenty-four through Folios A–D previously verified live. Six new Folio E instruments await hosted strict TypeScript, actual browser and Pages gates. 240 is the fixed target, never a completed count. Private manifest, unlicensed; no public package or release availability.
 
 ## Contents
 
@@ -50,12 +50,20 @@
 | [Parity Chart Proof](controls/sashiko-parity-chart-proof/README.md) | Editable fictional 4×4 Boolean chart, exact row/column parity flags and intersection candidate only when one odd row and column. | [Demo](demos/sashiko-parity-chart-proof/index.html) | [JS](controls/sashiko-parity-chart-proof/index.js) |
 | [Motif Period Finder](controls/sashiko-motif-period-finder/README.md) | Find the smallest exact period dividing12 in a finite editable fictional two-tone sequence, actual repeated groups and moving boundary tab. | [Demo](demos/sashiko-motif-period-finder/index.html) | [JS](controls/sashiko-motif-period-finder/index.js) |
 | [Defect Region Inspector](controls/sashiko-defect-region-inspector/README.md) | Actual 4-neighbor connected region labeling of a fictional editable 4×4 marked chart, deterministic sizes/ties and selected region. | [Demo](demos/sashiko-defect-region-inspector/index.html) | [JS](controls/sashiko-defect-region-inspector/index.js) |
+| [Stitch Legend Cascade](controls/sashiko-stitch-legend-cascade/README.md) | Collection, panel and cell tone tokens resolve by nearest explicit ancestor with actual origin and clear override. | [Demo](demos/sashiko-stitch-legend-cascade/index.html) | [JS](controls/sashiko-stitch-legend-cascade/index.js) |
+| [Window Census Ribbon](controls/sashiko-window-census-ribbon/README.md) | Count marked cells in a bounded nonwrapping window, all possible window counts and ties. | [Demo](demos/sashiko-window-census-ribbon/index.html) | [JS](controls/sashiko-window-census-ribbon/index.js) |
+| [Seam Dependency Tickets](controls/sashiko-seam-dependency-tickets/README.md) | Four fictional tickets complete when prerequisites hold and revoke with deterministic downstream invalidation. | [Demo](demos/sashiko-seam-dependency-tickets/index.html) | [JS](controls/sashiko-seam-dependency-tickets/index.js) |
+| [Cross-Stitch Pair Ledger](controls/sashiko-cross-stitch-pair-ledger/README.md) | Two independent diagonal bits per cell, exact empty/single/completed counts and selected diagonal. | [Demo](demos/sashiko-cross-stitch-pair-ledger/index.html) | [JS](controls/sashiko-cross-stitch-pair-ledger/index.js) |
+| [Motif Permutation Rank](controls/sashiko-motif-permutation-rank/README.md) | Four unique textile tile positions with exact lexicographic rank 0–23 and inverse rank seek. | [Demo](demos/sashiko-motif-permutation-rank/index.html) | [JS](controls/sashiko-motif-permutation-rank/index.js) |
+| [Nearest Mark Field](controls/sashiko-nearest-mark-field/README.md) | Editable toy 4×4 marks, selected cell, exact Manhattan minimum and all tied nearest marks. | [Demo](demos/sashiko-nearest-mark-field/index.html) | [JS](controls/sashiko-nearest-mark-field/index.js) |
 
 **Folio B verified source preview:** [six new distinct original native contracts and evidence](docs/FOLIO-B.md), all 12 implemented controls verified live, target240.
 
 **Folio C verified source preview:** [six additional original native contracts and evidence](docs/FOLIO-C.md), all 18 implemented controls verified live at that checkpoint, target240.
 
-**Folio D verified source preview:** [six additional original native contracts and evidence](docs/FOLIO-D.md), all 24 implemented controls verified live, target240.
+**Folio D verified source preview:** [six additional original native contracts and evidence](docs/FOLIO-D.md), all 24 implemented controls verified live at that checkpoint, target240.
+
+**Folio E candidate:** [six additional original native contracts](docs/FOLIO-E.md), 30 implemented/24 previously verified live, target240.
 
 ## Integration
 
@@ -150,3 +158,9 @@ At exact Folio D source `c032ea8221c8272a4e151750ac9e6971b4cd28dd`, [Pages and n
 Independent live browser interaction: Corner Stitch Register default horizontal4/vertical3/index0 displayed 14 unique nodes, Top 1. Horizontal End8 gave 22 unique nodes, Top 1; vertical Home2 gave 20. Node End19 displayed 20 unique nodes, Left 20, Next disabled, canonical native form horizontal8/vertical2/index19. Native reset restored horizontal4/vertical3/index0 and 14 nodes. Motif Period Finder default exact period3/4 repeats; Slot1 Space Linen toggled the first bit only, actual native form first true and remaining bits unchanged, period12/1 repeat. Two-symbol example produced period2/6 repeats, alternating false/true. Native reset restored period3/4 repeats and exact defaults.
 
 All four actual open security alert lists were empty, only main remained, no open PRs/issues, 16 topics, website, Discussions and auto-delete confirmed. The evidence-only revision sets the static and dynamic gallery count to 24 verified live / fixed target240 with the exact gallery.js content version and existing hosted dynamic-label regressions. Independent direct byte-wide HTTP and exact custom404 checks remain deferred due host access boundary; no result is asserted. No release, public registry or licensing grant.
+
+## Folio D final evidence and Folio E candidate
+
+Exact final D evidence source `a5ca3dc343c4ffec5d063d5fb9c7b4311e51e770` passed [native/Pages](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52399141729) and [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52399141783). Actual normal public reload settled at 24 verified live / 240 fixed target · source preview, 24/24 entries; About24, website, 16 topics, Discussions and auto-delete verified. Independent wide direct HTTP byte and exact custom404 checks remain deferred due host access boundary; no result asserted.
+
+Folio E candidate adds six original native instruments, 30 implemented/24 previously verified live, fixed target240. All 262 protected earlier component/source/art/demos/types/guide/provenance paths remain exact. 31 intended canonical routes. The actual local source-model oracle covers 127,072 independent E state combinations. Native browser/strict TypeScript and Pages/CodeQL verification for these six is pending. The preview has no distribution, license or registry claim. See [Folio E contracts](docs/FOLIO-E.md) and [original art lineage](provenance/folio-e/lineage.json).
