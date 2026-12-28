@@ -26,3 +26,7 @@ The second folio uses two new independently generated original RGBA sources and 
 ## Folio C local runtime sizing
 
 Two new original generated RGBA PNG sources (406,236 and 1,003,202 fully transparent pixels), twelve exact independent crops, and six separately tracked lossless moving-layer DPR2 derivatives. Prior A/B artworks remain exact. [C original lineage](../provenance/folio-c/lineage.json), [C measured derivatives](../provenance/folio-c/runtime-lineage.json): conservative DPR2 dark/light composite PSNR45.878–51.799dB, minimum alpha IoU approximately0.99754, maximum alpha MAE approximately0.4618/255. Actual hosted C browser checks passed; [Folio C evidence](FOLIO-C.md#hosted-and-independent-live-evidence) records independently observed native states and the hosted geometry gate separately from the offline measurements.
+
+## Folio D local runtime sizing
+
+Two new original transparent RGBA generated sources (592,802 and 825,848 fully transparent pixels); fifteen exact original lossless RGBA crops, nine separately tracked lossless runtime derivatives. Conservative DPR2 dark/light PSNR46.721–57.136dB, minimum alpha threshold IoU approximately0.99619, max alpha MAE0.2396/255. [Original crop lineage](../provenance/folio-d/lineage.json), [runtime sizing measurements](../provenance/folio-d/runtime-lineage.json). Prior A–C art unchanged; actual D hosted browser visual checks remain pending.
