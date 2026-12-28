@@ -1,6 +1,6 @@
 # Folio B — six independent original native contracts
 
-Preparation only. Six additional controls; integration and hosted verification pending. Fixed target240, no live claim.
+Six additional controls integrated and verified live. Twelve implemented and verified live across both folios, fixed target240.
 
 ## [Motif Phase Register](../controls/sashiko-motif-phase-register/README.md)
 
@@ -39,3 +39,8 @@ Integer turns0–4, phase normalized0–359, direction left/right. Two graphic s
 Native ranges and direction select repaint literal SVG paths and markers; separate original knob rotates according to phase. No motor, real twisting, pressure or physics claim. Reset2 turns/phase0/right.
 
 See [source model](../tests/model-b.mjs), [native browser fixture](../tests/browser-b.mjs) and [original lineage](../provenance/folio-b/lineage.json).
+
+
+## Actual hosted and interactive verification
+
+At exact Folio B source revision `a95d76b60df195cc1f6366c9a9fa0e59e32f83bd`, [Pages and native verification](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52383390426) passed static checks, strict TypeScript and six actual Chrome viewport/motion jobs (930/390/320 CSS pixels × normal/reduced motion), with official Pages deployment. [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52383390317) passed. The [live gallery](https://brajesh31-dev.github.io/sashiko-thread-controls/) and deployed controls were observed in an actual browser. Motif Phase Register started phase7/align−7; keyboard End phase19/align1, native form phase19. Shift+1 wrapped to phase0/align0, Shift−1 wrapped to19/align1, Align returned phase0; actual independent linen strips and visible motifs aligned. Thread Color Splice began 8 indigo/8 linen/8 ochre, three segments conserving24; Split produced 4+4 indigo,8 linen,8 ochre, four segments conserving24; Merge next same tone restored three segments; Undo restored four; native reset restored three, with actual native form values matching state. Four actual open security alert lists were empty; main only, no open PRs or issues, 16 topics, website, Discussions and auto-delete verified. All twelve controls are implemented and verified live, fixed target240. Independent wide direct HTTP byte and custom404 verification remains deferred due environment host access boundary; no exact bytes or custom404 outcome is asserted. Actual hosted execution and separately observed live native interactions are distinct verified evidence. No license, release or public registry availability.
