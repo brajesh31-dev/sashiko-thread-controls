@@ -23,6 +23,7 @@ jobs:
       - run: npm run check
       - run: |
           node --check tests/types-a.ts
+          node --check tests/types-b.ts
       - run: npm install --ignore-scripts --package-lock=false --no-audit --no-fund
       - run: npm run typecheck
   browser:
@@ -65,7 +66,7 @@ jobs:
           persist-credentials: false
       - run: |
           mkdir _site
-          cp index.html gallery.css gallery.js catalog.js catalog-a.js demo.js 404.html sitemap.xml robots.txt _site/
+          cp index.html gallery.css gallery.js catalog.js catalog-a.js catalog-b.js demo.js 404.html sitemap.xml robots.txt _site/
           cp -R controls assets demos _site/
           touch _site/.nojekyll
       # A workflow run ID is unchanged across retries; each upload attempt gets
