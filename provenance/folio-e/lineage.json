@@ -1,0 +1,324 @@
+{
+  "sources": [
+    {
+      "source": "provenance/folio-e/atlas-a.png",
+      "sha256": "0bd99718b33d17ea8b4f722374f87d2e2d76530405d51787f7a9848b6633aa79",
+      "size": [
+        1536,
+        1024
+      ],
+      "fullyTransparentPixels": 430547
+    },
+    {
+      "source": "provenance/folio-e/atlas-b.png",
+      "sha256": "61c6b3ecaac002ca14f1bae55fa952a8bf993ea2b753e2238363a3c6eddf5b44",
+      "size": [
+        1536,
+        1024
+      ],
+      "fullyTransparentPixels": 850285
+    }
+  ],
+  "assets": [
+    {
+      "asset": "assets/sashiko-e-stitch-legend-cascade.webp",
+      "source": "provenance/folio-e/atlas-a.png",
+      "box": [
+        8,
+        110,
+        502,
+        500
+      ],
+      "size": [
+        494,
+        390
+      ],
+      "fullyTransparentPixels": 8556,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "0896f7529b63529daf1323b9d7dd69b733ade3a0b775e02e27c89c24f53f4be6"
+    },
+    {
+      "asset": "assets/sashiko-e-window-census-ribbon.webp",
+      "source": "provenance/folio-e/atlas-a.png",
+      "box": [
+        510,
+        112,
+        1023,
+        500
+      ],
+      "size": [
+        513,
+        388
+      ],
+      "fullyTransparentPixels": 14107,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "b0fc57a5095eb3ad8fae2742005bd3973b7fcc4a2f66a698236a88474ceb62e4"
+    },
+    {
+      "asset": "assets/sashiko-e-seam-dependency-tickets.webp",
+      "source": "provenance/folio-e/atlas-a.png",
+      "box": [
+        1030,
+        110,
+        1535,
+        500
+      ],
+      "size": [
+        505,
+        390
+      ],
+      "fullyTransparentPixels": 17891,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "25f25693e8f5bb4404af5487d8c911d8b137f821e118159d9914f55aa2996d18"
+    },
+    {
+      "asset": "assets/sashiko-e-cross-stitch-pair-ledger.webp",
+      "source": "provenance/folio-e/atlas-a.png",
+      "box": [
+        12,
+        540,
+        493,
+        955
+      ],
+      "size": [
+        481,
+        415
+      ],
+      "fullyTransparentPixels": 25971,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "34c302cd96c7a26618b7a60dc8a409c8155c073ad479ec733b203df03752b884"
+    },
+    {
+      "asset": "assets/sashiko-e-motif-permutation-rank.webp",
+      "source": "provenance/folio-e/atlas-a.png",
+      "box": [
+        500,
+        566,
+        1040,
+        955
+      ],
+      "size": [
+        540,
+        389
+      ],
+      "fullyTransparentPixels": 17746,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "1cef0eb49b6c02baa34b3feb72830f10109206674dc56a09e649369cf27c2779"
+    },
+    {
+      "asset": "assets/sashiko-e-nearest-mark-field.webp",
+      "source": "provenance/folio-e/atlas-a.png",
+      "box": [
+        1050,
+        555,
+        1535,
+        955
+      ],
+      "size": [
+        485,
+        400
+      ],
+      "fullyTransparentPixels": 26893,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "bdd971e8dc0e15744933444d4c67cffd43d6fecb4fcef862ca4056f6c401d403"
+    },
+    {
+      "asset": "assets/sashiko-e-origin-tab.webp",
+      "source": "provenance/folio-e/atlas-b.png",
+      "box": [
+        65,
+        45,
+        435,
+        241
+      ],
+      "size": [
+        370,
+        196
+      ],
+      "fullyTransparentPixels": 27861,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "f70d8a3408f60ffd3b9dbe929628a47dfc8e7438a34f5b59e57200fe93717d6e"
+    },
+    {
+      "asset": "assets/sashiko-e-window-frame.webp",
+      "source": "provenance/folio-e/atlas-b.png",
+      "box": [
+        486,
+        42,
+        1040,
+        262
+      ],
+      "size": [
+        554,
+        220
+      ],
+      "fullyTransparentPixels": 40955,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "3963a1b77857cdacce89bd2fbbbe367e79152ed8fd142a5e46231f85396abe55"
+    },
+    {
+      "asset": "assets/sashiko-e-ticket.webp",
+      "source": "provenance/folio-e/atlas-b.png",
+      "box": [
+        1070,
+        32,
+        1480,
+        265
+      ],
+      "size": [
+        410,
+        233
+      ],
+      "fullyTransparentPixels": 8317,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "c9aab2faba4c0347617cc166f66cdd46decc8b066ad33d635afbc182eb1492bb"
+    },
+    {
+      "asset": "assets/sashiko-e-diagonal-shuttle.webp",
+      "source": "provenance/folio-e/atlas-b.png",
+      "box": [
+        68,
+        316,
+        469,
+        622
+      ],
+      "size": [
+        401,
+        306
+      ],
+      "fullyTransparentPixels": 91641,
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "sha256": "da5458a82e6c827a9048bbb8a13b19232e7df1cc007ce99c35dae3484a39a336"
+    },
+    {
+      "asset": "assets/sashiko-e-tile-indigo.webp",
+      "source": "provenance/folio-e/atlas-b.png",
+      "box": [
+        594,
+        304,
+        934,
+        634
+      ],
+      "size": [
+        340,
+        330
+      ],
+      "fullyTransparentPixels": 11665,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "637691e2f5ef1901204924cb27b2710a3fad7c96639bcbf195dc3b49beb5bc3d"
+    },
+    {
+      "asset": "assets/sashiko-e-tile-linen.webp",
+      "source": "provenance/folio-e/atlas-b.png",
+      "box": [
+        1100,
+        305,
+        1435,
+        635
+      ],
+      "size": [
+        335,
+        330
+      ],
+      "fullyTransparentPixels": 7399,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "7ef8a7b76c5a51377f17f16a59a1150d8608c316df5f6a9a231f52093d27d01a"
+    },
+    {
+      "asset": "assets/sashiko-e-tile-ochre.webp",
+      "source": "provenance/folio-e/atlas-b.png",
+      "box": [
+        90,
+        658,
+        432,
+        996
+      ],
+      "size": [
+        342,
+        338
+      ],
+      "fullyTransparentPixels": 18639,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "de1f5bec0c5a2693ae5204a1d99f1864e61d067e011b57daaf44726883173b48"
+    },
+    {
+      "asset": "assets/sashiko-e-tile-jade.webp",
+      "source": "provenance/folio-e/atlas-b.png",
+      "box": [
+        597,
+        658,
+        942,
+        996
+      ],
+      "size": [
+        345,
+        338
+      ],
+      "fullyTransparentPixels": 14673,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "351d4527a6b4e84b9c1b268856c7c57a52312b6b3132a4e27b076eb1cd08dfd1"
+    },
+    {
+      "asset": "assets/sashiko-e-inspection-ring.webp",
+      "source": "provenance/folio-e/atlas-b.png",
+      "box": [
+        1108,
+        657,
+        1434,
+        996
+      ],
+      "size": [
+        326,
+        339
+      ],
+      "fullyTransparentPixels": 72404,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "a4b09340753edf06f19485d4e3c8894c7343f44b027c03f8eee68847ad22a2d1"
+    }
+  ]
+}
