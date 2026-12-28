@@ -2,9 +2,9 @@
 
 ![Original indigo workshop hoop](assets/sashiko-a-embroidery-hoop-path.webp)
 
-**A seam is a state.** Twelve independent native textile-inspired instruments extend a fixed target of 240. The collection is an original fictional material study, not a claim of an authentic historical textile artifact or instructions for real craft fabrication. The Japanese textile term is used as broad inspiration for indigo, stitching and repair, without copying cultural artifacts or protected designs.
+**A seam is a state.** Eighteen independent native textile-inspired instruments extend a fixed target of 240. The collection is an original fictional material study, not a claim of an authentic historical textile artifact or instructions for real craft fabrication. The Japanese textile term is used as broad inspiration for indigo, stitching and repair, without copying cultural artifacts or protected designs.
 
-**Source-preview status:** Twelve implemented and verified live across Folios A and B. Six additional Folio B controls passed hosted deployment, strict TypeScript and actual browser verification. 240 is the fixed target, never a completed count. Private manifest, unlicensed; no public package or release availability.
+**Source-preview status:** Eighteen implemented; twelve Folio A and B controls previously verified live. Six new Folio C controls await hosted deployment, strict TypeScript and actual browser verification. 240 is the fixed target, never a completed count. Private manifest, unlicensed; no public package or release availability.
 
 ## Contents
 
@@ -38,8 +38,16 @@
 | [Notch Register Strips](controls/sashiko-notch-register-strips/README.md) | Two independent original strips with actual discrete notch correspondence, signed offset and bounded match tolerance. | [Demo](demos/sashiko-notch-register-strips/index.html) | [JS](controls/sashiko-notch-register-strips/index.js) |
 | [Miter Border Sampler](controls/sashiko-miter-border-sampler/README.md) | Actual inset border area and two distinct corner seam geometries on an original fictional rectangular cloth. | [Demo](demos/sashiko-miter-border-sampler/index.html) | [JS](controls/sashiko-miter-border-sampler/index.js) |
 | [Thread Ply Twist](controls/sashiko-thread-ply-twist/README.md) | Two actual sinusoidal graphic strands with signed turns, phase and computed internal crossing coordinates. | [Demo](demos/sashiko-thread-ply-twist/index.html) | [JS](controls/sashiko-thread-ply-twist/index.js) |
+| [Chart Reading Shuttle](controls/sashiko-chart-reading-shuttle/README.md) | Actual row-first and serpentine traversal of a fixed 4×4 symbolic textile chart, moving shuttle and exact coordinate. | [Demo](demos/sashiko-chart-reading-shuttle/index.html) | [JS](controls/sashiko-chart-reading-shuttle/index.js) |
+| [Darning Patch Planner](controls/sashiko-darning-patch-planner/README.md) | Place up to three distinct 2×2 patch overlays on a fixed toy defect grid; actual overlapping coverage and reversible last placement. | [Demo](demos/sashiko-darning-patch-planner/index.html) | [JS](controls/sashiko-darning-patch-planner/index.js) |
+| [Motif Legend Key](controls/sashiko-motif-legend-key/README.md) | Change a symbol’s visual interpretation without changing its fixed chart identity; actual mapped glyph counts and original index tab. | [Demo](demos/sashiko-motif-legend-key/index.html) | [JS](controls/sashiko-motif-legend-key/index.js) |
+| [Selvedge Sampling Rail](controls/sashiko-selvedge-sampling-rail/README.md) | Select every kth fixed slot with a phase offset; actual selected indices, sample count and moving inspection pin. | [Demo](demos/sashiko-selvedge-sampling-rail/index.html) | [JS](controls/sashiko-selvedge-sampling-rail/index.js) |
+| [Nested Stitch Expansion Card](controls/sashiko-nested-stitch-expansion-card/README.md) | Two fixed symbolic groups and independent repeat counts expand into a real finite sequence of original textile tokens. | [Demo](demos/sashiko-nested-stitch-expansion-card/index.html) | [JS](controls/sashiko-nested-stitch-expansion-card/index.js) |
+| [Colorwork Float Inspector](controls/sashiko-colorwork-float-inspector/README.md) | Inspect a real editable local 4×6 two-tone chart along a row or column; exact run lengths, longest ties and threshold flags. | [Demo](demos/sashiko-colorwork-float-inspector/index.html) | [JS](controls/sashiko-colorwork-float-inspector/index.js) |
 
 **Folio B verified source preview:** [six new distinct original native contracts and evidence](docs/FOLIO-B.md), all 12 implemented controls verified live, target240.
+
+**Folio C candidate:** [six additional original native contracts](docs/FOLIO-C.md), 18 implemented/12 previously verified live, target240.
 
 ## Integration
 
@@ -102,3 +110,13 @@ Exact final A source `c80516ff83222f1d8cc5087d5470bd3497c3fadf` passed [native/P
 ## Folio B verified live evidence
 
 At exact Folio B source revision `a95d76b60df195cc1f6366c9a9fa0e59e32f83bd`, [Pages and native verification](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52383390426) passed static checks, strict TypeScript and six actual Chrome viewport/motion jobs (930/390/320 CSS pixels × normal/reduced motion), with official Pages deployment. [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52383390317) passed. The [live gallery](https://brajesh31-dev.github.io/sashiko-thread-controls/) and deployed controls were observed in an actual browser. Motif Phase Register started phase7/align−7; keyboard End phase19/align1, native form phase19. Shift+1 wrapped to phase0/align0, Shift−1 wrapped to19/align1, Align returned phase0; actual independent linen strips and visible motifs aligned. Thread Color Splice began 8 indigo/8 linen/8 ochre, three segments conserving24; Split produced 4+4 indigo,8 linen,8 ochre, four segments conserving24; Merge next same tone restored three segments; Undo restored four; native reset restored three, with actual native form values matching state. Four actual open security alert lists were empty; main only, no open PRs or issues, 16 topics, website, Discussions and auto-delete verified. All twelve controls are implemented and verified live, fixed target240. Independent wide direct HTTP byte and custom404 verification remains deferred due environment host access boundary; no exact bytes or custom404 outcome is asserted. Actual hosted execution and separately observed live native interactions are distinct verified evidence. No license, release or public registry availability.
+
+
+## Folio C original mechanisms
+
+New models add actual chart traversal, transactional overlapping patch placement and removal, immutable symbol identity with many-to-one legend mapping, periodic sampling index selection, bounded nested symbol expansion, and editable row/column run inspection. [Folio C](docs/FOLIO-C.md) records exact native state and independent original material; [original crop ledger](provenance/folio-c/lineage.json), [runtime derivative evidence](provenance/folio-c/runtime-lineage.json).
+
+
+## Folio B final metadata/cache verification and Folio C boundary
+
+Exact cache-repaired final B source `999334e811724e5004997bd64804d64eef934e7d` passed [native/Pages](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52385755905) and [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52385755823). Actual settled live gallery dynamic text was twelve verified live / 240 fixed target, all 12/12 entries present; About12, website, 16 topics, Discussions and auto-delete confirmed. Direct byte-wide HTTP/404 remains explicitly deferred across host access boundary, no bypass or exact result claim. Folio C has 18 implemented source controls, twelve previously verified live until actual hosted verification.
