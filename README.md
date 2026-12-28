@@ -4,7 +4,7 @@
 
 **A seam is a state.** Twelve independent native textile-inspired instruments extend a fixed target of 240. The collection is an original fictional material study, not a claim of an authentic historical textile artifact or instructions for real craft fabrication. The Japanese textile term is used as broad inspiration for indigo, stitching and repair, without copying cultural artifacts or protected designs.
 
-**Source-preview status:** Twelve implemented; six Folio A controls previously verified live. Six new Folio B controls await hosted deployment, strict TypeScript and actual browser verification. 240 is the fixed target, never a completed count. Private manifest, unlicensed; no public package or release availability.
+**Source-preview status:** Twelve implemented and verified live across Folios A and B. Six additional Folio B controls passed hosted deployment, strict TypeScript and actual browser verification. 240 is the fixed target, never a completed count. Private manifest, unlicensed; no public package or release availability.
 
 ## Contents
 
@@ -39,7 +39,7 @@
 | [Miter Border Sampler](controls/sashiko-miter-border-sampler/README.md) | Actual inset border area and two distinct corner seam geometries on an original fictional rectangular cloth. | [Demo](demos/sashiko-miter-border-sampler/index.html) | [JS](controls/sashiko-miter-border-sampler/index.js) |
 | [Thread Ply Twist](controls/sashiko-thread-ply-twist/README.md) | Two actual sinusoidal graphic strands with signed turns, phase and computed internal crossing coordinates. | [Demo](demos/sashiko-thread-ply-twist/index.html) | [JS](controls/sashiko-thread-ply-twist/index.js) |
 
-**Folio B candidate:** [six new distinct original native contracts](docs/FOLIO-B.md), 12 implemented/6 previously verified live, target240.
+**Folio B verified source preview:** [six new distinct original native contracts and evidence](docs/FOLIO-B.md), all 12 implemented controls verified live, target240.
 
 ## Integration
 
@@ -96,4 +96,9 @@ The new native models add periodic motif registration with moving separate raste
 
 ## Folio A final metadata verification and Folio B boundary
 
-Exact final A source `c80516ff83222f1d8cc5087d5470bd3497c3fadf` passed [native/Pages](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52377815526) and [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52377815385). Actual live gallery and About displayed six/240; website, 16 topics, Discussions and auto-delete confirmed. Initial live native interactions and zero open alert lists were previously observed. Independent direct byte-wide HTTP verification remains deferred due environment access boundary, no bypass or exact byte/404 claim. Folio B brings the local source count to12, six previously verified live until actual hosted verification.
+Exact final A source `c80516ff83222f1d8cc5087d5470bd3497c3fadf` passed [native/Pages](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52377815526) and [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52377815385). Actual live gallery and About displayed six/240; website, 16 topics, Discussions and auto-delete confirmed. Initial live native interactions and zero open alert lists were previously observed. Independent direct byte-wide HTTP verification remains deferred due environment access boundary, no bypass or exact byte/404 claim. Subsequent Folio B verified live evidence is recorded below.
+
+
+## Folio B verified live evidence
+
+At exact Folio B source revision `a95d76b60df195cc1f6366c9a9fa0e59e32f83bd`, [Pages and native verification](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52383390426) passed static checks, strict TypeScript and six actual Chrome viewport/motion jobs (930/390/320 CSS pixels × normal/reduced motion), with official Pages deployment. [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52383390317) passed. The [live gallery](https://brajesh31-dev.github.io/sashiko-thread-controls/) and deployed controls were observed in an actual browser. Motif Phase Register started phase7/align−7; keyboard End phase19/align1, native form phase19. Shift+1 wrapped to phase0/align0, Shift−1 wrapped to19/align1, Align returned phase0; actual independent linen strips and visible motifs aligned. Thread Color Splice began 8 indigo/8 linen/8 ochre, three segments conserving24; Split produced 4+4 indigo,8 linen,8 ochre, four segments conserving24; Merge next same tone restored three segments; Undo restored four; native reset restored three, with actual native form values matching state. Four actual open security alert lists were empty; main only, no open PRs or issues, 16 topics, website, Discussions and auto-delete verified. All twelve controls are implemented and verified live, fixed target240. Independent wide direct HTTP byte and custom404 verification remains deferred due environment host access boundary; no exact bytes or custom404 outcome is asserted. Actual hosted execution and separately observed live native interactions are distinct verified evidence. No license, release or public registry availability.
