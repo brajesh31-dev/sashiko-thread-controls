@@ -1,0 +1,324 @@
+{
+  "sources": [
+    {
+      "source": "provenance/folio-f/atlas-a.png",
+      "sha256": "2ca540f83bf9dc6984e797ee08cf7768e42eb445eff5dfb0f4a9267add166a36",
+      "size": [
+        1536,
+        1024
+      ],
+      "fullyTransparentPixels": 743376
+    },
+    {
+      "source": "provenance/folio-f/atlas-b.png",
+      "sha256": "91f5446046fb3b76f23ce029c483ecbbd2639a861a43aa774fa25ad0dd8b3fa4",
+      "size": [
+        1536,
+        1024
+      ],
+      "fullyTransparentPixels": 789760
+    }
+  ],
+  "assets": [
+    {
+      "asset": "assets/sashiko-f-patch-boundary-register.webp",
+      "source": "provenance/folio-f/atlas-a.png",
+      "box": [
+        5,
+        42,
+        438,
+        480
+      ],
+      "size": [
+        433,
+        438
+      ],
+      "fullyTransparentPixels": 15784,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "104bfa895bdbcc9d345013edddb566e902b55e511f01ad8457f3b170fb363940"
+    },
+    {
+      "asset": "assets/sashiko-f-spool-suffix-reservations.webp",
+      "source": "provenance/folio-f/atlas-a.png",
+      "box": [
+        452,
+        166,
+        1030,
+        405
+      ],
+      "size": [
+        578,
+        239
+      ],
+      "fullyTransparentPixels": 14459,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "2d635dbc5547506db03fc9f77fff74fea79735432bc1a0afe4eb2f922dcd9d96"
+    },
+    {
+      "asset": "assets/sashiko-f-motif-rotation-canonicalizer.webp",
+      "source": "provenance/folio-f/atlas-a.png",
+      "box": [
+        1050,
+        212,
+        1535,
+        350
+      ],
+      "size": [
+        485,
+        138
+      ],
+      "fullyTransparentPixels": 13494,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "6e977d5223dcc09ed15445069c16a98d79d58b95821ea485b85acd41805d2d6f"
+    },
+    {
+      "asset": "assets/sashiko-f-stitch-orbit-partition.webp",
+      "source": "provenance/folio-f/atlas-a.png",
+      "box": [
+        5,
+        535,
+        440,
+        970
+      ],
+      "size": [
+        435,
+        435
+      ],
+      "fullyTransparentPixels": 14293,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "bd58d130da6b98b868408d6c936a4163e8f94671f6d2071cf34e045e83a0c1dd"
+    },
+    {
+      "asset": "assets/sashiko-f-palette-graduated-threshold-tray.webp",
+      "source": "provenance/folio-f/atlas-a.png",
+      "box": [
+        472,
+        672,
+        1065,
+        847
+      ],
+      "size": [
+        593,
+        175
+      ],
+      "fullyTransparentPixels": 9233,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "cee65be3822ee8a275cfac613dd5750e7f91291a4910831b786a45e29cb2d871"
+    },
+    {
+      "asset": "assets/sashiko-f-fiber-allocation-exchange.webp",
+      "source": "provenance/folio-f/atlas-a.png",
+      "box": [
+        1100,
+        540,
+        1527,
+        970
+      ],
+      "size": [
+        427,
+        430
+      ],
+      "fullyTransparentPixels": 16498,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "f3ef9c3ca1ed97b86ae4b20f00fda9f60d794f41323957b85ebf4b5dfb6ac642"
+    },
+    {
+      "asset": "assets/sashiko-f-patch.webp",
+      "source": "provenance/folio-f/atlas-b.png",
+      "box": [
+        120,
+        4,
+        464,
+        341
+      ],
+      "size": [
+        344,
+        337
+      ],
+      "fullyTransparentPixels": 5965,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "a91ff1e7f2fff522439e715d901fe72485d3f88e8d33096d3686ad64dd139b55"
+    },
+    {
+      "asset": "assets/sashiko-f-spool.webp",
+      "source": "provenance/folio-f/atlas-b.png",
+      "box": [
+        595,
+        4,
+        940,
+        341
+      ],
+      "size": [
+        345,
+        337
+      ],
+      "fullyTransparentPixels": 25874,
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "sha256": "aa81de45057bdcf0ee5f3f7cd946aec6865bf67946bcdd4cc04a6a1544cfb267"
+    },
+    {
+      "asset": "assets/sashiko-f-pointer.webp",
+      "source": "provenance/folio-f/atlas-b.png",
+      "box": [
+        1054,
+        18,
+        1420,
+        332
+      ],
+      "size": [
+        366,
+        314
+      ],
+      "fullyTransparentPixels": 49751,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "00180e65f8c380af90366a4e73d0be5e8aa14652497ca109efc8649004c95a73"
+    },
+    {
+      "asset": "assets/sashiko-f-tile-circle.webp",
+      "source": "provenance/folio-f/atlas-b.png",
+      "box": [
+        119,
+        343,
+        462,
+        676
+      ],
+      "size": [
+        343,
+        333
+      ],
+      "fullyTransparentPixels": 5344,
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "sha256": "e760d67813e56c6ae30144e86b26bd36686674924c35eaa42189b4fa8b5be874"
+    },
+    {
+      "asset": "assets/sashiko-f-tile-diamond.webp",
+      "source": "provenance/folio-f/atlas-b.png",
+      "box": [
+        596,
+        343,
+        941,
+        676
+      ],
+      "size": [
+        345,
+        333
+      ],
+      "fullyTransparentPixels": 4120,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "821904ce517a4b8a79b24837ad8843ba2ff443b8f97ac74bba2286732ea3dab1"
+    },
+    {
+      "asset": "assets/sashiko-f-tile-cross.webp",
+      "source": "provenance/folio-f/atlas-b.png",
+      "box": [
+        1070,
+        343,
+        1425,
+        676
+      ],
+      "size": [
+        355,
+        333
+      ],
+      "fullyTransparentPixels": 8730,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "dc0d41c7824dbe51a663884d6fe7296794f5204e3f078df794fb0bda3dc2346a"
+    },
+    {
+      "asset": "assets/sashiko-f-orbit-frame.webp",
+      "source": "provenance/folio-f/atlas-b.png",
+      "box": [
+        126,
+        690,
+        450,
+        1021
+      ],
+      "size": [
+        324,
+        331
+      ],
+      "fullyTransparentPixels": 60582,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "ec0a1a771e0a56c5293fc8dd05007f4558ed50b5a9e2822d0f3545e06b280ad7"
+    },
+    {
+      "asset": "assets/sashiko-f-boundary-tab.webp",
+      "source": "provenance/folio-f/atlas-b.png",
+      "box": [
+        716,
+        679,
+        819,
+        1021
+      ],
+      "size": [
+        103,
+        342
+      ],
+      "fullyTransparentPixels": 11755,
+      "alphaExtrema": [
+        0,
+        253
+      ],
+      "sha256": "9f37849739bc2140acba1d10ac4da66695dbe7a76f5ddf60b14d79701beee157"
+    },
+    {
+      "asset": "assets/sashiko-f-skein.webp",
+      "source": "provenance/folio-f/atlas-b.png",
+      "box": [
+        1025,
+        749,
+        1450,
+        957
+      ],
+      "size": [
+        425,
+        208
+      ],
+      "fullyTransparentPixels": 21744,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "9a6b0fd9798247474a2232fbe8977527ee04dae066ca4bd3b677a2f53df29068"
+    }
+  ]
+}
