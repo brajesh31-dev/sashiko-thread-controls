@@ -1,0 +1,76 @@
+# Sashiko Thread Controls
+
+![Original indigo workshop hoop](assets/sashiko-a-embroidery-hoop-path.webp)
+
+**A seam is a state.** Six independent native textile-inspired instruments begin a fixed target of 240. The collection is an original fictional material study, not a claim of an authentic historical textile artifact or instructions for real craft fabrication. The Japanese textile term is used as broad inspiration for indigo, stitching and repair, without copying cultural artifacts or protected designs.
+
+**Source-preview status:** Six implemented in Folio A; hosted deployment and browser verification pending. 240 is the fixed target, never a completed count. Private manifest, unlicensed; no public package or release availability.
+
+## Contents
+
+- [Catalogue](#catalogue)
+- [Integration](#integration)
+- [Native state and workflow](#native-state)
+- [Design and original material](DESIGN.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Local source usage](docs/INSTALL.md)
+- [Native API](docs/API.md)
+- [Troubleshooting](docs/TROUBLESHOOTING.md)
+- [Accessibility](docs/ACCESSIBILITY.md)
+- [Testing](docs/TESTING.md)
+- [Privacy and security](docs/PRIVACY.md)
+- [Release boundary](docs/RELEASE.md)
+- [Contribution](CONTRIBUTING.md)
+
+## Catalogue
+
+| Instrument | Actual contract | Standalone | Runtime |
+| --- | --- | --- | --- |
+| [Running Stitch Seam](controls/sashiko-running-stitch-seam/README.md) | Actual stitch length and gap change a visible dashed seam on indigo fabric, with a separate moving needle. | [Demo](demos/sashiko-running-stitch-seam/index.html) | [JS](controls/sashiko-running-stitch-seam/index.js) |
+| [Pleat Fold Rack](controls/sashiko-pleat-fold-rack/README.md) | Adjust six possible independent folds and toy take-up depth; visible finished width and actual remaining units respond. | [Demo](demos/sashiko-pleat-fold-rack/index.html) | [JS](controls/sashiko-pleat-fold-rack/index.js) |
+| [Weave Interlacer](controls/sashiko-weave-interlacer/README.md) | Actual 4×4 interlacing matrix with visible over/under ordering of independent textile ribbons, pattern and phase. | [Demo](demos/sashiko-weave-interlacer/index.html) | [JS](controls/sashiko-weave-interlacer/index.js) |
+| [Button Spacing Placket](controls/sashiko-button-spacing-placket/README.md) | Evenly space independently rendered buttons on a physical indigo placket, using exact count and inset. | [Demo](demos/sashiko-button-spacing-placket/index.html) | [JS](controls/sashiko-button-spacing-placket/index.js) |
+| [Embroidery Hoop Path](controls/sashiko-embroidery-hoop-path/README.md) | Select an ordered route through eight eyelet points on an indigo hoop, actual thread polyline and length with undo. | [Demo](demos/sashiko-embroidery-hoop-path/index.html) | [JS](controls/sashiko-embroidery-hoop-path/index.js) |
+| [Spool Winder](controls/sashiko-spool-winder/README.md) | A bounded manual winding model with a genuinely moving separate bobbin, exact full layers and remaining turns. | [Demo](demos/sashiko-spool-winder/index.html) | [JS](controls/sashiko-spool-winder/index.js) |
+
+## Integration
+
+Each component is one self-contained original ES module registering its native custom element. No framework or runtime dependency; verified original raster artwork embedded in the file (exact crops or separately verified lossless runtime-size derivatives). Import one component:
+ 
+```html
+<form id="proof">
+  <sashiko-running-stitch-seam name="sample"></sashiko-running-stitch-seam>
+  <button type="reset">Reset</button>
+</form>
+<script type="module" src="./controls/sashiko-running-stitch-seam/index.js"></script>
+```
+
+Host reads canonical JSON through FormData. Programmatic setters synchronize silently; genuine user input and committed changes emit composed bubbling native events. Form reset restores exact defaults. There is no package-install availability claim; use local checked source preview under the applicable rights boundary only.
+
+## Native state
+
+The actual interface is the artwork mechanism: a separate needle moves to the dash endpoint, folded linen layers change with take-up, separately rendered warp and weft ribbons change actual paint order, buttons reposition along the placket, native eyelets drive a literal thread path, and a separate spool turns with the exact counter. Text labels and native state make interactions understandable without the visual metaphor.
+
+```mermaid
+flowchart LR
+  NativeInput[Native input or action] --> State[Bounded instance value]
+  State --> Derive[Actual model calculation]
+  Derive --> Paint[Original physical layer paint or position]
+  State --> Form[Native FormData JSON]
+  NativeInput --> Event[Composed input/change]
+  Reset[Native form reset] --> State
+```
+
+The gallery uses native ES modules and source metadata. The design remains independent, original and local. [Folio A](docs/FOLIO-A.md) documents exact per-control state, edge cases and provenance.
+
+## Verification
+
+`npm run check` runs exact static source, assets, types/fixture syntax and independent actual-source model checks. `npm run typecheck` requires the pinned TypeScript development dependency. `npm test` requires existing hosted Chrome through CHROMIUM_PATH; no installer. The hosted Pages gate requires static, strict typing and all six width/motion browser jobs before upload and official deploy. The split upload/deploy jobs use exact run-attempt artifact identity and bounded visibility verification, without bypassing the official gate. CodeQL is staged as a separate pinned workflow.
+
+## Runtime image sizing
+
+All full-resolution original PNGs and all twelve original lossless RGBA crops remain byte-identical. Six oversized artwork pieces now use separately tracked, lossless LANCZOS runtime derivatives at sufficient DPR for the 450px maximum stage. One frontal spool stage is exactly 900px wide; moving artwork retains generous DPR headroom. No lossy WebP compression, original art replacement, or state/geometry change. At the tested maximum DPR2 display rectangles, composited dark/light PSNR was 46.448–53.572 dB or exact, alpha threshold IoU ≥0.99899, alpha MAE ≤0.26312. These are offline numerical comparisons, not proof of actual hosted visual review. See [runtime sizing](docs/RUNTIME-ART.md), [derivative ledger](provenance/folio-a/runtime-lineage.json) and [independent check](provenance/folio-a/check-runtime.py).
+
+## Rights and privacy
+
+Original generation records are retained under [provenance](provenance/folio-a/GENERATION.md); every integral crop is verified from exact original RGBA; separately tracked runtime-size derivatives retain measured alpha/composite fidelity. No protected imagery, music, audio generation, external services, real records, storage or clipboard. All toy models are local. The project is not a real textile manufacturing or measurement guide. See [NOTICE](NOTICE.md), [SECURITY](SECURITY.md), [privacy](docs/PRIVACY.md), [release boundary](docs/RELEASE.md). No license grant or registry submission is asserted.
