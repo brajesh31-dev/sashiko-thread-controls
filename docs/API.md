@@ -39,7 +39,14 @@ All exact controls use `value` as an object. With an element named "sample" insi
 | sashiko-motif-permutation-rank | order, selected | rank, seekRank, swapSelected |
 | sashiko-nearest-mark-field | cells, selected, mode | minimumDistance, nearestCells, toggleMark |
 
-Each property range/reset and exact algorithm is documented in [Folio A](FOLIO-A.md), [Folio B](FOLIO-B.md), [Folio C](FOLIO-C.md), [Folio D](FOLIO-D.md), [Folio E](FOLIO-E.md) and each component guide. For TypeScript use the matching type-only declaration in the private development source. Native Element.matches stays intact; no shadow property collision.
+| sashiko-patch-boundary-register | cells | area, boundaryEdges, perimeter, toggleCell |
+| sashiko-spool-suffix-reservations | capacities, requests, selected | suffixSlack, feasible, minimumSlack, constrainedSuffixes, unmetBySlot, totalUnmet |
+| sashiko-motif-rotation-canonicalizer | tokens, offset, selected | rotations, canonicalRotation, canonicalOffsets, selectedRotation, isCanonical |
+| sashiko-stitch-orbit-partition | cells, turn, selected, mode | orbits, selectedOrbit, uniformCount, toggleTone |
+| sashiko-palette-graduated-threshold-tray | low, high, selected | samples, classes, classCounts, selectedClass |
+| sashiko-fiber-allocation-exchange | bins, source, destination, amount | total, canTransfer, canUndo, lastResult, transferSelected, undoTransfer |
+
+Each property range/reset and exact algorithm is documented in [Folio A](FOLIO-A.md), [Folio B](FOLIO-B.md), [Folio C](FOLIO-C.md), [Folio D](FOLIO-D.md), [Folio E](FOLIO-E.md), [Folio F](FOLIO-F.md) and each component guide. For TypeScript use the matching type-only declaration in the private development source. Native Element.matches stays intact; no shadow property collision.
 
 No control executes a supplied string, submits a real form, or accesses remote services. Derived state arrays are defensive snapshots or newly computed arrays. A user-visible output may be rounded while canonical numeric values remain exact. The host should keep its own authoritative data model, form action and accessibility labels consistent with its application.
 
