@@ -1,0 +1,30 @@
+name: Native control bug
+description: Report a reproducible local source-preview behavior issue.
+title: "[Control] "
+body:
+  - type: input
+    id: control
+    attributes:
+      label: Exact control tag and commit
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected versus actual behavior
+      description: Use only benign fictional input; include native FormData and keyboard/touch path.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser, viewport, motion preference
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Local reproduction
+      options:
+        - label: This excludes secrets, real records and third-party system testing.
+          required: true
