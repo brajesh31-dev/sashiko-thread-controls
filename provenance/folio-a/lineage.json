@@ -1,0 +1,273 @@
+{
+  "sources": [
+    {
+      "source": "provenance/folio-a/atlas-a.png",
+      "sha256": "d76b56c39cdfff972723b298b32a3c18a88d0df389da229b1f630ebd021e69da",
+      "size": [
+        1536,
+        1024
+      ],
+      "fullyTransparentPixels": 464682
+    },
+    {
+      "source": "provenance/folio-a/atlas-b.png",
+      "sha256": "e4e64bd6276bd96db573ae0718257be3578570493e9ab2340c70cd75e719e0b7",
+      "size": [
+        1536,
+        1024
+      ],
+      "fullyTransparentPixels": 969057
+    },
+    {
+      "source": "provenance/folio-a/atlas-c.png",
+      "sha256": "606d2f9818962bda1ed0ec93de896f7496a1d1730550bf129635036d599eb1a7",
+      "size": [
+        1254,
+        1254
+      ],
+      "fullyTransparentPixels": 449432
+    }
+  ],
+  "assets": [
+    {
+      "asset": "assets/sashiko-a-running-stitch-seam.webp",
+      "source": "provenance/folio-a/atlas-a.png",
+      "box": [
+        0,
+        43,
+        525,
+        445
+      ],
+      "size": [
+        525,
+        402
+      ],
+      "fullyTransparentPixels": 37302,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "c2748fc1209c7497a3715dfb7c070205ecc079aa0b664cded849d871903a0e6c"
+    },
+    {
+      "asset": "assets/sashiko-a-pleat-fold-rack.webp",
+      "source": "provenance/folio-a/atlas-a.png",
+      "box": [
+        533,
+        28,
+        1022,
+        445
+      ],
+      "size": [
+        489,
+        417
+      ],
+      "fullyTransparentPixels": 20578,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "627546986ec67e0d85eab0c7192d244d4e4cd9414255292b7740a00f325da511"
+    },
+    {
+      "asset": "assets/sashiko-a-weave-interlacer.webp",
+      "source": "provenance/folio-a/atlas-a.png",
+      "box": [
+        1029,
+        0,
+        1536,
+        476
+      ],
+      "size": [
+        507,
+        476
+      ],
+      "fullyTransparentPixels": 48857,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "a3f6f476c8a248e4aa9191515e57649232aabe440f022d3f783847d2b37da9b2"
+    },
+    {
+      "asset": "assets/sashiko-a-button-spacing-placket.webp",
+      "source": "provenance/folio-a/atlas-a.png",
+      "box": [
+        8,
+        466,
+        499,
+        1010
+      ],
+      "size": [
+        491,
+        544
+      ],
+      "fullyTransparentPixels": 43020,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "3e2af024be60c1fe0e552ea2847c71329e7de813d756355dbe9e4d6cfecaf8b6"
+    },
+    {
+      "asset": "assets/sashiko-a-embroidery-hoop-path.webp",
+      "source": "provenance/folio-a/atlas-a.png",
+      "box": [
+        501,
+        463,
+        965,
+        1004
+      ],
+      "size": [
+        464,
+        541
+      ],
+      "fullyTransparentPixels": 71790,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "febc0e25d45d259b2d9ff26d752c072bd2f26624c1b97a5cce48cf10e70cffa3"
+    },
+    {
+      "asset": "assets/sashiko-a-stitch-needle.webp",
+      "source": "provenance/folio-a/atlas-b.png",
+      "box": [
+        175,
+        0,
+        378,
+        580
+      ],
+      "size": [
+        203,
+        580
+      ],
+      "fullyTransparentPixels": 79707,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "7804120c1ef29b555a0546a90959f570b1d94a959009759d0574f52030cfea76"
+    },
+    {
+      "asset": "assets/sashiko-a-pleat-strip.webp",
+      "source": "provenance/folio-a/atlas-b.png",
+      "box": [
+        614,
+        0,
+        895,
+        573
+      ],
+      "size": [
+        281,
+        573
+      ],
+      "fullyTransparentPixels": 24611,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "bcb66ed75a1160eeb233e1c4223a0221a08b58eefb7303cbd95faaa06e4b265e"
+    },
+    {
+      "asset": "assets/sashiko-a-warp-ribbon.webp",
+      "source": "provenance/folio-a/atlas-b.png",
+      "box": [
+        1151,
+        0,
+        1355,
+        561
+      ],
+      "size": [
+        204,
+        561
+      ],
+      "fullyTransparentPixels": 16699,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "d63f228b1f748deda257439356c9b5f673abc941a7404c544c0e4897fae6ebd7"
+    },
+    {
+      "asset": "assets/sashiko-a-placket-button.webp",
+      "source": "provenance/folio-a/atlas-b.png",
+      "box": [
+        60,
+        588,
+        499,
+        1024
+      ],
+      "size": [
+        439,
+        436
+      ],
+      "fullyTransparentPixels": 61408,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "c43e719234db916487124a89a68fae67ed7618ecb542b852c5b7b303f39aeab6"
+    },
+    {
+      "asset": "assets/sashiko-a-hoop-eyelet.webp",
+      "source": "provenance/folio-a/atlas-b.png",
+      "box": [
+        578,
+        624,
+        941,
+        996
+      ],
+      "size": [
+        363,
+        372
+      ],
+      "fullyTransparentPixels": 81056,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "bb778c030f177c86da79bd46fdac2bd2e418a8cd06c5d6011e2b3025b28905ee"
+    },
+    {
+      "asset": "assets/sashiko-a-winder-spool.webp",
+      "source": "provenance/folio-a/atlas-b.png",
+      "box": [
+        1015,
+        577,
+        1485,
+        1024
+      ],
+      "size": [
+        470,
+        447
+      ],
+      "fullyTransparentPixels": 65032,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "2302bf2275d80315eeee521cc051d7b2034e7b2e738b7c1be37818e1a7efbf37"
+    },
+    {
+      "asset": "assets/sashiko-a-spool-winder.webp",
+      "source": "provenance/folio-a/atlas-c.png",
+      "box": [
+        22,
+        20,
+        1232,
+        1238
+      ],
+      "size": [
+        1210,
+        1218
+      ],
+      "fullyTransparentPixels": 351111,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "sha256": "7ced7646f29be0a090ce5ada690662381745b7808cca83eeeb59b338bf62479b"
+    }
+  ]
+}
