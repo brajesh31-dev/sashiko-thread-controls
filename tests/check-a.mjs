@@ -17,6 +17,7 @@ for(const item of ITEMS_A){
  const code=s.replace(/data:image\/webp;base64,[A-Za-z0-9+/=]+/g,'ART');
  assert.ok(!/(?:\bAudioContext\b|\bfetch\s*\(|\bXMLHttpRequest\b|\bWebSocket\b|\bnavigator\.clipboard\b|\blocalStorage\b|\bsessionStorage\b|\bwindow\.open\b|\bgeolocation\b|\bimport\b\s*(?:\(|[\w{*])|https?:\/\/)/.test(code));
  assert.ok(!/\b(?:get|set)\s+(?:matches|tagName|id|title|style|dataset|className)\s*\(/.test(code));
+ assert.ok(!/\bappend\s*\(i\)\s*\{/.test(code),'must not shadow native Element.append');if(item.slug==='sashiko-embroidery-hoop-path'){assert.ok(code.includes('appendEyelet(i)')&&readFileSync('controls/'+item.slug+'/index.d.ts','utf8').includes('appendEyelet(i:number):boolean'))}
  const demo=readFileSync('demos/'+item.slug+'/index.html','utf8');assert.ok(demo.includes('class="kicker">'+item.category+'<')&&demo.includes('demo.js'));
  assert.ok(readFileSync('controls/'+item.slug+'/index.d.ts','utf8').includes('HTMLElementTagNameMap'));
 }
