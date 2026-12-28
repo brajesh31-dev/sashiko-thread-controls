@@ -20,7 +20,10 @@ e0.value={length:8,gap:5};const coverage:number=e0.coverage;
 e1.value={count:4,depth:3};const remaining:number=e1.remaining;
 e2.value={pattern:"basket",phase:2};const matrix:boolean[][]=e2.matrix;
 e3.value={count:6,inset:15};const positions:number[]=e3.positions;
-e4.value={path:[0,1,2],closed:true};const length:number=e4.pathLength;e4.undo();e4.append(5);
+e4.value={path:[0,1,2],closed:true};const length:number=e4.pathLength;e4.undo();e4.appendEyelet(5);
+const nativeAppendResult:void=e4.append(document.createElement("span"),"native text");
+// @ts-expect-error native append takes Nodes or strings, not numeric eyelet IDs
+e4.append(5);
 e5.value={turns:24};const layers:number=e5.fullLayers;
 // @ts-expect-error unsupported weave rule
 e2.value={pattern:"other",phase:0};
