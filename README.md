@@ -4,7 +4,7 @@
 
 **A seam is a state.** Six independent native textile-inspired instruments begin a fixed target of 240. The collection is an original fictional material study, not a claim of an authentic historical textile artifact or instructions for real craft fabrication. The Japanese textile term is used as broad inspiration for indigo, stitching and repair, without copying cultural artifacts or protected designs.
 
-**Source-preview status:** Six implemented in Folio A; hosted deployment and browser verification pending. 240 is the fixed target, never a completed count. Private manifest, unlicensed; no public package or release availability.
+**Source-preview status:** Six implemented and verified live in Folio A; hosted deployment, strict TypeScript and actual native browser checks passed. 240 is the fixed target, never a completed count. Private manifest, unlicensed; no public package or release availability.
 
 ## Contents
 
@@ -74,3 +74,8 @@ All full-resolution original PNGs and all twelve original lossless RGBA crops re
 ## Rights and privacy
 
 Original generation records are retained under [provenance](provenance/folio-a/GENERATION.md); every integral crop is verified from exact original RGBA; separately tracked runtime-size derivatives retain measured alpha/composite fidelity. No protected imagery, music, audio generation, external services, real records, storage or clipboard. All toy models are local. The project is not a real textile manufacturing or measurement guide. See [NOTICE](NOTICE.md), [SECURITY](SECURITY.md), [privacy](docs/PRIVACY.md), [release boundary](docs/RELEASE.md). No license grant or registry submission is asserted.
+
+
+## Folio A verified live evidence
+
+At exact repaired source revision `9ef663de3923ca094d82552c375f3eaa9033728a`, [Pages and native verification](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52372805648) passed static checks, strict TypeScript and all six actual Chrome viewport/motion jobs (930/390/320 CSS pixels × normal/reduced motion), including the repaired native HTMLElement.append/appendEyelet contract and official Pages deployment. [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52372805651) passed. The [live interactive gallery](https://brajesh31-dev.github.io/sashiko-thread-controls/) and deployed demos were independently opened in the actual browser. Running Stitch Seam default length8/gap5 displayed64 covered; keyboard End length15/gap5 displayed75; gap Home length15/gap2 displayed90 with actual native form `{length:15,gap:2}`; reset restored length8/gap5 and64. Embroidery Hoop Path default [0,2,4] displayed3 points/87.7; Eyelet6 append gave [0,2,4,5], 4 points/111.5; Close set true and168.8; Undo reopened with closed false and111.5; reset restored3 points/87.7. Four actual security alert lists were empty; main only, no open PRs or issues, 16 topics, Discussions, website and auto-delete setting confirmed. Six distinct controls are implemented and verified live, fixed target240. Independent byte-wide direct HTTP verification of all routes and exact custom404 is deferred due the environment's host access boundary; no exact HTTP byte/404 result is asserted. Actual hosted execution and independently observed interactive browser behavior are separate evidence. This is a verified source preview, not license, release or registry availability.
