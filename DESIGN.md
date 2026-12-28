@@ -27,3 +27,7 @@ A separately moving perimeter pin aligns its tip to unique ordered nodes; four d
 ## Folio E physical mechanisms
 
 A detached brass marker travels to the actual originating token level; the hollow inspection frame spans the true contiguous window and slides over real mark cells. Independent linen tickets rise with completed state or recess when blocked, with actual precedence and deterministic removal. Separate diagram strokes retain both diagonal bits while a shuttle marks the selected orientation. Four distinct original raster tiles reorder by actual lexicographic rank. An original brass ring follows the selected local cell and nearest mark ties remain visible. All models explicitly fictional local data; no craft instructions, real workflow, navigation, targeting or correction claims.
+
+## Folio F physical mechanisms
+
+Original separate patch inserts reveal real exposed-edge geometry and shared edges cancel. Independent spool objects resize by actual available capacity; brass marker follows selected suffix. Each original source-symbol textile tile moves to its true rotation slot with exact lexicographic minima and tie offsets. A hollow brass frame tracks selected cell within the actual disjoint rotation orbit; colored interval zones and two physical brass tabs mark ordered thresholds. Twelve separate original skeins move from actual source to destination bins only on valid conserved transfer and return on rollback. All models local symbolic state; no craft instructions, actual reservations, financial transfer, navigation or real diagnosis.
