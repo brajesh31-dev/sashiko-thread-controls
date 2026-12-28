@@ -1,0 +1,3 @@
+# Original atlas and runtime provenance
+
+Two original generated 1536×1024 RGBA PNG sources; actual alpha-zero pixels 743,376 (Atlas A) and 789,760 (Atlas B), alpha range 0–254. Fifteen exact independent original lossless RGBA crops and nine separately measured lossless runtime derivatives. Original source PNG/crop bytes preserved, no other source artwork reused. Prompts and exact hashes in prompts.json and lineage files. Measured conservative DPR2 dark/light PSNR42.591–51.489dB, alpha IoU minimum0.99926, alpha MAE max0.3302/255. Not actual hosted visual observation. No existing protected artwork, audio, real cultural artifact claims or textile instructions.
