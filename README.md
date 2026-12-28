@@ -2,9 +2,9 @@
 
 ![Original indigo workshop hoop](assets/sashiko-a-embroidery-hoop-path.webp)
 
-**A seam is a state.** Thirty independent native textile-inspired instruments extend a fixed target of 240. The collection is an original fictional material study, not a claim of an authentic historical textile artifact or instructions for real craft fabrication. The Japanese textile term is used as broad inspiration for indigo, stitching and repair, without copying cultural artifacts or protected designs.
+**A seam is a state.** Thirty-six independent native textile-inspired instruments extend a fixed target of 240. The collection is an original fictional material study, not a claim of an authentic historical textile artifact or instructions for real craft fabrication. The Japanese textile term is used as broad inspiration for indigo, stitching and repair, without copying cultural artifacts or protected designs.
 
-**Source-preview status:** Thirty implemented and verified live through Folios A–E, including successful hosted strict TypeScript, actual browser and Pages gates. 240 is the fixed target, never a completed count. Private manifest, unlicensed; no public package or release availability.
+**Source-preview status:** Thirty-six implemented; thirty through Folios A–E previously verified live. Six new Folio F instruments await hosted strict TypeScript, actual browser and Pages gates. 240 is the fixed target, never a completed count. Private manifest, unlicensed; no public package or release availability.
 
 ## Contents
 
@@ -56,6 +56,12 @@
 | [Cross-Stitch Pair Ledger](controls/sashiko-cross-stitch-pair-ledger/README.md) | Two independent diagonal bits per cell, exact empty/single/completed counts and selected diagonal. | [Demo](demos/sashiko-cross-stitch-pair-ledger/index.html) | [JS](controls/sashiko-cross-stitch-pair-ledger/index.js) |
 | [Motif Permutation Rank](controls/sashiko-motif-permutation-rank/README.md) | Four unique textile tile positions with exact lexicographic rank 0–23 and inverse rank seek. | [Demo](demos/sashiko-motif-permutation-rank/index.html) | [JS](controls/sashiko-motif-permutation-rank/index.js) |
 | [Nearest Mark Field](controls/sashiko-nearest-mark-field/README.md) | Editable toy 4×4 marks, selected cell, exact Manhattan minimum and all tied nearest marks. | [Demo](demos/sashiko-nearest-mark-field/index.html) | [JS](controls/sashiko-nearest-mark-field/index.js) |
+| [Patch Boundary Register](controls/sashiko-patch-boundary-register/README.md) | Toggle local marked cells on a 4×4 cloth chart; exact exposed unit edges and perimeter including holes and shared edges. | [Demo](demos/sashiko-patch-boundary-register/index.html) | [JS](controls/sashiko-patch-boundary-register/index.js) |
+| [Spool Suffix Reservations](controls/sashiko-spool-suffix-reservations/README.md) | Six independent fictional capacity and reserve requests; suffix feasibility, signed slack and unmet units with later-index priority. | [Demo](demos/sashiko-spool-suffix-reservations/index.html) | [JS](controls/sashiko-spool-suffix-reservations/index.js) |
+| [Motif Rotation Canonicalizer](controls/sashiko-motif-rotation-canonicalizer/README.md) | Six local symbol tokens, all cyclic shifts and actual lexicographic minimal rotation with every tied offset. | [Demo](demos/sashiko-motif-rotation-canonicalizer/index.html) | [JS](controls/sashiko-motif-rotation-canonicalizer/index.js) |
+| [Stitch Orbit Partition](controls/sashiko-stitch-orbit-partition/README.md) | Editable 4×4 local chart, quarter- or half-turn transformation orbits with actual membership and uniformity. | [Demo](demos/sashiko-stitch-orbit-partition/index.html) | [JS](controls/sashiko-stitch-orbit-partition/index.js) |
+| [Palette Graduated Threshold Tray](controls/sashiko-palette-graduated-threshold-tray/README.md) | Two strictly ordered cut points classify fixed fictional tone samples into three exact intervals with boundary equality convention. | [Demo](demos/sashiko-palette-graduated-threshold-tray/index.html) | [JS](controls/sashiko-palette-graduated-threshold-tray/index.js) |
+| [Fiber Allocation Exchange](controls/sashiko-fiber-allocation-exchange/README.md) | Four local token bins, distinct source/destination and bounded transfer request, exact conservation, rejection and one undo. | [Demo](demos/sashiko-fiber-allocation-exchange/index.html) | [JS](controls/sashiko-fiber-allocation-exchange/index.js) |
 
 **Folio B verified source preview:** [six new distinct original native contracts and evidence](docs/FOLIO-B.md), all 12 implemented controls verified live, target240.
 
@@ -63,7 +69,9 @@
 
 **Folio D verified source preview:** [six additional original native contracts and evidence](docs/FOLIO-D.md), all 24 implemented controls verified live at that checkpoint, target240.
 
-**Folio E verified source preview:** [six additional original native contracts and evidence](docs/FOLIO-E.md), all 30 implemented controls verified live, target240.
+**Folio E verified source preview:** [six additional original native contracts and evidence](docs/FOLIO-E.md), all 30 implemented controls verified live at that checkpoint, target240.
+
+**Folio F candidate:** [six additional original native contracts](docs/FOLIO-F.md), 36 implemented/30 previously verified live, target240.
 
 ## Integration
 
@@ -172,3 +180,9 @@ At exact repaired Folio E source `40d22bfcfbf56c9bc6d3e466609f68199d5a6c01`, [Pa
 Stitch Legend Cascade initially showed ochre/Cell, form tones [indigo,null,ochre] selected2. Clear produced indigo/Collection, [indigo,null,null] selected2. Choosing Panel Linen and then Cell produced linen/Panel, [indigo,linen,null] selected2. Choosing root returned indigo/Collection selected0, actual Inherit option and Clear disabled, native form valid. Window Census Ribbon initial 2/4, max3@3. Start End set start8, count2/4. Width End12 clamped start0, count6/12, max6@1 with canonical native form. Reset restored width4/start0, count2/4.
 
 All four actual open security alert lists were empty. The evidence-only revision sets the static and dynamic gallery count to 30 verified live / fixed target240 with the exact gallery.js content version and existing hosted dynamic-label regressions. Independent direct byte-wide HTTP and exact custom404 checks remain deferred due host access boundary; no result is asserted. No release, public registry or licensing grant.
+
+## Folio E final evidence and Folio F candidate
+
+Exact final E evidence source `d3e9d18233f2e15faccd545e897efe481e391076` passed [native/Pages](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52406422073) and [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52406422050). Actual normal public reload settled at 30 verified live / 240 fixed target · source preview, 30/30 entries; About30, website, 16 topics, Discussions and auto-delete verified. Only main, no open PRs or issues. Independent wide direct HTTP byte and exact custom404 checks remain deferred due host access boundary; no result asserted.
+
+Folio F candidate adds six original native instruments, 36 implemented/30 previously verified live, fixed target240. All 330 protected earlier component/source/art/demos/types/guide/provenance paths remain exact. 37 intended canonical routes. The actual local source-model oracle covers 108,926 independent F state combinations. Native browser/strict TypeScript and Pages/CodeQL verification for these six is pending. The preview has no distribution, license or registry claim. See [Folio F contracts](docs/FOLIO-F.md) and [original art lineage](provenance/folio-f/lineage.json).
