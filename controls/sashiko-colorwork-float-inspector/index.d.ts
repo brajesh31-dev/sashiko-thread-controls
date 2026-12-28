@@ -1,0 +1,3 @@
+// Type-only contract; native index.js registers the independent element.
+export interface SashikoColorworkFloatInspectorElement extends HTMLElement { value:{cells:boolean[];axis:"row"|"column";line:number;threshold:number}; readonly lineCells:number[];readonly runs:{tone:boolean;start:number;end:number;length:number}[];readonly longestRun:number;readonly longestTies:{tone:boolean;start:number;end:number;length:number}[];readonly flaggedRuns:{tone:boolean;start:number;end:number;length:number}[];toggleCell(i:number):boolean; }
+declare global {interface HTMLElementTagNameMap { "sashiko-colorwork-float-inspector":SashikoColorworkFloatInspectorElement; }}
