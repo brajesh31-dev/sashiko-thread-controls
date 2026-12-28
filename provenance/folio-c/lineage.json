@@ -1,0 +1,264 @@
+{
+  "sources": [
+    {
+      "source": "provenance/folio-c/atlas-a.png",
+      "sha256": "6b582d573d781663e04724c71ff23a62a3bb6a46d5c087b801d111bc3bcce381",
+      "size": [
+        1774,
+        887
+      ],
+      "fullyTransparentPixels": 406236
+    },
+    {
+      "source": "provenance/folio-c/atlas-b.png",
+      "sha256": "018dc381c3b597d75888d46cc565965c980bb60d52ace6402bdeedc03b9d9369",
+      "size": [
+        1536,
+        1024
+      ],
+      "fullyTransparentPixels": 1003202
+    }
+  ],
+  "assets": [
+    {
+      "asset": "assets/sashiko-c-chart-reading-shuttle.webp",
+      "source": "provenance/folio-c/atlas-a.png",
+      "box": [
+        27,
+        20,
+        542,
+        507
+      ],
+      "size": [
+        515,
+        487
+      ],
+      "fullyTransparentPixels": 19097,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "sha256": "ae95dafcc81da2c42214daa1db70bb7e01dc3a8801f32b274d195a19a97526fa"
+    },
+    {
+      "asset": "assets/sashiko-c-darning-patch-planner.webp",
+      "source": "provenance/folio-c/atlas-a.png",
+      "box": [
+        580,
+        20,
+        1040,
+        490
+      ],
+      "size": [
+        460,
+        470
+      ],
+      "fullyTransparentPixels": 19306,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "sha256": "9d22a3a1a6eec031d24f02179be553fb86508d658625ca81c7612a55589e3e6d"
+    },
+    {
+      "asset": "assets/sashiko-c-motif-legend-key.webp",
+      "source": "provenance/folio-c/atlas-a.png",
+      "box": [
+        1080,
+        56,
+        1768,
+        475
+      ],
+      "size": [
+        688,
+        419
+      ],
+      "fullyTransparentPixels": 23326,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "sha256": "b48947a4c3913678155da6ba60bf158d5f6399f7d240aa894bc4905296bc629b"
+    },
+    {
+      "asset": "assets/sashiko-c-selvedge-sampling-rail.webp",
+      "source": "provenance/folio-c/atlas-a.png",
+      "box": [
+        0,
+        590,
+        576,
+        810
+      ],
+      "size": [
+        576,
+        220
+      ],
+      "fullyTransparentPixels": 13433,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "sha256": "45aa525eecd26c7d10fe58ee82eb2380558044752a60aa8437f76ab5762d469b"
+    },
+    {
+      "asset": "assets/sashiko-c-nested-stitch-expansion-card.webp",
+      "source": "provenance/folio-c/atlas-a.png",
+      "box": [
+        580,
+        535,
+        1077,
+        861
+      ],
+      "size": [
+        497,
+        326
+      ],
+      "fullyTransparentPixels": 16067,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "sha256": "b872628803418aff53da5a4eefd50c8b3bbce69879df54294422af8a94a2d370"
+    },
+    {
+      "asset": "assets/sashiko-c-colorwork-float-inspector.webp",
+      "source": "provenance/folio-c/atlas-a.png",
+      "box": [
+        1090,
+        515,
+        1774,
+        862
+      ],
+      "size": [
+        684,
+        347
+      ],
+      "fullyTransparentPixels": 23333,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "sha256": "b2cb294041570fa3fbdbede575e007d2c9d5a582a5817d2a99acbb67ce09bf7e"
+    },
+    {
+      "asset": "assets/sashiko-c-reading-shuttle.webp",
+      "source": "provenance/folio-c/atlas-b.png",
+      "box": [
+        10,
+        225,
+        530,
+        344
+      ],
+      "size": [
+        520,
+        119
+      ],
+      "fullyTransparentPixels": 27771,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "3356fd1851984710f9420d8b539e636004302caf148a3af1ee47d5ad796170d8"
+    },
+    {
+      "asset": "assets/sashiko-c-repair-patch.webp",
+      "source": "provenance/folio-c/atlas-b.png",
+      "box": [
+        543,
+        48,
+        989,
+        488
+      ],
+      "size": [
+        446,
+        440
+      ],
+      "fullyTransparentPixels": 12569,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "727e4e9513f06e9783ed1d615bf378b5bbf4f6848e1918c525863dbfa81ebf9c"
+    },
+    {
+      "asset": "assets/sashiko-c-legend-tab.webp",
+      "source": "provenance/folio-c/atlas-b.png",
+      "box": [
+        1018,
+        137,
+        1524,
+        404
+      ],
+      "size": [
+        506,
+        267
+      ],
+      "fullyTransparentPixels": 34234,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "98a035cbb04083575d23e84f70748aa3c5fabc781f52a7e8c84dd9e147e36aa3"
+    },
+    {
+      "asset": "assets/sashiko-c-sampling-pin.webp",
+      "source": "provenance/folio-c/atlas-b.png",
+      "box": [
+        44,
+        702,
+        499,
+        821
+      ],
+      "size": [
+        455,
+        119
+      ],
+      "fullyTransparentPixels": 32122,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "82c52fa1afb9fa276e6e26b18b8710456c5a3848e8243fac0333abe8230bcbff"
+    },
+    {
+      "asset": "assets/sashiko-c-expansion-token.webp",
+      "source": "provenance/folio-c/atlas-b.png",
+      "box": [
+        548,
+        545,
+        986,
+        973
+      ],
+      "size": [
+        438,
+        428
+      ],
+      "fullyTransparentPixels": 12991,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "f60e8a9ff7dedd3567072e6f708808b27c83322ce6bc14c2c9ba761f892e7059"
+    },
+    {
+      "asset": "assets/sashiko-c-float-marker.webp",
+      "source": "provenance/folio-c/atlas-b.png",
+      "box": [
+        1020,
+        716,
+        1511,
+        846
+      ],
+      "size": [
+        491,
+        130
+      ],
+      "fullyTransparentPixels": 28705,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "a728b82e00dea43582aab3a6ee394a103bcbd03f850c0b229a129aad7cb91e99"
+    }
+  ]
+}
