@@ -28,7 +28,7 @@ Native ranges change actual count of individually rendered button layers and rea
 
 ## [Embroidery Hoop Path](../controls/sashiko-embroidery-hoop-path/README.md)
 
-Path array distinct zero-based eyelet IDs0–7, closed boolean. Closure requires at least3. points is copied real fixed normalized coordinates and explicit first point when closed. pathLength is successive Euclidean toy lengths. append(i) rejects duplicate, invalid, disabled and closed; undo opens closed path first, else removes final point. Reset [0,2,4], open.
+Path array distinct zero-based eyelet IDs0–7, closed boolean. Closure requires at least3. points is copied real fixed normalized coordinates and explicit first point when closed. pathLength is successive Euclidean toy lengths. appendEyelet(i) rejects duplicate, invalid, disabled and closed; undo opens closed path first, else removes final point. Reset [0,2,4], open.
 
 Direct native eyelet buttons and separate labeled selector/Append support touch and keyboard, close checkbox, Undo. Real SVG polyline runs through exact eyelet positions. All state local, no navigation/routing service.
 
@@ -39,3 +39,5 @@ Turns integer0–48; fullLayers=floor(turns/12), remainder=turns%12. Reset0. Vis
 Native range and Wind/Unwind buttons commit real reversible state, independent original spool rotates 30° per turn and layer bars fill; limits disable boundary actions. No motor, real equipment or physical instruction.
 
 See [browser fixture](../tests/browser-a.mjs), [model oracle](../tests/model-a.mjs), [original exact artwork](../provenance/folio-a/lineage.json).
+
+Native DOM method boundary: `append(...nodes)` remains the inherited HTMLElement method, for adding light-DOM Nodes or strings. `appendEyelet(i)` is the distinct numbered-eyelet action; native child insertion never mutates the path value. The native browser and strict TypeScript fixtures check this interface.
