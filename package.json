@@ -77,12 +77,36 @@
     "./sashiko-colorwork-float-inspector": {
       "types": "./controls/sashiko-colorwork-float-inspector/index.d.ts",
       "default": "./controls/sashiko-colorwork-float-inspector/index.js"
+    },
+    "./sashiko-corner-stitch-register": {
+      "types": "./controls/sashiko-corner-stitch-register/index.d.ts",
+      "default": "./controls/sashiko-corner-stitch-register/index.js"
+    },
+    "./sashiko-patch-edge-match-tray": {
+      "types": "./controls/sashiko-patch-edge-match-tray/index.d.ts",
+      "default": "./controls/sashiko-patch-edge-match-tray/index.js"
+    },
+    "./sashiko-block-majority-proof": {
+      "types": "./controls/sashiko-block-majority-proof/index.d.ts",
+      "default": "./controls/sashiko-block-majority-proof/index.js"
+    },
+    "./sashiko-parity-chart-proof": {
+      "types": "./controls/sashiko-parity-chart-proof/index.d.ts",
+      "default": "./controls/sashiko-parity-chart-proof/index.js"
+    },
+    "./sashiko-motif-period-finder": {
+      "types": "./controls/sashiko-motif-period-finder/index.d.ts",
+      "default": "./controls/sashiko-motif-period-finder/index.js"
+    },
+    "./sashiko-defect-region-inspector": {
+      "types": "./controls/sashiko-defect-region-inspector/index.d.ts",
+      "default": "./controls/sashiko-defect-region-inspector/index.js"
     }
   },
   "scripts": {
-    "check": "node tests/check-a.mjs && node tests/model-a.mjs && node tests/check-b.mjs && node tests/model-b.mjs && node tests/check-c.mjs && node tests/model-c.mjs",
-    "test": "node tests/browser-a.mjs && node tests/browser-b.mjs && node tests/browser-c.mjs",
-    "typecheck": "tsc --noEmit -p tests/tsconfig-a.json && tsc --noEmit -p tests/tsconfig-b.json && tsc --noEmit -p tests/tsconfig-c.json"
+    "check": "node tests/check-a.mjs && node tests/model-a.mjs && node tests/check-b.mjs && node tests/model-b.mjs && node tests/check-c.mjs && node tests/model-c.mjs && node tests/check-d.mjs && node tests/model-d.mjs",
+    "test": "node tests/browser-a.mjs && node tests/browser-b.mjs && node tests/browser-c.mjs && node tests/browser-d.mjs",
+    "typecheck": "tsc --noEmit -p tests/tsconfig-a.json && tsc --noEmit -p tests/tsconfig-b.json && tsc --noEmit -p tests/tsconfig-c.json && tsc --noEmit -p tests/tsconfig-d.json"
   },
   "devDependencies": {
     "playwright": "1.62.1",
