@@ -1,0 +1,13 @@
+# Design language: cloth as a native state interface
+
+The source preview is an imagined textile workshop, with deep indigo woven cloth, warm oak, brushed brass, unbleached linen and quiet off-white stitches. The collection is original fictional product imagery, not a representation of authentic historical artifacts or instructions for traditional craft. Shapes and material texture speak through real state: a separate needle marks the first stitch, fold pieces occupy a strip whose actual width varies, two ribbon layers exchange paint order, wooden buttons reposition vertically, actual thread connects eyelets, and a separately mounted round bobbin rotates. No imported logos or external art.
+
+## Material, motion and layer order
+
+Use the original generated stages only as immobile surfaces; the moving objects are separate verified lossless original crops or separately tracked lossless runtime-size derivatives. Attach motion to the actual canonical value and derived geometry. Avoid a fixed installed needle, button or spool hiding under a moving counterpart. The frontal spool base replaces an unsuitable side-on cradle from the first generated stage atlas: an end-on disc cannot be honestly registered onto a horizontal side-view axle. The replacement has a single empty front-facing circular aperture and visible central axle peg. Preserve both actual generated source sheets and the accepted replacement provenance, not the unused crop as a false released asset.
+
+The gallery's responsive layout has native control labels and actual original artwork, no color-only encoding. Warm cream focus outline is distinct against indigo. Users who request reduced motion see the final same positions without movement. Native text and actual computed outputs provide equivalent state regardless of image support.
+
+## Visual review requirements
+
+At each width 930/390/320, inspect shadow DOM geometry, actual moving piece registration, text readability, touch target hit position and disabled state. CSS transition endpoints must be verified after actual settling, not merely after input event. If original material image cannot match the state geometry, correct the original layer selection before publication. Do not simulate user progress or claim deployment from a source screenshot.
