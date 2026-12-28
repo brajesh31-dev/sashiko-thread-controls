@@ -2,9 +2,9 @@
 
 ![Original indigo workshop hoop](assets/sashiko-a-embroidery-hoop-path.webp)
 
-**A seam is a state.** Eighteen independent native textile-inspired instruments extend a fixed target of 240. The collection is an original fictional material study, not a claim of an authentic historical textile artifact or instructions for real craft fabrication. The Japanese textile term is used as broad inspiration for indigo, stitching and repair, without copying cultural artifacts or protected designs.
+**A seam is a state.** Twenty-four independent native textile-inspired instruments extend a fixed target of 240. The collection is an original fictional material study, not a claim of an authentic historical textile artifact or instructions for real craft fabrication. The Japanese textile term is used as broad inspiration for indigo, stitching and repair, without copying cultural artifacts or protected designs.
 
-**Source-preview status:** Eighteen implemented and verified live through Folios A–C, including successful hosted strict TypeScript, actual browser and Pages gates. 240 is the fixed target, never a completed count. Private manifest, unlicensed; no public package or release availability.
+**Source-preview status:** Twenty-four implemented; eighteen through Folios A–C previously verified live. Six new Folio D instruments await hosted strict TypeScript, actual browser and Pages gates. 240 is the fixed target, never a completed count. Private manifest, unlicensed; no public package or release availability.
 
 ## Contents
 
@@ -44,10 +44,18 @@
 | [Selvedge Sampling Rail](controls/sashiko-selvedge-sampling-rail/README.md) | Select every kth fixed slot with a phase offset; actual selected indices, sample count and moving inspection pin. | [Demo](demos/sashiko-selvedge-sampling-rail/index.html) | [JS](controls/sashiko-selvedge-sampling-rail/index.js) |
 | [Nested Stitch Expansion Card](controls/sashiko-nested-stitch-expansion-card/README.md) | Two fixed symbolic groups and independent repeat counts expand into a real finite sequence of original textile tokens. | [Demo](demos/sashiko-nested-stitch-expansion-card/index.html) | [JS](controls/sashiko-nested-stitch-expansion-card/index.js) |
 | [Colorwork Float Inspector](controls/sashiko-colorwork-float-inspector/README.md) | Inspect a real editable local 4×6 two-tone chart along a row or column; exact run lengths, longest ties and threshold flags. | [Demo](demos/sashiko-colorwork-float-inspector/index.html) | [JS](controls/sashiko-colorwork-float-inspector/index.js) |
+| [Corner Stitch Register](controls/sashiko-corner-stitch-register/README.md) | Divide a fictional closed rectangular outline into horizontal and vertical intervals, with unique corner nodes and actual selected ordinal. | [Demo](demos/sashiko-corner-stitch-register/index.html) | [JS](controls/sashiko-corner-stitch-register/index.js) |
+| [Patch Edge Match Tray](controls/sashiko-patch-edge-match-tray/README.md) | Four original cloth tiles rotate independently; actual fixed neighbor edge-signature equality and seam matches, no auto solver. | [Demo](demos/sashiko-patch-edge-match-tray/index.html) | [JS](controls/sashiko-patch-edge-match-tray/index.js) |
+| [Block Majority Proof](controls/sashiko-block-majority-proof/README.md) | Editable local 6×6 two-tone chart maps each non-overlapping 2×2 block into one real 3×3 majority cell, configurable ties. | [Demo](demos/sashiko-block-majority-proof/index.html) | [JS](controls/sashiko-block-majority-proof/index.js) |
+| [Parity Chart Proof](controls/sashiko-parity-chart-proof/README.md) | Editable fictional 4×4 Boolean chart, exact row/column parity flags and intersection candidate only when one odd row and column. | [Demo](demos/sashiko-parity-chart-proof/index.html) | [JS](controls/sashiko-parity-chart-proof/index.js) |
+| [Motif Period Finder](controls/sashiko-motif-period-finder/README.md) | Find the smallest exact period dividing12 in a finite editable fictional two-tone sequence, actual repeated groups and moving boundary tab. | [Demo](demos/sashiko-motif-period-finder/index.html) | [JS](controls/sashiko-motif-period-finder/index.js) |
+| [Defect Region Inspector](controls/sashiko-defect-region-inspector/README.md) | Actual 4-neighbor connected region labeling of a fictional editable 4×4 marked chart, deterministic sizes/ties and selected region. | [Demo](demos/sashiko-defect-region-inspector/index.html) | [JS](controls/sashiko-defect-region-inspector/index.js) |
 
 **Folio B verified source preview:** [six new distinct original native contracts and evidence](docs/FOLIO-B.md), all 12 implemented controls verified live, target240.
 
-**Folio C verified source preview:** [six additional original native contracts and evidence](docs/FOLIO-C.md), all 18 implemented controls verified live, target240.
+**Folio C verified source preview:** [six additional original native contracts and evidence](docs/FOLIO-C.md), all 18 implemented controls verified live at that checkpoint, target240.
+
+**Folio D candidate:** [six additional original native contracts](docs/FOLIO-D.md), 24 implemented/18 previously verified live, target240.
 
 ## Integration
 
@@ -128,3 +136,9 @@ At exact repaired Folio C source `4afd16e33800deac5bdf2ced783cec8c4c877d2b`, [Pa
 Independent live browser interaction: Chart Reading Shuttle default ordinal index5, serpentine, displayed row2/column3/B; straight traversal displayed row2/column2/A with unchanged index5; serpentine restored B. Next selected index6, displayed row2/column2/A; native reset restored index5/B. Darning Patch Planner began 0/7 repaired, 0 overlap. Place at row0/column0 produced 3/7, duplicate Place disabled. Select displayed row2/column2 (actual values1,1), Place produced 6/7, 1 overlapping cell; Cell6 showed two coverings, committed anchors [{row:0,col:0},{row:1,col:1}], duplicate Place disabled. Remove returned 3/7, 0 overlap; native reset restored 0, empty anchors and draft0,0.
 
 All four actual open security alert lists were empty, only main remained, no open PRs/issues, 16 topics, website, Discussions and auto-delete confirmed. The status-only evidence revision changes the static and dynamic gallery label to 18 verified live / fixed target240 and uses the exact gallery.js SHA-256 short content version, with a hosted dynamic-label regression. Independent direct byte-wide HTTP and exact custom404 evidence remain deferred due host access boundary; no result is asserted. This is a source preview, with no licensing grant, public registry or release claim.
+
+## Folio C final evidence and Folio D candidate
+
+Exact final C evidence source `2290ef77e82920a72e97b0f857369c9506efa41c` passed [native/Pages](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52393563606) and [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52393563638). Actual public reload settled at 18 verified live / 240 fixed target · source preview, 18/18 entries; About18, website, 16 topics, Discussions and auto-delete confirmed. Independent wide direct HTTP byte and exact custom404 verification deferred due host access boundary; no result asserted.
+
+Folio D candidate adds six original native instruments, 24 implemented/18 previously verified live, fixed target240. All 192 protected earlier component/source/art/demos/types/guide/provenance paths remain exact. 25 intended canonical routes. The actual local source-model oracle covers 10,851 independent D state combinations. Native browser/strict TypeScript and Pages/CodeQL verification for these six is pending. The preview has no distribution, license or registry claim. See [Folio D contracts](docs/FOLIO-D.md) and [original art lineage](provenance/folio-d/lineage.json).
