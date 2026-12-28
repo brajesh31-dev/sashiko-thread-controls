@@ -23,3 +23,7 @@ The chart shuttle moves to the actual traversed cell rather than illustrating a 
 ## Folio D physical mechanisms
 
 A separately moving perimeter pin aligns its tip to unique ordered nodes; four distinct original raster tiles rotate independently with their orientation marks and actual seam compatibility. A true 2×2 inspection frame follows the chosen majority block. Independent row/column parity flags mark a single intersection candidate without any correction or security claim. The period tab follows the smallest exact repeat boundary, and a detached region ring follows the first cell in the selected deterministic region. Models are fictional local state only.
+
+## Folio E physical mechanisms
+
+A detached brass marker travels to the actual originating token level; the hollow inspection frame spans the true contiguous window and slides over real mark cells. Independent linen tickets rise with completed state or recess when blocked, with actual precedence and deterministic removal. Separate diagram strokes retain both diagonal bits while a shuttle marks the selected orientation. Four distinct original raster tiles reorder by actual lexicographic rank. An original brass ring follows the selected local cell and nearest mark ties remain visible. All models explicitly fictional local data; no craft instructions, real workflow, navigation, targeting or correction claims.
