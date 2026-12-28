@@ -13,7 +13,7 @@ The 450px maximum CSS stage bounds the expected image dimensions. Moving parts u
 | Eyelet | 363×372 | 143×147 | 130,646 | 18,176 | 53.108 / 50.619 | 1.0 |
 | Frontal spool stage | 1210×1218 | 900×906 | 1,815,992 | 1,046,674 | exact / exact | 1.0 |
 
-Metrics compare original rendered directly to conservative DPR2 test rectangle versus derivative rendered to same rectangle, composited against dark indigo (#101c29) and light linen (#e9dec6). Alpha MAE ≤0.26312 of 255. Exact source/crop hashes and decoded derivative bytes verified. This is measurable offline fidelity evidence; actual hosted Chrome visual quality remains to be confirmed before publication.
+Metrics compare original rendered directly to conservative DPR2 test rectangle versus derivative rendered to same rectangle, composited against dark indigo (#101c29) and light linen (#e9dec6). Alpha MAE ≤0.26312 of 255. Exact source/crop hashes and decoded derivative bytes verified. This is measurable offline fidelity evidence; actual hosted Chrome and independent live browser interaction checks passed for the source preview; these are separate from the offline numerical comparison and not a pixel-wide direct HTTP result.
 
 [Full runtime ledger](../provenance/folio-a/runtime-lineage.json) · [Original crop lineage](../provenance/folio-a/lineage.json) · [Derivation](../provenance/folio-a/optimize-runtime.py) · [Independent verify](../provenance/folio-a/check-runtime.py).
 
