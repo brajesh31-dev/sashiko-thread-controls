@@ -30,3 +30,7 @@ Two new original generated RGBA PNG sources (406,236 and 1,003,202 fully transpa
 ## Folio D local runtime sizing
 
 Two new original transparent RGBA generated sources (592,802 and 825,848 fully transparent pixels); fifteen exact original lossless RGBA crops, nine separately tracked lossless runtime derivatives. Conservative DPR2 dark/light PSNR46.721–57.136dB, minimum alpha threshold IoU approximately0.99619, max alpha MAE0.2396/255. [Original crop lineage](../provenance/folio-d/lineage.json), [runtime sizing measurements](../provenance/folio-d/runtime-lineage.json). Prior A–C art unchanged; actual D hosted browser visual checks passed. [Independent live interaction evidence](FOLIO-D.md#folio-d-hosted-and-independent-live-evidence) is separate from offline derivative metrics.
+
+## Folio E local runtime sizing
+
+Two new original transparent RGBA generated sources (430,547 and 850,285 fully transparent pixels); fifteen exact original lossless RGBA crops, eight separately tracked lossless runtime derivatives. Original hollow frame retains full-resolution crop for width stretching. Conservative DPR2 dark/light composite PSNR47.835–57.261dB, minimum alpha threshold IoU approximately0.99964, maximum alpha MAE0.151/255. [Original crop lineage](../provenance/folio-e/lineage.json), [runtime sizing measurements](../provenance/folio-e/runtime-lineage.json). Prior A–D art unchanged; actual E hosted browser visual checks pending.
