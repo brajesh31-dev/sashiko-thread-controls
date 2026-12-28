@@ -1,0 +1,7 @@
+# Local source usage
+
+This is an original unlicensed source preview, not an installable package. If authorized to inspect the source locally, load a standalone module in an HTTP-served local project and use the exact tag from the [catalogue](../README.md#catalogue). Direct file loading of ES modules may be restricted by browser origin policy; use an ordinary authorized local development server. Never disable browser protections to load a source preview.
+
+Example: [Running Stitch Seam](../demos/sashiko-running-stitch-seam/index.html) registers only that control through the shared demo host. Its exact source [index.js](../controls/sashiko-running-stitch-seam/index.js) contains the verified original artwork or traceable lossless runtime-size derivatives and runtime; [type-only declaration](../controls/sashiko-running-stitch-seam/index.d.ts) is separate. No external runtime module is imported. Read value once the native definition is registered. A native form name is required to obtain a FormData entry. A source manifest subpath is only a private development contract, not a public registry install command.
+
+For development the private manifest pins Playwright and TypeScript. Hosted verification installs development dependencies with scripts disabled; runtime remains dependency-free. The hosted matrix uses an already existing Chrome executable. No installer, browser security bypass, registry submission or license grant is provided.
