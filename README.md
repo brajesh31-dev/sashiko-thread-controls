@@ -4,7 +4,7 @@
 
 **A seam is a state.** Eighteen independent native textile-inspired instruments extend a fixed target of 240. The collection is an original fictional material study, not a claim of an authentic historical textile artifact or instructions for real craft fabrication. The Japanese textile term is used as broad inspiration for indigo, stitching and repair, without copying cultural artifacts or protected designs.
 
-**Source-preview status:** Eighteen implemented; twelve Folio A and B controls previously verified live. Six new Folio C controls await hosted deployment, strict TypeScript and actual browser verification. 240 is the fixed target, never a completed count. Private manifest, unlicensed; no public package or release availability.
+**Source-preview status:** Eighteen implemented and verified live through Folios A–C, including successful hosted strict TypeScript, actual browser and Pages gates. 240 is the fixed target, never a completed count. Private manifest, unlicensed; no public package or release availability.
 
 ## Contents
 
@@ -47,7 +47,7 @@
 
 **Folio B verified source preview:** [six new distinct original native contracts and evidence](docs/FOLIO-B.md), all 12 implemented controls verified live, target240.
 
-**Folio C candidate:** [six additional original native contracts](docs/FOLIO-C.md), 18 implemented/12 previously verified live, target240.
+**Folio C verified source preview:** [six additional original native contracts and evidence](docs/FOLIO-C.md), all 18 implemented controls verified live, target240.
 
 ## Integration
 
@@ -119,4 +119,12 @@ New models add actual chart traversal, transactional overlapping patch placement
 
 ## Folio B final metadata/cache verification and Folio C boundary
 
-Exact cache-repaired final B source `999334e811724e5004997bd64804d64eef934e7d` passed [native/Pages](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52385755905) and [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52385755823). Actual settled live gallery dynamic text was twelve verified live / 240 fixed target, all 12/12 entries present; About12, website, 16 topics, Discussions and auto-delete confirmed. Direct byte-wide HTTP/404 remains explicitly deferred across host access boundary, no bypass or exact result claim. Folio C has 18 implemented source controls, twelve previously verified live until actual hosted verification.
+Exact cache-repaired final B source `999334e811724e5004997bd64804d64eef934e7d` passed [native/Pages](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52385755905) and [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52385755823). Actual settled live gallery dynamic text was twelve verified live / 240 fixed target, all 12/12 entries present; About12, website, 16 topics, Discussions and auto-delete confirmed. Direct byte-wide HTTP/404 remains explicitly deferred across host access boundary, no bypass or exact result claim. At that historical B checkpoint, Folio C was implemented and awaited verification.
+
+## Folio C verified live source preview
+
+At exact repaired Folio C source `4afd16e33800deac5bdf2ced783cec8c4c877d2b`, [Pages and native verification](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52392370359) passed static checks, strict TypeScript, six actual Chrome viewport/motion jobs (930/390/320 CSS pixels × normal/reduced motion) and official deployment. [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52392370279) passed. The actual public gallery displayed all 18/18 entries.
+
+Independent live browser interaction: Chart Reading Shuttle default ordinal index5, serpentine, displayed row2/column3/B; straight traversal displayed row2/column2/A with unchanged index5; serpentine restored B. Next selected index6, displayed row2/column2/A; native reset restored index5/B. Darning Patch Planner began 0/7 repaired, 0 overlap. Place at row0/column0 produced 3/7, duplicate Place disabled. Select displayed row2/column2 (actual values1,1), Place produced 6/7, 1 overlapping cell; Cell6 showed two coverings, committed anchors [{row:0,col:0},{row:1,col:1}], duplicate Place disabled. Remove returned 3/7, 0 overlap; native reset restored 0, empty anchors and draft0,0.
+
+All four actual open security alert lists were empty, only main remained, no open PRs/issues, 16 topics, website, Discussions and auto-delete confirmed. The status-only evidence revision changes the static and dynamic gallery label to 18 verified live / fixed target240 and uses the exact gallery.js SHA-256 short content version, with a hosted dynamic-label regression. Independent direct byte-wide HTTP and exact custom404 evidence remain deferred due host access boundary; no result is asserted. This is a source preview, with no licensing grant, public registry or release claim.
