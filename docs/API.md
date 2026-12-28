@@ -1,0 +1,16 @@
+# Native API pattern
+
+All exact controls use `value` as an object. With an element named "sample" inside a native form, FormData contains the canonical JSON string. Do not interpret formatted text output as full precision state. User actions emit native composed bubbling input/change with no fabricated `detail`. Listen to both if live preview and committed state are needed; reading current element value is canonical. Programmatic valid assignment is silent. Reset follows the form's native reset callback; disabled fieldsets call formDisabledCallback. Independent instances maintain private state. 
+ 
+| Native tag | Canonical value | Derived contract |
+| --- | --- | --- |
+| sashiko-running-stitch-seam | length, gap | coverage |
+| sashiko-pleat-fold-rack | count, depth | remaining, takeUp |
+| sashiko-weave-interlacer | pattern, phase | matrix |
+| sashiko-button-spacing-placket | count, inset | spacing, positions |
+| sashiko-embroidery-hoop-path | path, closed | points, pathLength, append, undo |
+| sashiko-spool-winder | turns | fullLayers, remainder |
+
+Each property range/reset and exact algorithm is documented in [Folio A](FOLIO-A.md) and its component guide. For TypeScript use the matching type-only declaration in the private development source. Native Element.matches stays intact; no shadow property collision.
+
+No control executes a supplied string, submits a real form, or accesses remote services. Derived state arrays are defensive snapshots or newly computed arrays. A user-visible output may be rounded while canonical numeric values remain exact. The host should keep its own authoritative data model, form action and accessibility labels consistent with its application.
