@@ -2,9 +2,9 @@
 
 ![Original indigo workshop hoop](assets/sashiko-a-embroidery-hoop-path.webp)
 
-**A seam is a state.** Six independent native textile-inspired instruments begin a fixed target of 240. The collection is an original fictional material study, not a claim of an authentic historical textile artifact or instructions for real craft fabrication. The Japanese textile term is used as broad inspiration for indigo, stitching and repair, without copying cultural artifacts or protected designs.
+**A seam is a state.** Twelve independent native textile-inspired instruments extend a fixed target of 240. The collection is an original fictional material study, not a claim of an authentic historical textile artifact or instructions for real craft fabrication. The Japanese textile term is used as broad inspiration for indigo, stitching and repair, without copying cultural artifacts or protected designs.
 
-**Source-preview status:** Six implemented and verified live in Folio A; hosted deployment, strict TypeScript and actual native browser checks passed. 240 is the fixed target, never a completed count. Private manifest, unlicensed; no public package or release availability.
+**Source-preview status:** Twelve implemented; six Folio A controls previously verified live. Six new Folio B controls await hosted deployment, strict TypeScript and actual browser verification. 240 is the fixed target, never a completed count. Private manifest, unlicensed; no public package or release availability.
 
 ## Contents
 
@@ -32,6 +32,14 @@
 | [Button Spacing Placket](controls/sashiko-button-spacing-placket/README.md) | Evenly space independently rendered buttons on a physical indigo placket, using exact count and inset. | [Demo](demos/sashiko-button-spacing-placket/index.html) | [JS](controls/sashiko-button-spacing-placket/index.js) |
 | [Embroidery Hoop Path](controls/sashiko-embroidery-hoop-path/README.md) | Select an ordered route through eight eyelet points on an indigo hoop, actual thread polyline and length with undo. | [Demo](demos/sashiko-embroidery-hoop-path/index.html) | [JS](controls/sashiko-embroidery-hoop-path/index.js) |
 | [Spool Winder](controls/sashiko-spool-winder/README.md) | A bounded manual winding model with a genuinely moving separate bobbin, exact full layers and remaining turns. | [Demo](demos/sashiko-spool-winder/index.html) | [JS](controls/sashiko-spool-winder/index.js) |
+| [Motif Phase Register](controls/sashiko-motif-phase-register/README.md) | Align two actual repeating graphic motif strips; normalized phase and nearest signed alignment are derived from one period. | [Demo](demos/sashiko-motif-phase-register/index.html) | [JS](controls/sashiko-motif-phase-register/index.js) |
+| [Hem Allowance Profile](controls/sashiko-hem-allowance-profile/README.md) | Four contiguous toy edge segments have independent inset depths, actual stepped silhouette and exact retained area. | [Demo](demos/sashiko-hem-allowance-profile/index.html) | [JS](controls/sashiko-hem-allowance-profile/index.js) |
+| [Thread Color Splice](controls/sashiko-thread-color-splice/README.md) | Ordered 24-unit thread segments with actual proportional color spans, split, recolor, adjacent merge and one-step undo. | [Demo](demos/sashiko-thread-color-splice/index.html) | [JS](controls/sashiko-thread-color-splice/index.js) |
+| [Notch Register Strips](controls/sashiko-notch-register-strips/README.md) | Two independent original strips with actual discrete notch correspondence, signed offset and bounded match tolerance. | [Demo](demos/sashiko-notch-register-strips/index.html) | [JS](controls/sashiko-notch-register-strips/index.js) |
+| [Miter Border Sampler](controls/sashiko-miter-border-sampler/README.md) | Actual inset border area and two distinct corner seam geometries on an original fictional rectangular cloth. | [Demo](demos/sashiko-miter-border-sampler/index.html) | [JS](controls/sashiko-miter-border-sampler/index.js) |
+| [Thread Ply Twist](controls/sashiko-thread-ply-twist/README.md) | Two actual sinusoidal graphic strands with signed turns, phase and computed internal crossing coordinates. | [Demo](demos/sashiko-thread-ply-twist/index.html) | [JS](controls/sashiko-thread-ply-twist/index.js) |
+
+**Folio B candidate:** [six new distinct original native contracts](docs/FOLIO-B.md), 12 implemented/6 previously verified live, target240.
 
 ## Integration
 
@@ -79,3 +87,13 @@ Original generation records are retained under [provenance](provenance/folio-a/G
 ## Folio A verified live evidence
 
 At exact repaired source revision `9ef663de3923ca094d82552c375f3eaa9033728a`, [Pages and native verification](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52372805648) passed static checks, strict TypeScript and all six actual Chrome viewport/motion jobs (930/390/320 CSS pixels × normal/reduced motion), including the repaired native HTMLElement.append/appendEyelet contract and official Pages deployment. [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52372805651) passed. The [live interactive gallery](https://brajesh31-dev.github.io/sashiko-thread-controls/) and deployed demos were independently opened in the actual browser. Running Stitch Seam default length8/gap5 displayed64 covered; keyboard End length15/gap5 displayed75; gap Home length15/gap2 displayed90 with actual native form `{length:15,gap:2}`; reset restored length8/gap5 and64. Embroidery Hoop Path default [0,2,4] displayed3 points/87.7; Eyelet6 append gave [0,2,4,5], 4 points/111.5; Close set true and168.8; Undo reopened with closed false and111.5; reset restored3 points/87.7. Four actual security alert lists were empty; main only, no open PRs or issues, 16 topics, Discussions, website and auto-delete setting confirmed. Six distinct controls are implemented and verified live, fixed target240. Independent byte-wide direct HTTP verification of all routes and exact custom404 is deferred due the environment's host access boundary; no exact HTTP byte/404 result is asserted. Actual hosted execution and independently observed interactive browser behavior are separate evidence. This is a verified source preview, not license, release or registry availability.
+
+
+## Folio B original mechanisms
+
+The new native models add periodic motif registration with moving separate raster cloth, a stepped piecewise hem allowance silhouette, conserved ordered color splice, discrete notch registration, actual miter border area/path geometry and periodic strand crossings. [Folio B](docs/FOLIO-B.md) records each state contract. [Original art lineage](provenance/folio-b/lineage.json) and [runtime derivative measurements](provenance/folio-b/runtime-lineage.json) remain separate from prior A.
+
+
+## Folio A final metadata verification and Folio B boundary
+
+Exact final A source `c80516ff83222f1d8cc5087d5470bd3497c3fadf` passed [native/Pages](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52377815526) and [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52377815385). Actual live gallery and About displayed six/240; website, 16 topics, Discussions and auto-delete confirmed. Initial live native interactions and zero open alert lists were previously observed. Independent direct byte-wide HTTP verification remains deferred due environment access boundary, no bypass or exact byte/404 claim. Folio B brings the local source count to12, six previously verified live until actual hosted verification.
