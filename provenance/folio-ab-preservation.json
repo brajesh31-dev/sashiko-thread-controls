@@ -1,0 +1,773 @@
+{
+  "baseline": "999334e811724e5004997bd64804d64eef934e7d",
+  "files": [
+    {
+      "path": "assets/runtime/sashiko-a-hoop-eyelet.webp",
+      "bytes": 18176,
+      "sha256": "9c98b3e6dfb85a793a0fbc33e1ca6eb2afc26c1e523f21b0042ac4d2ef239c4e",
+      "sha": "c451d871ec86e3521c0174830538efc01c1381cf"
+    },
+    {
+      "path": "assets/runtime/sashiko-a-placket-button.webp",
+      "bytes": 28366,
+      "sha256": "e05b27995d9333ca919d807eb9d6f0b89c1f73e4bfcbed51465eeed430c45f04",
+      "sha": "bbe4275b80545f624bf5c274b11c18ed6e4f52c7"
+    },
+    {
+      "path": "assets/runtime/sashiko-a-pleat-strip.webp",
+      "bytes": 153602,
+      "sha256": "26577f035d45d6929955c022c2160f556474fb385b99c513f39c53e3f2f21263",
+      "sha": "6ce1dd89f09d8ad3835d4ebcd7e06ea5d897fe07"
+    },
+    {
+      "path": "assets/runtime/sashiko-a-spool-winder.webp",
+      "bytes": 1046674,
+      "sha256": "de92370399ef9ec2f65a46c2c2ee0738c78aa26e26148514fd3e0b38a6c75daa",
+      "sha": "46438384dc1f30faf05c12c8b2169492144cb2f2"
+    },
+    {
+      "path": "assets/runtime/sashiko-a-stitch-needle.webp",
+      "bytes": 20588,
+      "sha256": "679301859193c67a93eb78eedf067903564ee1096a9188d3ccf4f23d664dff70",
+      "sha": "c8d9df0449aabc455b62b15e11e970e8d0df73a5"
+    },
+    {
+      "path": "assets/runtime/sashiko-a-warp-ribbon.webp",
+      "bytes": 44334,
+      "sha256": "8c7d65d6302f1bd4c361fd5b1f1b8b97062dd5c390a2971a880840da6595ae49",
+      "sha": "de1d2f50082628adb349b2ef0ade833920b11c4d"
+    },
+    {
+      "path": "assets/runtime/sashiko-b-hem-ring.webp",
+      "bytes": 19160,
+      "sha256": "732382a1cec5092369045b787c140839c8e232b44e2526330e43bd7e3754d87c",
+      "sha": "16a9676aad658cdeaef00a0f3a1871aec7ab5208"
+    },
+    {
+      "path": "assets/runtime/sashiko-b-miter-clamp.webp",
+      "bytes": 28752,
+      "sha256": "e87ef2a476eecb50455c2f66e2403fe55e1c5d3fac2373cce74e114321abb37b",
+      "sha": "64fc920fc78a5abf4078d1b166b5a118e1b5bc66"
+    },
+    {
+      "path": "assets/runtime/sashiko-b-notch-strip.webp",
+      "bytes": 164536,
+      "sha256": "221f640d55998aebe499f66e7b88665284f4005847797cdcea89df527731e507",
+      "sha": "9c1dc47c8d8b4245eba6ee167a5bbd345b5312d3"
+    },
+    {
+      "path": "assets/runtime/sashiko-b-splice-guide.webp",
+      "bytes": 39274,
+      "sha256": "85dd46aed31b3332f7d5cccc8aa03e47a89f8fd4019a616b8d226b73dcfb6829",
+      "sha": "fd5160c96ee912f462b89e84da97493797d9b6d6"
+    },
+    {
+      "path": "assets/runtime/sashiko-b-twist-knob.webp",
+      "bytes": 32746,
+      "sha256": "88a1319da888fc16d0179de04c1df664b4e8b1321619f8595e4f378ee508b153",
+      "sha": "8d7f82e8e99c9ba6fb223cc36a67cf17c7dea456"
+    },
+    {
+      "path": "assets/sashiko-a-button-spacing-placket.webp",
+      "bytes": 385822,
+      "sha256": "3e2af024be60c1fe0e552ea2847c71329e7de813d756355dbe9e4d6cfecaf8b6",
+      "sha": "6519fd5db681475c4815a780ef188c2ca145f7bd"
+    },
+    {
+      "path": "assets/sashiko-a-embroidery-hoop-path.webp",
+      "bytes": 337048,
+      "sha256": "febc0e25d45d259b2d9ff26d752c072bd2f26624c1b97a5cce48cf10e70cffa3",
+      "sha": "3c3d6f5eb47712883d44c474de495d9f4316049b"
+    },
+    {
+      "path": "assets/sashiko-a-hoop-eyelet.webp",
+      "bytes": 130646,
+      "sha256": "bb778c030f177c86da79bd46fdac2bd2e418a8cd06c5d6011e2b3025b28905ee",
+      "sha": "603f6e278d74d26cb9f82ddfcdfbf9f3cbfbeb4c"
+    },
+    {
+      "path": "assets/sashiko-a-placket-button.webp",
+      "bytes": 263294,
+      "sha256": "c43e719234db916487124a89a68fae67ed7618ecb542b852c5b7b303f39aeab6",
+      "sha": "ec6df080c3c9214e9807c980470052e404e5287d"
+    },
+    {
+      "path": "assets/sashiko-a-pleat-fold-rack.webp",
+      "bytes": 318762,
+      "sha256": "627546986ec67e0d85eab0c7192d244d4e4cd9414255292b7740a00f325da511",
+      "sha": "110bc607d94f15d6444415b2377a0e23aba85366"
+    },
+    {
+      "path": "assets/sashiko-a-pleat-strip.webp",
+      "bytes": 258562,
+      "sha256": "bcb66ed75a1160eeb233e1c4223a0221a08b58eefb7303cbd95faaa06e4b265e",
+      "sha": "fcc84738c7f0a4868ef800c5e9777e00f62ef7a5"
+    },
+    {
+      "path": "assets/sashiko-a-running-stitch-seam.webp",
+      "bytes": 277714,
+      "sha256": "c2748fc1209c7497a3715dfb7c070205ecc079aa0b664cded849d871903a0e6c",
+      "sha": "ff8a8c157a364c2cd3c57088b2a7efce13ea7a4e"
+    },
+    {
+      "path": "assets/sashiko-a-spool-winder.webp",
+      "bytes": 1815992,
+      "sha256": "7ced7646f29be0a090ce5ada690662381745b7808cca83eeeb59b338bf62479b",
+      "sha": "ff2c85fb125af3b231207986e843b07b3c3ffceb"
+    },
+    {
+      "path": "assets/sashiko-a-stitch-needle.webp",
+      "bytes": 99716,
+      "sha256": "7804120c1ef29b555a0546a90959f570b1d94a959009759d0574f52030cfea76",
+      "sha": "c7047349b87fc36259e23a8980b26528e50ac0f0"
+    },
+    {
+      "path": "assets/sashiko-a-warp-ribbon.webp",
+      "bytes": 178174,
+      "sha256": "d63f228b1f748deda257439356c9b5f673abc941a7404c544c0e4897fae6ebd7",
+      "sha": "7f9a5314f94c1cb1fc69c33bc2850d0f758dc529"
+    },
+    {
+      "path": "assets/sashiko-a-weave-interlacer.webp",
+      "bytes": 329772,
+      "sha256": "a3f6f476c8a248e4aa9191515e57649232aabe440f022d3f783847d2b37da9b2",
+      "sha": "009d1384e8f81ffbf508476e5e50a88ca6cf9cc6"
+    },
+    {
+      "path": "assets/sashiko-a-winder-spool.webp",
+      "bytes": 293112,
+      "sha256": "2302bf2275d80315eeee521cc051d7b2034e7b2e738b7c1be37818e1a7efbf37",
+      "sha": "ac59520545c1622510ec9881f192c1aed6beccc0"
+    },
+    {
+      "path": "assets/sashiko-b-hem-allowance-profile.webp",
+      "bytes": 235034,
+      "sha256": "4123583ba5b86fb3ee9e0c116d17ee231d9497c1ce0c0b2d381ded2424ae510e",
+      "sha": "359b471da061d570e7a011c23b4eb642d59ec28e"
+    },
+    {
+      "path": "assets/sashiko-b-hem-ring.webp",
+      "bytes": 218808,
+      "sha256": "4675679ad467980c7a5274dd0fb4fe62dd5ad61c801b5ad324416baa55bb3274",
+      "sha": "a4eaede2d0ec316e411f484aef535a7aaae3c0fc"
+    },
+    {
+      "path": "assets/sashiko-b-miter-border-sampler.webp",
+      "bytes": 235344,
+      "sha256": "b4566e18c9c1810f5d9bea3c717b8b30c8a4f1ea1af8034d41858f9b5c5a495f",
+      "sha": "6da6f251429730fcf48949653f1c77096e88139b"
+    },
+    {
+      "path": "assets/sashiko-b-miter-clamp.webp",
+      "bytes": 164684,
+      "sha256": "10862f4770e69dec7715edc213b81c7187252d9c1d2777cfcbba372c67323a4b",
+      "sha": "002294100ac1700c92c8a9a2655e11ab848b691e"
+    },
+    {
+      "path": "assets/sashiko-b-motif-linen.webp",
+      "bytes": 376730,
+      "sha256": "57d5268152726d6c4e8c4c39104b9257acf3fbb122f109d8c7dab7f2dce37068",
+      "sha": "5e46f3f0e426ae7b8c4850a13cc67cf998caa369"
+    },
+    {
+      "path": "assets/sashiko-b-motif-phase-register.webp",
+      "bytes": 363470,
+      "sha256": "17b419858487b96b875fa43de747420d886f79f4908db0de04363df8ca47fd74",
+      "sha": "7a982c1e2617624fbde3ba7892429ef9d6f9c091"
+    },
+    {
+      "path": "assets/sashiko-b-notch-register-strips.webp",
+      "bytes": 146844,
+      "sha256": "98bc86f325dc466524b50874627cf385ce9452d2a42f4e4eba389e769d358fba",
+      "sha": "28260af1d3860f5418da282d657f751afb37e247"
+    },
+    {
+      "path": "assets/sashiko-b-notch-strip.webp",
+      "bytes": 228604,
+      "sha256": "a16476767262d0b70bb7af3abfb5b4cf714e6a6f9c839f2d9bae8ea5854429d4",
+      "sha": "e0a50149bf2393870efc68e653f4220551f23a0b"
+    },
+    {
+      "path": "assets/sashiko-b-splice-guide.webp",
+      "bytes": 150270,
+      "sha256": "16be2c2d426e780ee3c2925ad163bc1e0497c05e0657cae91887e32a97661e8a",
+      "sha": "fd485499eb26e7b0c52d7cb4772239fcd23dfe0f"
+    },
+    {
+      "path": "assets/sashiko-b-thread-color-splice.webp",
+      "bytes": 381708,
+      "sha256": "03d038e98cb74b8ce0557d26957916024013a415931af9c9750286ee7301a647",
+      "sha": "d5452bec022a8147e33dce16a8ce9900b9a8bdd9"
+    },
+    {
+      "path": "assets/sashiko-b-thread-ply-twist.webp",
+      "bytes": 174278,
+      "sha256": "06ca112c113498de568e15a8a403f8f1671db91a8ebabeb8d5102ba832b0ad98",
+      "sha": "e1801a0f8f6ba94c53ec408938df106ce166f0c5"
+    },
+    {
+      "path": "assets/sashiko-b-twist-knob.webp",
+      "bytes": 245976,
+      "sha256": "186a08186d356d6cb6b16047a646b8055ce7e9a4a503d6a3c695b2398fe78ccc",
+      "sha": "c2c67323196d11c95dfdb04d08c0d9033e2e1bcb"
+    },
+    {
+      "path": "catalog-a.js",
+      "bytes": 2666,
+      "sha256": "1267e931978abf740a22db791541a632a2251b5dae379ec725bbb729b93e85ba",
+      "sha": "d94002c36b7d04d365c3f62ed7577f803ba82124"
+    },
+    {
+      "path": "catalog-b.js",
+      "bytes": 2731,
+      "sha256": "53f0c3029458089f3e06aafb6a68e061eb128ecab082643652c46fdd5be48c22",
+      "sha": "2aa8ad74fc55dbb990d5aa4ad6101c0f06001423"
+    },
+    {
+      "path": "controls/sashiko-button-spacing-placket/API.md",
+      "bytes": 1056,
+      "sha256": "19861156f5ed458161a136a2237bd4210ed66ff7d72f6d8f9607463be3819774",
+      "sha": "edd286ff5d5981c7f515200f5f386f91e282afd9"
+    },
+    {
+      "path": "controls/sashiko-button-spacing-placket/README.md",
+      "bytes": 2503,
+      "sha256": "1e0f64519ade885d49aec4c35d3dd032b8167db5f9fb5a80c35184c4b6b38c57",
+      "sha": "7638b58ba09547f4cd010544c8f3b87f0ce062d4"
+    },
+    {
+      "path": "controls/sashiko-button-spacing-placket/index.d.ts",
+      "bytes": 360,
+      "sha256": "9023f1dfaad53bd2d3df1548742edae7b43b65778a23951705f96437d65854e6",
+      "sha": "eecb515a92864413a1cbd22b4c63d09f2f1a181c"
+    },
+    {
+      "path": "controls/sashiko-button-spacing-placket/index.js",
+      "bytes": 557321,
+      "sha256": "cc23851b6fe3535845186ffa406c61808dc3b0e4b3781f999f4513f6fb148205",
+      "sha": "6ac57a3406810c82563baa9bce07fc4da9b8fbbc"
+    },
+    {
+      "path": "controls/sashiko-embroidery-hoop-path/API.md",
+      "bytes": 1651,
+      "sha256": "6c5ea7ff0fe768f3b8321c038367a606aa0dc26357aa465759fe1929c6d4bd15",
+      "sha": "b24255188dfaf448904920f62ea81fb65a7d35b0"
+    },
+    {
+      "path": "controls/sashiko-embroidery-hoop-path/README.md",
+      "bytes": 3105,
+      "sha256": "b0ee8853085e32eecab362dcb52db360b6af990d68bb9741db159b095f28d375",
+      "sha": "de00091231c111a7f66d4748db6f2c6d18078dd6"
+    },
+    {
+      "path": "controls/sashiko-embroidery-hoop-path/index.d.ts",
+      "bytes": 405,
+      "sha256": "82f03d06a3649e193d8f459995b2de856aa2929a2ecd2d3d1b6bdca3d9399ac8",
+      "sha": "88ac5912358d586308ec75772743521d020c53fe"
+    },
+    {
+      "path": "controls/sashiko-embroidery-hoop-path/index.js",
+      "bytes": 481562,
+      "sha256": "b86270da6a0d32b23ab41aa71ca72c7a2cae9b03f7358512accdc5bfd7d78489",
+      "sha": "11447742091c462b01a7073ed8964fac1fbd6463"
+    },
+    {
+      "path": "controls/sashiko-hem-allowance-profile/API.md",
+      "bytes": 921,
+      "sha256": "ded9b95aa864fa8a6361d30f7038a18c0a9ea4c6de4cb13aa5f862581b7b85a6",
+      "sha": "f1669392a2602a36b0400cbb875ff18acfd0c711"
+    },
+    {
+      "path": "controls/sashiko-hem-allowance-profile/README.md",
+      "bytes": 2216,
+      "sha256": "c9b350d35a1947ce248e80d16a76deacc12169f6e01f59d9491b2c568d550260",
+      "sha": "35b6ee935f4916cd496a554c0831424b65104cb5"
+    },
+    {
+      "path": "controls/sashiko-hem-allowance-profile/index.d.ts",
+      "bytes": 368,
+      "sha256": "11ea6991162ed700aabec12778ea72177b5f31525e3ecf5ab63c5f4aecfff097",
+      "sha": "f4257421161c51f3bd1d7a38fdb8201da71e766b"
+    },
+    {
+      "path": "controls/sashiko-hem-allowance-profile/index.js",
+      "bytes": 344545,
+      "sha256": "80927c974a5f78cc21bf3da6df48fe8a8cdfaaf92bd80eb64e1b6f3e093775e7",
+      "sha": "c1a3ba6a442e088e50cf6a1008e1bc2594bae9cd"
+    },
+    {
+      "path": "controls/sashiko-miter-border-sampler/API.md",
+      "bytes": 862,
+      "sha256": "608364556817736131916c410201c132439791e6ac6b3b8b679c60b4c76ca6f0",
+      "sha": "b5563fc181990b6e05d65a10c47b47a7210a47aa"
+    },
+    {
+      "path": "controls/sashiko-miter-border-sampler/README.md",
+      "bytes": 2146,
+      "sha256": "739c83e9f3449db5153c31adf59956f7357a4d36ecdfd75a640008f65eabbeb2",
+      "sha": "844ce790a0b7f46a9527aff4c22b5f8d6cbae6cc"
+    },
+    {
+      "path": "controls/sashiko-miter-border-sampler/index.d.ts",
+      "bytes": 366,
+      "sha256": "2508133178eb52385be9eed31a6509276d3c6725da14b93ed117328ea4369747",
+      "sha": "c59aea7de8e609503abc224227c33ae916fcbbdc"
+    },
+    {
+      "path": "controls/sashiko-miter-border-sampler/index.js",
+      "bytes": 357802,
+      "sha256": "3235e9e3705346ab5f4f9e81dcbfab5d233abc0923d3d2cd2fb53cc1fad7a0da",
+      "sha": "d406761b9d8eb09c5045a48174169c5143fa8d06"
+    },
+    {
+      "path": "controls/sashiko-motif-phase-register/API.md",
+      "bytes": 967,
+      "sha256": "8623cd4a3eb2920dca320702eb368802a11d54463344048828f1f13e8e302778",
+      "sha": "45f6cf7c3ea78df579925a1a60573767f6e8ad7b"
+    },
+    {
+      "path": "controls/sashiko-motif-phase-register/README.md",
+      "bytes": 2266,
+      "sha256": "69c84d5758e17b38e5dea635457388b4d5d880293328452919a504ce75ebf35d",
+      "sha": "27826dfa5fc245118e6b2c74b137a77dfaa54ecd"
+    },
+    {
+      "path": "controls/sashiko-motif-phase-register/index.d.ts",
+      "bytes": 345,
+      "sha256": "b0f86d2c879e6b397e6b0b947eda493210ca4ba720e04207d4c649d7b90dc429",
+      "sha": "c548c7fb5f0de57503169ea1656fbdff8db76fc7"
+    },
+    {
+      "path": "controls/sashiko-motif-phase-register/index.js",
+      "bytes": 995031,
+      "sha256": "6812e53f1e81e1ed23aa46db585b94a1682f82b100cbb6d2b7c06164610d8fb7",
+      "sha": "b6963a390689d1748ff94ab9beddf50d13f9bf94"
+    },
+    {
+      "path": "controls/sashiko-notch-register-strips/API.md",
+      "bytes": 999,
+      "sha256": "5bdff1989405657dde4b931e9bf34df3d8686bbefb930f209ff5fab4060244b3",
+      "sha": "6ccdf55cc60d9ac08fecfbe82aab890c1ecf11f7"
+    },
+    {
+      "path": "controls/sashiko-notch-register-strips/README.md",
+      "bytes": 2296,
+      "sha256": "71b14eea62689c4991736885ea3e00a0ed52163dbd274e712df027875f11cc4a",
+      "sha": "0ef5eadbb0b06c9d13d8a29b88c4cbbf166356ae"
+    },
+    {
+      "path": "controls/sashiko-notch-register-strips/index.d.ts",
+      "bytes": 379,
+      "sha256": "96fae4cdbe46a1ecef044a9c1cc13ffef63116d0363ecc0f597b2022990e5df9",
+      "sha": "95ee029f2679bc5efe1191575d894deb2ae5a81b"
+    },
+    {
+      "path": "controls/sashiko-notch-register-strips/index.js",
+      "bytes": 420955,
+      "sha256": "12d0c47b8a556141ef35bb0ae9d739a0ddeeadf5771a46f87162181dad57c41d",
+      "sha": "a58b40c004a5daab3c186388b4ee31518a4796bd"
+    },
+    {
+      "path": "controls/sashiko-pleat-fold-rack/API.md",
+      "bytes": 1045,
+      "sha256": "16cc98c666fb7a58d6485ed0ceaf42e1ad237c0d782514a3e714cde6cfe62a77",
+      "sha": "f3dc7ed04cac303d96b3b81a325d5435782af9c2"
+    },
+    {
+      "path": "controls/sashiko-pleat-fold-rack/README.md",
+      "bytes": 2488,
+      "sha256": "07f483e4a784c756d5eeadd4570b0634cacd3294e8736411c936783532ea34fd",
+      "sha": "38a5a1245a9934e8ab37b6c12ad33350009190e7"
+    },
+    {
+      "path": "controls/sashiko-pleat-fold-rack/index.d.ts",
+      "bytes": 336,
+      "sha256": "fd4a480fe9d82916b331f554e4cc7772e97525da32363b85ae1c15ca2e2b68c8",
+      "sha": "3ca6cd84ff2b254b0ab19bbe784b06c37e26b058"
+    },
+    {
+      "path": "controls/sashiko-pleat-fold-rack/index.js",
+      "bytes": 635041,
+      "sha256": "be53dbcfadf2c56c50b39b522db2ea9a8b374ee4b0164f6170f6f942b8247641",
+      "sha": "1537964bea24b63eaaf1129c5f47d9c021c127fe"
+    },
+    {
+      "path": "controls/sashiko-running-stitch-seam/API.md",
+      "bytes": 1156,
+      "sha256": "a523c4a774daebbd1d5986c3c4d394eced8ec74e0ce2cec900d84e74302ac4df",
+      "sha": "0a624bdfaf1c82964496de9fd9c1e36777c0484f"
+    },
+    {
+      "path": "controls/sashiko-running-stitch-seam/README.md",
+      "bytes": 2598,
+      "sha256": "a018826c27f05928ac6ebace8c6635327ccd9af96a26196e7ba27ac546cbd1f9",
+      "sha": "c4ea7dd8a03394bda5f29fd35156c2ac4ad994a6"
+    },
+    {
+      "path": "controls/sashiko-running-stitch-seam/index.d.ts",
+      "bytes": 323,
+      "sha256": "c59c2c53042f8a4ff74dc7d0675cc2f3767390b8549e343bd2c6a88daee08a8c",
+      "sha": "76c5d1e52f312bbb9fbc965d39796ea7eb18009b"
+    },
+    {
+      "path": "controls/sashiko-running-stitch-seam/index.js",
+      "bytes": 402790,
+      "sha256": "0adbd981d3b94941dca5697ffddb7c92d6768f79f34bc602ac1d3d5ebf48e313",
+      "sha": "1bdfc0666ad44a561b1738344d04138199f967af"
+    },
+    {
+      "path": "controls/sashiko-spool-winder/API.md",
+      "bytes": 1063,
+      "sha256": "af5fe3b10be51978b2034720864dd20b431baa53d281993960be5c96aac6153d",
+      "sha": "4196533b6dc223485a3df6665d53b673ae7d277c"
+    },
+    {
+      "path": "controls/sashiko-spool-winder/README.md",
+      "bytes": 2488,
+      "sha256": "4f5c7fafa69471196b96fccd81a6ab62ec275215ed7740fac618eb88ab879ffa",
+      "sha": "eb04782137b81519ce1aafdc7bd1f2d9917c0d4b"
+    },
+    {
+      "path": "controls/sashiko-spool-winder/index.d.ts",
+      "bytes": 320,
+      "sha256": "3aa352a86d50d1a742034acee2e9599d6c810c780d6f8e7522249875987787df",
+      "sha": "80a6b5f1141c44343972efe3eeaeb2c1341636c5"
+    },
+    {
+      "path": "controls/sashiko-spool-winder/index.js",
+      "bytes": 1791667,
+      "sha256": "95ff381e0c87e1c1f6101c9c475b2fa1cba1fb9043a49a4b9e70838efa83b5f0",
+      "sha": "d79c183ca3fbb0751a1e8401e461bbdd14e98544"
+    },
+    {
+      "path": "controls/sashiko-thread-color-splice/API.md",
+      "bytes": 1403,
+      "sha256": "63ca92ad02375864b28ffb6ae01e3910c3ac6fd0f830b44c703510fab130e6cc",
+      "sha": "92f999227be5a488d5d3e68d94c1194001efb4e8"
+    },
+    {
+      "path": "controls/sashiko-thread-color-splice/README.md",
+      "bytes": 2694,
+      "sha256": "a486aebb4266edc5961eef079b13cfd4a835b4676a4c785bcfe50ff539368164",
+      "sha": "fa2b8c8421f3b2f0052227e96ae4b428ef86b8f3"
+    },
+    {
+      "path": "controls/sashiko-thread-color-splice/index.d.ts",
+      "bytes": 520,
+      "sha256": "b946ba8b551de1850f99717060dce2a135051349762ecc608e063e4d703cf33e",
+      "sha": "a814c3751a3ddc769fd52011aad928e2a8547049"
+    },
+    {
+      "path": "controls/sashiko-thread-color-splice/index.js",
+      "bytes": 569327,
+      "sha256": "260c208e1f880f8f7bb3c5ba50e04cb9dacb4eb9b9c39a02cbea304ae9ed7bb8",
+      "sha": "a4d769a307fb843bd89648309dfba77a7ef2f9eb"
+    },
+    {
+      "path": "controls/sashiko-thread-ply-twist/API.md",
+      "bytes": 947,
+      "sha256": "ca20cd66c0dfee1b1dbdadf2148edc9a3354190e0e85c4dd98371485287d8568",
+      "sha": "f53c998e74e8012c59c90e2e7448cca43925d173"
+    },
+    {
+      "path": "controls/sashiko-thread-ply-twist/README.md",
+      "bytes": 2213,
+      "sha256": "5c31a79259a5aa100c400e80025d4d67147f40e2d29cc35858a961f745fdc16d",
+      "sha": "bacde49dbf367138f96c27e3050a67c299735e27"
+    },
+    {
+      "path": "controls/sashiko-thread-ply-twist/index.d.ts",
+      "bytes": 351,
+      "sha256": "416719debee485d25b48bf9acf4488c06bd602ebc6a1cab1330b06bb27c4c551",
+      "sha": "286d15c7c028bb18ed8d6651a26632333f575415"
+    },
+    {
+      "path": "controls/sashiko-thread-ply-twist/index.js",
+      "bytes": 282368,
+      "sha256": "0905f2b30295e72a53ea050638e9d5a147d051b2842a4f363a898c89f8581bc9",
+      "sha": "d4e0ec7d7ec457f9adb218ef4957e1dc6b76a051"
+    },
+    {
+      "path": "controls/sashiko-weave-interlacer/API.md",
+      "bytes": 1153,
+      "sha256": "7dbff6f46bcf4a05a5f065912dc13d77336605df1d7050dfc9458f5216b8b7fe",
+      "sha": "a996a3d28d41129372cf88f632b23c914cf095c6"
+    },
+    {
+      "path": "controls/sashiko-weave-interlacer/README.md",
+      "bytes": 2594,
+      "sha256": "317a845cdc41b1fd1b6b86d00dced082b1535403423cd861dc89095c2aa6b95f",
+      "sha": "bf0f5e6c192fe904da5a7451f6312c243f7192ab"
+    },
+    {
+      "path": "controls/sashiko-weave-interlacer/index.d.ts",
+      "bytes": 340,
+      "sha256": "33764a889fe0325df1015977a2131e9265c939aa75e6ca486a17e7467bfc7caf",
+      "sha": "4c268045b7bddff2c4c25c614277a3dee9fc440b"
+    },
+    {
+      "path": "controls/sashiko-weave-interlacer/index.js",
+      "bytes": 506173,
+      "sha256": "73c94bae79a8ce4121b0b10b25c916cb063890c1a2505ca25add984caf70405b",
+      "sha": "43db72cf98ffb71a458db919f7994cbd4b8065e4"
+    },
+    {
+      "path": "demos/sashiko-button-spacing-placket/index.html",
+      "bytes": 2300,
+      "sha256": "9fb56371933de51a93eda60cdac4a665ec0e1e1477e630a76acab608f50ee369",
+      "sha": "6059954cb95bbb0bd3331d75bb798afb9df2c1c6"
+    },
+    {
+      "path": "demos/sashiko-embroidery-hoop-path/index.html",
+      "bytes": 2340,
+      "sha256": "dab8e7ff7ddda98045e6863e98b61f442ccfbdb0288cca1dc4c989cf5fb15a8e",
+      "sha": "e28d50df84778cb9d92a8ace54a48bb541efee46"
+    },
+    {
+      "path": "demos/sashiko-hem-allowance-profile/index.html",
+      "bytes": 2346,
+      "sha256": "187dd53bac43b8c34490308f810bd1075a53e0e006cfadabf0656af84e593611",
+      "sha": "24fdddde114d7d86afb39894e7818b92cc908cf8"
+    },
+    {
+      "path": "demos/sashiko-miter-border-sampler/index.html",
+      "bytes": 2309,
+      "sha256": "0a888c41736fbcebcf48b848e4261960438cda545796c37f8dbd525776126264",
+      "sha": "4ea3144854fc1b2aab856450bb2b989ec4832e28"
+    },
+    {
+      "path": "demos/sashiko-motif-phase-register/index.html",
+      "bytes": 2365,
+      "sha256": "253ca40ebbed412d56ea237bc8080a96112c2492f84bec2ff6941b63bf527f93",
+      "sha": "3e5f0bdf815cc653aca3592c49d78fd2dfa51609"
+    },
+    {
+      "path": "demos/sashiko-notch-register-strips/index.html",
+      "bytes": 2360,
+      "sha256": "157564ed579e26015539f5ad1098e6c7ea6a5573bdb44f60ca22de5b7edd929f",
+      "sha": "a5853eee03dc85d18dbf05b112b499e32d6cce4a"
+    },
+    {
+      "path": "demos/sashiko-pleat-fold-rack/index.html",
+      "bytes": 2309,
+      "sha256": "167332d7a580b78654d225f9dcf1beda51da68cf51902b313a64ee5817b123e8",
+      "sha": "8d51d53744d930c1765045732fff37110ddf1e0d"
+    },
+    {
+      "path": "demos/sashiko-running-stitch-seam/index.html",
+      "bytes": 2292,
+      "sha256": "e8ea24fb0f544fd6752be39c167d46bbb9c7e8186169ecf4cf5d1978c122d5e1",
+      "sha": "bdf96879004531f1e81310b7143d4000f32bc2b3"
+    },
+    {
+      "path": "demos/sashiko-spool-winder/index.html",
+      "bytes": 2246,
+      "sha256": "1fa305dcf3030c3f463eb5cef85959bc55d08a6189ad38b8423ed7702c37a55a",
+      "sha": "4b190c44ad6c6239bd9a9836a4d2b578501c950b"
+    },
+    {
+      "path": "demos/sashiko-thread-color-splice/index.html",
+      "bytes": 2354,
+      "sha256": "83862ce762d5b78af63f17ecc6ddc6876d38fb4a59fc169801249b76b3a2cf2a",
+      "sha": "ca673996f9355fbb7151bad0401e0a8a4e941612"
+    },
+    {
+      "path": "demos/sashiko-thread-ply-twist/index.html",
+      "bytes": 2271,
+      "sha256": "96f2e1b93ff0511892c7539db24ae0f45b1d49198b0aca4afd176d068440b4fc",
+      "sha": "47c194a87776221d4a7c50a6b251df99e2911ce5"
+    },
+    {
+      "path": "demos/sashiko-weave-interlacer/index.html",
+      "bytes": 2301,
+      "sha256": "16c45c169308f5880e5e9383cc6e9e3001c945972f01ea440d4b1bad38f78c8d",
+      "sha": "b97d1d59005b272a7ee99486a239b0c52257beab"
+    },
+    {
+      "path": "docs/FOLIO-A.md",
+      "bytes": 5444,
+      "sha256": "7ea164cc4904275d4bf4f0b8847e41788917ab91617d0cecc1d698c72157b82d",
+      "sha": "2a3f96d4ed30d1bbed2bc7a92d5040c9f5d7440d"
+    },
+    {
+      "path": "docs/FOLIO-B.md",
+      "bytes": 5585,
+      "sha256": "c290d9bb75f6f25e841780bbef9ae76dbf33f4baa8e2d257fc2d7fab02399e7a",
+      "sha": "25ffb850bb74407d8bcdfeb0bb4497b639ae33f7"
+    },
+    {
+      "path": "provenance/folio-a/GENERATION.md",
+      "bytes": 1900,
+      "sha256": "553deb5bab0e55df98a83314bd00ef7e471a466567fda2238f8d56ad35f62cd9",
+      "sha": "88659a0e512ffbce869d07993835ba020fe860d8"
+    },
+    {
+      "path": "provenance/folio-a/PROMPT-A.txt",
+      "bytes": 1484,
+      "sha256": "b1fbf923439ca5144d6db15b0ede99dcf0b965d5b7ea989bf34be811be9cbede",
+      "sha": "0a9d455625728d7e82be8d5fe496e27274092a73"
+    },
+    {
+      "path": "provenance/folio-a/PROMPT-B.txt",
+      "bytes": 1174,
+      "sha256": "07a00e353b2fac006c8a22362f5cfe77f63b7d623a96f268d056bd8a1b49c09b",
+      "sha": "5e93d8f42a30f8f8f08be81ea6855614a552802d"
+    },
+    {
+      "path": "provenance/folio-a/PROMPT-C.txt",
+      "bytes": 894,
+      "sha256": "50d89a525b5b337bdf721b0f439be8fe18e14a52783a7743afafd042cad13de3",
+      "sha": "9157f43c0e98ed9c520a9f1b4cad2b6c6011534f"
+    },
+    {
+      "path": "provenance/folio-a/atlas-a.png",
+      "bytes": 3115037,
+      "sha256": "d76b56c39cdfff972723b298b32a3c18a88d0df389da229b1f630ebd021e69da",
+      "sha": "328dbdfb0644e9a10f5eea868895469a3df04c5f"
+    },
+    {
+      "path": "provenance/folio-a/atlas-b.png",
+      "bytes": 2436316,
+      "sha256": "e4e64bd6276bd96db573ae0718257be3578570493e9ab2340c70cd75e719e0b7",
+      "sha": "ce799779e5ec80e39a769d8f2cebfc47ab60d11c"
+    },
+    {
+      "path": "provenance/folio-a/atlas-c.png",
+      "bytes": 2888906,
+      "sha256": "606d2f9818962bda1ed0ec93de896f7496a1d1730550bf129635036d599eb1a7",
+      "sha": "54bf21ef5683adf73535ada4212d7cc45e29e0c4"
+    },
+    {
+      "path": "provenance/folio-a/build.py",
+      "bytes": 20353,
+      "sha256": "e9c290bbefd0067a4ec9672f0cccec6ed23bda55bb1703ff19bcd276321c421f",
+      "sha": "37429a99a5f4c8b56f89e9d0998d590fc6113d70"
+    },
+    {
+      "path": "provenance/folio-a/check-crops.py",
+      "bytes": 666,
+      "sha256": "1e1add55ba19127463bec64ef839a1dc7dcb1b846940e8219e65fcd92ee0235b",
+      "sha": "9baac2a6b1abe4a52d30a7cc408b59d6c84ef3c2"
+    },
+    {
+      "path": "provenance/folio-a/check-runtime.py",
+      "bytes": 2021,
+      "sha256": "70781199f922948a6171d598a81b94401d1c6dff5014522ea741ecaf714fff39",
+      "sha": "f1451b9c02a95bf6e1ea5a1b7a7556f626251a0c"
+    },
+    {
+      "path": "provenance/folio-a/crop.py",
+      "bytes": 1747,
+      "sha256": "2be0db42fba04d1e00d2835fe4f7243f02a1e223a4565406ea2bb4af668e3140",
+      "sha": "c8670bd8937a70423a63f440696458039823ce46"
+    },
+    {
+      "path": "provenance/folio-a/integrate.py",
+      "bytes": 15263,
+      "sha256": "c930a841147a462c1d893f8543d79c488fdcef7d701f271e6b0b1108736570fb",
+      "sha": "467826f92897651a3a02ba946f5b2029af9e9722"
+    },
+    {
+      "path": "provenance/folio-a/lineage.json",
+      "bytes": 5813,
+      "sha256": "53c93b13a705e6ff82612056123bc99fe34523e5413a63004ecc1073b4e52d89",
+      "sha": "d45fc8ed3fe0e16bcc1b36e73a3da49d64652d0f"
+    },
+    {
+      "path": "provenance/folio-a/optimize-runtime.py",
+      "bytes": 3179,
+      "sha256": "6dd5602c07309306d6de719457371dc0da9106d9f7325b68088fe3fea6fc3be5",
+      "sha": "4922bb33543a2c2803d5b4d204d6cc077550ee09"
+    },
+    {
+      "path": "provenance/folio-a/runtime-lineage.json",
+      "bytes": 4644,
+      "sha256": "66665b9e486e431942032b25c31868673bcfcce4407a943e7111f171ddfd9e4e",
+      "sha": "fe8724d3d6d9701c1fd380b930cf764550d088da"
+    },
+    {
+      "path": "provenance/folio-a-preservation.json",
+      "bytes": 15101,
+      "sha256": "3f8119ac3f096e50fcb04e040c6cd0a95f0755c3f13a595f6cf1bdd353bbccb4",
+      "sha": "6cd56d575e0878fafc007da2e5f82cd94f9ba3f0"
+    },
+    {
+      "path": "provenance/folio-b/GENERATION.md",
+      "bytes": 1461,
+      "sha256": "0c9e462f1c70ae3130b462620dea1f2aaf0b035e09bd01e081de3d7c25d06631",
+      "sha": "d000bf9fe4342ec16adf82147a3828915ea6d95b"
+    },
+    {
+      "path": "provenance/folio-b/PROMPT-A.txt",
+      "bytes": 1315,
+      "sha256": "fb4ba3daf8382759b5af7a70af34e61b3b6b5075253d3249eede5dccd8ab1d19",
+      "sha": "eb56e46bd97a2b00eece92cbade0209edcf8fa4c"
+    },
+    {
+      "path": "provenance/folio-b/PROMPT-B.txt",
+      "bytes": 1085,
+      "sha256": "154e40d81a60e1061da643d6d5382e09d0878d3572e531a29e0b47e5e8cbbace",
+      "sha": "45bbd39775dfc09fa8407de25c139fb4495f37b8"
+    },
+    {
+      "path": "provenance/folio-b/atlas-a.png",
+      "bytes": 2787669,
+      "sha256": "5d42ebe4f2bedab42a2581fd093403567d61f67c53e1ac08126fe33c20048034",
+      "sha": "5d03cd74fa760018e0668e4f5304edf41a7f0121"
+    },
+    {
+      "path": "provenance/folio-b/atlas-b.png",
+      "bytes": 2590988,
+      "sha256": "106459fd7a3b4def7387afe7e59c6e141e0783476a13a68017a82c0b49c06c40",
+      "sha": "a063556c4438aff7494cb950263f00a94eab1529"
+    },
+    {
+      "path": "provenance/folio-b/build.py",
+      "bytes": 24873,
+      "sha256": "ccc145663d15f3595c34e6bfd4f7ffc412ddd7e0d42a3d0e642c2feb28cc4b31",
+      "sha": "f6aa0df39e2de88b85cc4ef5a37b3c16d383a96a"
+    },
+    {
+      "path": "provenance/folio-b/check-crops.py",
+      "bytes": 666,
+      "sha256": "1e1add55ba19127463bec64ef839a1dc7dcb1b846940e8219e65fcd92ee0235b",
+      "sha": "9baac2a6b1abe4a52d30a7cc408b59d6c84ef3c2"
+    },
+    {
+      "path": "provenance/folio-b/check-runtime.py",
+      "bytes": 2022,
+      "sha256": "45e27b215a0f88485c7ca0fa3c4f050fc1720baaa7dff6c8b2318f8ddaec46a2",
+      "sha": "cc6e8898601ebfbcd1acb874325baca451c5f29f"
+    },
+    {
+      "path": "provenance/folio-b/crop.py",
+      "bytes": 1693,
+      "sha256": "8199e280f93dc1fec9bf8c94311e651bb025f1f3f414752e828b45b19093bbc2",
+      "sha": "25473c0374628e10c8dbd58eb73a0eed02e8e36b"
+    },
+    {
+      "path": "provenance/folio-b/lineage.json",
+      "bytes": 5578,
+      "sha256": "595cdbe94867c1c678dcb50d3b9e74309c92fc02d3585187fa14a5f22a5fa789",
+      "sha": "e112d3e17c3f514b3751eab9a8e02c995cd4dbd2"
+    },
+    {
+      "path": "provenance/folio-b/optimize-runtime.py",
+      "bytes": 3134,
+      "sha256": "968981190550cbaa80a1e192d483113f48ce4e1a61e63396e88decb8b25bd6a3",
+      "sha": "cc7ce5e9c97147b89614943a408f823c6574589d"
+    },
+    {
+      "path": "provenance/folio-b/prepare-docs.py",
+      "bytes": 8236,
+      "sha256": "12ff4e8d613f6967483b4c443574b2c7efaa3381659c00e96cd90a697cc32f43",
+      "sha": "cc8a792ed1f41a1ab2f3e20cb3a0f7f61fb985fd"
+    },
+    {
+      "path": "provenance/folio-b/runtime-lineage.json",
+      "bytes": 3867,
+      "sha256": "51472edcc8169273fa934da9c387ad6123e2a6030f762729a2138043f1df0fe9",
+      "sha": "c87c6d4d5f3908daf3c825446196e3084a9517ff"
+    }
+  ]
+}
