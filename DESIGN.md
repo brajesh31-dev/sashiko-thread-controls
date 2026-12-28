@@ -11,3 +11,7 @@ The gallery's responsive layout has native control labels and actual original ar
 ## Visual review requirements
 
 At each width 930/390/320, inspect shadow DOM geometry, actual moving piece registration, text readability, touch target hit position and disabled state. CSS transition endpoints must be verified after actual settling, not merely after input event. If original material image cannot match the state geometry, correct the original layer selection before publication. Do not simulate user progress or claim deployment from a source screenshot.
+
+## Folio B physical registration
+
+The lower linen raster strip shifts with actual motif phase and vector repeat; the upper original linen strip remains fixed. The independent ring follows the selected stepped rectangular hem inset. Thread colors are proportional ordered segments, and the separate guide marks their exact active midpoint. Two original indigo strip layers move against actual fixed notches; the four separately oriented brass corner pieces follow real inset geometry. Two actual periodic strand paths and crossing markers follow signed phase, with a detached original rotary index. These are local fictional mathematical states, not real garment fabrication or traditional craft instructions.
