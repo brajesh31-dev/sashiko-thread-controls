@@ -101,12 +101,36 @@
     "./sashiko-defect-region-inspector": {
       "types": "./controls/sashiko-defect-region-inspector/index.d.ts",
       "default": "./controls/sashiko-defect-region-inspector/index.js"
+    },
+    "./sashiko-stitch-legend-cascade": {
+      "types": "./controls/sashiko-stitch-legend-cascade/index.d.ts",
+      "default": "./controls/sashiko-stitch-legend-cascade/index.js"
+    },
+    "./sashiko-window-census-ribbon": {
+      "types": "./controls/sashiko-window-census-ribbon/index.d.ts",
+      "default": "./controls/sashiko-window-census-ribbon/index.js"
+    },
+    "./sashiko-seam-dependency-tickets": {
+      "types": "./controls/sashiko-seam-dependency-tickets/index.d.ts",
+      "default": "./controls/sashiko-seam-dependency-tickets/index.js"
+    },
+    "./sashiko-cross-stitch-pair-ledger": {
+      "types": "./controls/sashiko-cross-stitch-pair-ledger/index.d.ts",
+      "default": "./controls/sashiko-cross-stitch-pair-ledger/index.js"
+    },
+    "./sashiko-motif-permutation-rank": {
+      "types": "./controls/sashiko-motif-permutation-rank/index.d.ts",
+      "default": "./controls/sashiko-motif-permutation-rank/index.js"
+    },
+    "./sashiko-nearest-mark-field": {
+      "types": "./controls/sashiko-nearest-mark-field/index.d.ts",
+      "default": "./controls/sashiko-nearest-mark-field/index.js"
     }
   },
   "scripts": {
-    "check": "node tests/check-a.mjs && node tests/model-a.mjs && node tests/check-b.mjs && node tests/model-b.mjs && node tests/check-c.mjs && node tests/model-c.mjs && node tests/check-d.mjs && node tests/model-d.mjs",
-    "test": "node tests/browser-a.mjs && node tests/browser-b.mjs && node tests/browser-c.mjs && node tests/browser-d.mjs",
-    "typecheck": "tsc --noEmit -p tests/tsconfig-a.json && tsc --noEmit -p tests/tsconfig-b.json && tsc --noEmit -p tests/tsconfig-c.json && tsc --noEmit -p tests/tsconfig-d.json"
+    "check": "node tests/check-a.mjs && node tests/model-a.mjs && node tests/check-b.mjs && node tests/model-b.mjs && node tests/check-c.mjs && node tests/model-c.mjs && node tests/check-d.mjs && node tests/model-d.mjs && node tests/check-e.mjs && node tests/model-e.mjs",
+    "test": "node tests/browser-a.mjs && node tests/browser-b.mjs && node tests/browser-c.mjs && node tests/browser-d.mjs && node tests/browser-e.mjs",
+    "typecheck": "tsc --noEmit -p tests/tsconfig-a.json && tsc --noEmit -p tests/tsconfig-b.json && tsc --noEmit -p tests/tsconfig-c.json && tsc --noEmit -p tests/tsconfig-d.json && tsc --noEmit -p tests/tsconfig-e.json"
   },
   "devDependencies": {
     "playwright": "1.62.1",
