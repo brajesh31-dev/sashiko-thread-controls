@@ -32,7 +32,14 @@ All exact controls use `value` as an object. With an element named "sample" insi
 | sashiko-motif-period-finder | cells | period, repeats, groups, toggleCell |
 | sashiko-defect-region-inspector | cells, selected | regions, largestSize, largestTies, selectedRegion, toggleCell |
 
-Each property range/reset and exact algorithm is documented in [Folio A](FOLIO-A.md), [Folio B](FOLIO-B.md), [Folio C](FOLIO-C.md), [Folio D](FOLIO-D.md) and each component guide. For TypeScript use the matching type-only declaration in the private development source. Native Element.matches stays intact; no shadow property collision.
+| sashiko-stitch-legend-cascade | tones, selected | resolvedTones, originLevel, effectiveTone, clearOverride |
+| sashiko-window-census-ribbon | cells, width, start | windowCounts, count, proportion, maxCount, maxStarts |
+| sashiko-seam-dependency-tickets | completed, selected | ticketStates, readyTickets, completeSelected, revokeSelected |
+| sashiko-cross-stitch-pair-ledger | cells, diagonal, selected | emptyCount, singleCount, crossCount, toggleDiagonal |
+| sashiko-motif-permutation-rank | order, selected | rank, seekRank, swapSelected |
+| sashiko-nearest-mark-field | cells, selected, mode | minimumDistance, nearestCells, toggleMark |
+
+Each property range/reset and exact algorithm is documented in [Folio A](FOLIO-A.md), [Folio B](FOLIO-B.md), [Folio C](FOLIO-C.md), [Folio D](FOLIO-D.md), [Folio E](FOLIO-E.md) and each component guide. For TypeScript use the matching type-only declaration in the private development source. Native Element.matches stays intact; no shadow property collision.
 
 No control executes a supplied string, submits a real form, or accesses remote services. Derived state arrays are defensive snapshots or newly computed arrays. A user-visible output may be rounded while canonical numeric values remain exact. The host should keep its own authoritative data model, form action and accessibility labels consistent with its application.
 
