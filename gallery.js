@@ -1,0 +1,8 @@
+import {ITEMS,TARGET} from './catalog.js';
+const grid=document.querySelector('#grid'),search=document.querySelector('#search'),category=document.querySelector('#category'),count=document.querySelector('#count'),cards=[];
+for(const [i,item] of ITEMS.entries()){
+ const optionExists=[...category.options].some(o=>o.value===item.category);if(!optionExists){const opt=document.createElement('option');opt.value=item.category;opt.textContent=item.category;category.append(opt)}
+ const card=document.createElement('article');card.className='instrument';const meta=document.createElement('div');meta.className='meta';const n=document.createElement('span');n.textContent=String(i+1).padStart(2,'0')+' / '+String(ITEMS.length).padStart(2,'0');const cat=document.createElement('span');cat.textContent=item.category;meta.append(n,cat);const p=document.createElement('p');p.textContent=item.description;const mount=document.createElement('div');mount.className='mount';const a=document.createElement('a');a.className='link';a.href='./demos/'+item.slug+'/';a.textContent='Open standalone · form contract ↗';card.append(meta,mount,p,a);grid.append(card);cards.push({item,card});await import('./controls/'+item.slug+'/index.js');mount.append(document.createElement(item.slug));
+}
+const filter=()=>{const q=search.value.trim().toLowerCase(),c=category.value;let n=0;for(const {item,card}of cards){const hit=(!c||item.category===c)&&[item.title,item.description,item.category].join(' ').toLowerCase().includes(q);card.hidden=!hit;if(hit)n++}count.textContent=n+' / '+ITEMS.length+' controls'};search.oninput=category.onchange=filter;filter();
+document.querySelector('#target').textContent=ITEMS.length+' implemented / '+TARGET+' fixed target · local source preview';
