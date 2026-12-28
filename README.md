@@ -4,7 +4,7 @@
 
 **A seam is a state.** Thirty independent native textile-inspired instruments extend a fixed target of 240. The collection is an original fictional material study, not a claim of an authentic historical textile artifact or instructions for real craft fabrication. The Japanese textile term is used as broad inspiration for indigo, stitching and repair, without copying cultural artifacts or protected designs.
 
-**Source-preview status:** Thirty implemented; twenty-four through Folios A–D previously verified live. Six new Folio E instruments await hosted strict TypeScript, actual browser and Pages gates. 240 is the fixed target, never a completed count. Private manifest, unlicensed; no public package or release availability.
+**Source-preview status:** Thirty implemented and verified live through Folios A–E, including successful hosted strict TypeScript, actual browser and Pages gates. 240 is the fixed target, never a completed count. Private manifest, unlicensed; no public package or release availability.
 
 ## Contents
 
@@ -63,7 +63,7 @@
 
 **Folio D verified source preview:** [six additional original native contracts and evidence](docs/FOLIO-D.md), all 24 implemented controls verified live at that checkpoint, target240.
 
-**Folio E candidate:** [six additional original native contracts](docs/FOLIO-E.md), 30 implemented/24 previously verified live, target240.
+**Folio E verified source preview:** [six additional original native contracts and evidence](docs/FOLIO-E.md), all 30 implemented controls verified live, target240.
 
 ## Integration
 
@@ -159,8 +159,16 @@ Independent live browser interaction: Corner Stitch Register default horizontal4
 
 All four actual open security alert lists were empty, only main remained, no open PRs/issues, 16 topics, website, Discussions and auto-delete confirmed. The evidence-only revision sets the static and dynamic gallery count to 24 verified live / fixed target240 with the exact gallery.js content version and existing hosted dynamic-label regressions. Independent direct byte-wide HTTP and exact custom404 checks remain deferred due host access boundary; no result is asserted. No release, public registry or licensing grant.
 
-## Folio D final evidence and Folio E candidate
+## Folio D final evidence and Folio E verified source preview
 
 Exact final D evidence source `a5ca3dc343c4ffec5d063d5fb9c7b4311e51e770` passed [native/Pages](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52399141729) and [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52399141783). Actual normal public reload settled at 24 verified live / 240 fixed target · source preview, 24/24 entries; About24, website, 16 topics, Discussions and auto-delete verified. Independent wide direct HTTP byte and exact custom404 checks remain deferred due host access boundary; no result asserted.
 
-Folio E candidate adds six original native instruments, 30 implemented/24 previously verified live, fixed target240. All 262 protected earlier component/source/art/demos/types/guide/provenance paths remain exact. 31 intended canonical routes. The actual local source-model oracle covers 127,072 independent E state combinations. Native browser/strict TypeScript and Pages/CodeQL verification for these six is pending. The preview has no distribution, license or registry claim. See [Folio E contracts](docs/FOLIO-E.md) and [original art lineage](provenance/folio-e/lineage.json).
+Folio E adds six original native instruments, all 30 implemented and verified live, fixed target240. All 262 protected earlier component/source/art/demos/types/guide/provenance paths remain exact. 31 intended canonical routes. The actual local source-model oracle covers 127,072 independent E state combinations. Native browser/strict TypeScript and Pages/CodeQL verification passed. The preview has no distribution, license or registry claim. See [Folio E contracts](docs/FOLIO-E.md) and [original art lineage](provenance/folio-e/lineage.json).
+
+## Folio E hosted and independent live evidence
+
+At exact repaired Folio E source `40d22bfcfbf56c9bc6d3e466609f68199d5a6c01`, [Pages and native verification](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52404894492) passed static checks, strict TypeScript, six actual Chrome viewport/motion jobs (930/390/320 CSS pixels × normal/reduced motion) and official Pages deployment. [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52404894409) passed. Actual independent deployed native interactions were observed.
+
+Stitch Legend Cascade initially showed ochre/Cell, form tones [indigo,null,ochre] selected2. Clear produced indigo/Collection, [indigo,null,null] selected2. Choosing Panel Linen and then Cell produced linen/Panel, [indigo,linen,null] selected2. Choosing root returned indigo/Collection selected0, actual Inherit option and Clear disabled, native form valid. Window Census Ribbon initial 2/4, max3@3. Start End set start8, count2/4. Width End12 clamped start0, count6/12, max6@1 with canonical native form. Reset restored width4/start0, count2/4.
+
+All four actual open security alert lists were empty. The evidence-only revision sets the static and dynamic gallery count to 30 verified live / fixed target240 with the exact gallery.js content version and existing hosted dynamic-label regressions. Independent direct byte-wide HTTP and exact custom404 checks remain deferred due host access boundary; no result is asserted. No release, public registry or licensing grant.
