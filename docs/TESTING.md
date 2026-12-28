@@ -1,6 +1,6 @@
 # Verification and evidence
 
-Twenty-four implemented, eighteen previously verified live, fixed target240. Hosted strict TypeScript, actual native browser and Pages gates passed through Folios A–C; Folio D pending verification. Independent direct byte-wide HTTP/404 checks remain separately deferred.
+Twenty-four implemented and verified live, fixed target240. Hosted strict TypeScript, actual native browser and Pages gates passed through Folios A–D. Independent direct byte-wide HTTP/404 checks remain separately deferred.
 
 ## Local gates
 
@@ -56,8 +56,16 @@ Independent live browser interaction: Chart Reading Shuttle default ordinal inde
 
 All four actual open security alert lists were empty, only main remained, no open PRs/issues, 16 topics, website, Discussions and auto-delete confirmed. The status-only evidence revision changes the static and dynamic gallery label to 18 verified live / fixed target240 and uses the exact gallery.js SHA-256 short content version, with a hosted dynamic-label regression. Independent direct byte-wide HTTP and exact custom404 evidence remain deferred due host access boundary; no result is asserted. This is a source preview, with no licensing grant, public registry or release claim.
 
-## Folio C final verification; Folio D local gates
+## Folio C final verification; Folio D local and hosted gates
 
 Exact final C evidence source `2290ef77e82920a72e97b0f857369c9506efa41c` passed [native/Pages](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52393563606) and [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52393563638). Actual public reload settled at 18 verified live / 240 fixed target · source preview, 18/18 entries; About18, website, 16 topics, Discussions and auto-delete confirmed. Independent wide direct HTTP byte and exact custom404 verification deferred due host access boundary; no result asserted.
 
-Folio D candidate adds six original native instruments, 24 implemented/18 previously verified live, fixed target240. All 192 protected earlier component/source/art/demos/types/guide/provenance paths remain exact. 25 intended canonical routes. The actual local source-model oracle covers 10,851 independent D state combinations. Native browser/strict TypeScript and Pages/CodeQL verification for these six is pending. The preview has no distribution, license or registry claim. [D model](../tests/model-d.mjs), [D native browser](../tests/browser-d.mjs), [D strict declarations](../tests/types-d.ts). The exact content-hash gallery URL and native settled dynamic label regression are retained. Numeric select tests use explicit option values; no weakening of C unique overlap assertions.
+Folio D adds six original native instruments, all 24 implemented and verified live, fixed target240. All 192 protected earlier component/source/art/demos/types/guide/provenance paths remain exact. 25 intended canonical routes. The actual local source-model oracle covers 10,851 independent D state combinations. Native browser/strict TypeScript and Pages/CodeQL verification passed. The preview has no distribution, license or registry claim. [D model](../tests/model-d.mjs), [D native browser](../tests/browser-d.mjs), [D strict declarations](../tests/types-d.ts). The exact content-hash gallery URL and native settled dynamic label regression are retained. Numeric select tests use explicit option values; no weakening of C unique overlap assertions.
+
+## Folio D hosted and independent live evidence
+
+At exact Folio D source `c032ea8221c8272a4e151750ac9e6971b4cd28dd`, [Pages and native verification](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52398037138) passed static checks, strict TypeScript, six actual Chrome viewport/motion jobs (930/390/320 CSS pixels × normal/reduced motion) and official Pages deployment. [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52398037072) passed. The actual public gallery displayed all 24/24 entries.
+
+Independent live browser interaction: Corner Stitch Register default horizontal4/vertical3/index0 displayed 14 unique nodes, Top 1. Horizontal End8 gave 22 unique nodes, Top 1; vertical Home2 gave 20. Node End19 displayed 20 unique nodes, Left 20, Next disabled, canonical native form horizontal8/vertical2/index19. Native reset restored horizontal4/vertical3/index0 and 14 nodes. Motif Period Finder default exact period3/4 repeats; Slot1 Space Linen toggled the first bit only, actual native form first true and remaining bits unchanged, period12/1 repeat. Two-symbol example produced period2/6 repeats, alternating false/true. Native reset restored period3/4 repeats and exact defaults.
+
+All four actual open security alert lists were empty, only main remained, no open PRs/issues, 16 topics, website, Discussions and auto-delete confirmed. The evidence-only revision sets the static and dynamic gallery count to 24 verified live / fixed target240 with the exact gallery.js content version and existing hosted dynamic-label regressions. Independent direct byte-wide HTTP and exact custom404 checks remain deferred due host access boundary; no result is asserted. No release, public registry or licensing grant.
