@@ -18,3 +18,7 @@ Metrics compare original rendered directly to conservative DPR2 test rectangle v
 [Full runtime ledger](../provenance/folio-a/runtime-lineage.json) · [Original crop lineage](../provenance/folio-a/lineage.json) · [Derivation](../provenance/folio-a/optimize-runtime.py) · [Independent verify](../provenance/folio-a/check-runtime.py).
 
 Standalone runtimes reduced 18.1–36.4%; all original full-resolution source materials are intentionally retained for reproducibility and future high-DPR needs. Do not treat size reduction as authorization for redistribution or licensing.
+
+## Folio B local runtime sizing
+
+The second folio uses two new independently generated original RGBA sources and twelve exact crop files, separate from A. Five oversized moving assets use separately tracked lossless LANCZOS runtime derivatives. Original art remains unchanged and rendered stage width stays bounded450. See [B original crop lineage](../provenance/folio-b/lineage.json), [B runtime measurements](../provenance/folio-b/runtime-lineage.json). At conservative DPR2 rectangles dark/light composite PSNR 48.041–53.49 dB, minimum alpha threshold IoU approximately0.99902, maximum alpha MAE approximately0.2759/255. This is offline measured evidence; actual B hosted visual checks pending.
