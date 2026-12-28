@@ -19,3 +19,7 @@ The lower linen raster strip shifts with actual motif phase and vector repeat; t
 ## Folio C physical mechanisms
 
 The chart shuttle moves to the actual traversed cell rather than illustrating a static chart. Distinct original overlapping patches represent actual placement transactions and coverage counts remain readable. The legend tab follows the selected source symbol while visual glyph mapping changes without mutating identities. The sampling pin tracks actual selected sampled slot; original individual token tiles represent each literal expanded symbol; run inspector marker follows the earliest actual longest row/column run, with real tie/threshold readouts. All six new models are explicitly fictional and independent of real textile instructions.
+
+## Folio D physical mechanisms
+
+A separately moving perimeter pin aligns its tip to unique ordered nodes; four distinct original raster tiles rotate independently with their orientation marks and actual seam compatibility. A true 2×2 inspection frame follows the chosen majority block. Independent row/column parity flags mark a single intersection candidate without any correction or security claim. The period tab follows the smallest exact repeat boundary, and a detached region ring follows the first cell in the selected deterministic region. Models are fictional local state only.
