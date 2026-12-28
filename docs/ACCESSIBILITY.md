@@ -8,7 +8,7 @@ Native range Home/End and arrows, select and button Enter/Space follow platform 
 
 ## Responsive and reduced motion
 
-Labels and output wrap, parent flex/grid children use bounded sizing, original artwork scales without distorting the object. At narrow widths, the gallery uses one column and the standalone native form moves below the instrument. Decorative images have empty alt inside controls; the overview hero has descriptive alternate text. No audio or auto-play. All cosmetics honor prefers-reduced-motion; final values and geometry remain. The actual hosted matrix is prepared at 930, 390 and 320 × standard/reduced, but this candidate is not yet deployed.
+Labels and output wrap, parent flex/grid children use bounded sizing, original artwork scales without distorting the object. At narrow widths, the gallery uses one column and the standalone native form moves below the instrument. Decorative images have empty alt inside controls; the overview hero has descriptive alternate text. No audio or auto-play. All cosmetics honor prefers-reduced-motion; final values and geometry remain. The actual hosted matrix is prepared at 930, 390 and 320 × standard/reduced, and the verified live source passed all six hosted viewport/motion jobs.
 
 ## Verification boundary
 
