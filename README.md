@@ -2,9 +2,9 @@
 
 ![Original indigo workshop hoop](assets/sashiko-a-embroidery-hoop-path.webp)
 
-**A seam is a state.** Forty-two independent native textile-inspired instruments extend a fixed target of 240. The collection is an original fictional material study, not a claim of an authentic historical textile artifact or instructions for real craft fabrication. The Japanese textile term is used as broad inspiration for indigo, stitching and repair, without copying cultural artifacts or protected designs.
+**A seam is a state.** Forty-eight independent native textile-inspired instruments extend a fixed target of 240. The collection is an original fictional material study, not a claim of an authentic historical textile artifact or instructions for real craft fabrication. The Japanese textile term is used as broad inspiration for indigo, stitching and repair, without copying cultural artifacts or protected designs.
 
-**Source-preview status:** All forty-two native controls through Folio G are verified live. 240 is the fixed target, never a completed count. Private manifest, unlicensed; no public package or release availability.
+**Source-preview status:** Forty-eight implemented, forty-two through Folio G verified live; six H controls await hosted verification. 240 is the fixed target, never a completed count. Private manifest, unlicensed; no public package or release availability.
 
 ## Contents
 
@@ -68,6 +68,12 @@
 | [Spool Deficit Waterfall](controls/sashiko-spool-deficit-waterfall/README.md) | Six signed fictional increments; exact running levels, minimum required initial reserve, first deficit and recovered path. | [Demo](demos/sashiko-spool-deficit-waterfall/index.html) | [JS](controls/sashiko-spool-deficit-waterfall/index.js) |
 | [Needle Transition Tally](controls/sashiko-needle-transition-tally/README.md) | Six editable local symbols with exact directed consecutive transition matrix including last-to-first wrap, and every witness index. | [Demo](demos/sashiko-needle-transition-tally/index.html) | [JS](controls/sashiko-needle-transition-tally/index.js) |
 | [Fiber Coupon Ledger](controls/sashiko-fiber-coupon-ledger/README.md) | Six independent fictional coupon weights and eligibility flags; exact subset-sum multiplicity, witnesses and zero-target empty subset. | [Demo](demos/sashiko-fiber-coupon-ledger/index.html) | [JS](controls/sashiko-fiber-coupon-ledger/index.js) |
+| [Warp Rectangle Sum Board](controls/sashiko-warp-rectangle-sum-board/README.md) | Editable 4×4 toy integer board with two opposite corners; exact inclusive rectangular sum, dimensions and area. | [Demo](demos/sashiko-warp-rectangle-sum-board/index.html) | [JS](controls/sashiko-warp-rectangle-sum-board/index.js) |
+| [Stitch Projection Ledger](controls/sashiko-stitch-projection-ledger/README.md) | Editable binary 4×4 chart with independent row/column targets; exact marginal counts, deltas and selected crossing. | [Demo](demos/sashiko-stitch-projection-ledger/index.html) | [JS](controls/sashiko-stitch-projection-ledger/index.js) |
+| [Motif Multiset Coverage](controls/sashiko-motif-multiset-coverage/README.md) | Two independent six-symbol arrays, exact multiset intersection count, required missing and offered surplus counts. | [Demo](demos/sashiko-motif-multiset-coverage/index.html) | [JS](controls/sashiko-motif-multiset-coverage/index.js) |
+| [Spool Inversion Witness](controls/sashiko-spool-inversion-witness/README.md) | Six labeled toy integer spools, exact strictly descending index pairs and reversible adjacent witnessed exchange. | [Demo](demos/sashiko-spool-inversion-witness/index.html) | [JS](controls/sashiko-spool-inversion-witness/index.js) |
+| [Thread Residue Rack](controls/sashiko-thread-residue-rack/README.md) | Six independent bounded signed toy numbers, positive modulus, canonical nonnegative residue groups and selected group. | [Demo](demos/sashiko-thread-residue-rack/index.html) | [JS](controls/sashiko-thread-residue-rack/index.js) |
+| [Loom Run Histogram](controls/sashiko-loom-run-histogram/README.md) | Editable 12-cell binary strip, exact maximal same-tone runs without wrap and histogram by run length; selected run witness. | [Demo](demos/sashiko-loom-run-histogram/index.html) | [JS](controls/sashiko-loom-run-histogram/index.js) |
 
 **Folio B verified source preview:** [six new distinct original native contracts and evidence](docs/FOLIO-B.md), all 12 implemented controls verified live, target240.
 
@@ -80,6 +86,8 @@
 **Folio F verified source preview:** [six additional original native contracts and evidence](docs/FOLIO-F.md), all 36 implemented controls verified live at that checkpoint, target240.
 
 **Folio G verified source preview:** [six additional original native contracts and evidence](docs/FOLIO-G.md), all 42 implemented controls verified live, target240.
+
+**Folio H candidate:** [six native contracts](docs/FOLIO-H.md), 48 implemented/42 previously verified live, target240.
 
 ## Integration
 
@@ -214,3 +222,9 @@ At exact Folio G source `5d4b906ad627104bb6c9b04a6465ddf9457a12fc`, [Pages and n
 Independent live interaction: Patch Hole Census initially one enclosed hole of one cell, selected cell6. Inspect cell2, then toggle produced zero holes, cell6 outside; toggling back restored one hole. Clear all produced zero holes, and native form reset restored exact initial marked cells and selected index5; form valid throughout. Loom Pair Matching initially four pairs 1/3/2/4; D–4 Space reduced to three pairs 1/3/2/—. Allow all produced four pairs 1/2/3/4 with all16 true; Clear produced zero, all false. Native form reset restored exact initial matching, with valid form.
 
 All four actual open security alert lists were empty; only main remained, no open PRs/issues, 16 topics, website, Discussions and auto-delete confirmed. The evidence-only revision sets static and dynamic gallery labels to 42 verified live / fixed target240, exact gallery.js content version and existing hosted dynamic-label regressions. Independent direct byte-wide HTTP and exact custom404 checks remain deferred due host access boundary; no result asserted. No release, public registry or licensing grant.
+
+## Folio G final evidence and Folio H candidate
+
+Exact final G evidence source `b1bf91e0db4e25f720d17ce8f5eb236c50276c43` passed [native/Pages](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52421637970) and [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52421637930). Actual settled static and dynamic gallery label 42 verified live / 240 fixed target, 42/42 articles and About42 confirmed. Independent direct byte-wide HTTP and custom404 checks remain deferred; no result asserted.
+
+Folio H candidate adds six original native instruments, 48 implemented/42 previously verified live, fixed target240. All 489 protected earlier paths remain exact. 49 intended canonical routes. The actual local source-model oracle covers 123,263 independent H state combinations. Hosted native browser, strict TypeScript, Pages and CodeQL verification pending; this is not a distribution or release claim. [Folio H contracts](docs/FOLIO-H.md).
