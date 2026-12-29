@@ -1,6 +1,6 @@
 # Verification and evidence
 
-Forty-two implemented and verified live, fixed target240. Hosted strict TypeScript, actual native browser and Pages gates passed through Folios A–G. Independent direct byte-wide HTTP/404 checks remain separately deferred.
+Forty-eight implemented, forty-two previously verified live, fixed target240. Hosted strict TypeScript, actual native browser and Pages gates passed through Folios A–G; H pending. Independent direct byte-wide HTTP/404 checks remain separately deferred.
 
 ## Local gates
 
@@ -109,3 +109,9 @@ At exact Folio G source `5d4b906ad627104bb6c9b04a6465ddf9457a12fc`, [Pages and n
 Independent live interaction: Patch Hole Census initially one enclosed hole of one cell, selected cell6. Inspect cell2, then toggle produced zero holes, cell6 outside; toggling back restored one hole. Clear all produced zero holes, and native form reset restored exact initial marked cells and selected index5; form valid throughout. Loom Pair Matching initially four pairs 1/3/2/4; D–4 Space reduced to three pairs 1/3/2/—. Allow all produced four pairs 1/2/3/4 with all16 true; Clear produced zero, all false. Native form reset restored exact initial matching, with valid form.
 
 All four actual open security alert lists were empty; only main remained, no open PRs/issues, 16 topics, website, Discussions and auto-delete confirmed. The evidence-only revision sets static and dynamic gallery labels to 42 verified live / fixed target240, exact gallery.js content version and existing hosted dynamic-label regressions. Independent direct byte-wide HTTP and exact custom404 checks remain deferred due host access boundary; no result asserted. No release, public registry or licensing grant.
+
+## Folio G final and H local verification
+
+Exact final G evidence source `b1bf91e0db4e25f720d17ce8f5eb236c50276c43` passed [native/Pages](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52421637970) and [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52421637930). Actual settled static and dynamic gallery label 42 verified live / 240 fixed target, 42/42 articles and About42 confirmed. Independent direct byte-wide HTTP and custom404 checks remain deferred; no result asserted.
+
+Folio H candidate adds six original native instruments, 48 implemented/42 previously verified live, fixed target240. All 489 protected earlier paths remain exact. 49 intended canonical routes. The actual local source-model oracle covers 123,263 independent H state combinations. Hosted native browser, strict TypeScript, Pages and CodeQL verification pending; this is not a distribution or release claim. [H source models](../tests/model-h.mjs), [native fixture](../tests/browser-h.mjs), [types](../tests/types-h.ts). Includes exhaustive 65,536 binary projection masks, all 4,096 binary runs, independently calculated 16,384 rectangle cases, no weakening of prior checks.
