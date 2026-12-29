@@ -1,0 +1,3 @@
+# Original atlas and runtime provenance
+
+Two generated fictional original RGBA PNGs: Atlas A 1536×1024 alpha-zero 450,829; Atlas B 1312×1199 alpha-zero 601,529. Fifteen exact original independent lossless RGBA crops and nine separately measured lossless runtime derivatives. Exact source inputs and crop rectangles preserved in lineage. The hollow ring retains actual transparent center. Conservative DPR2 dark/light PSNR43.526–51.134dB, alpha threshold IoU minimum0.99934 and maximum alpha MAE0.3012/255. These measurements are offline and not a hosted visual observation. No external existing artwork, real textile/craft claim, protected artifact or audio.
