@@ -11,7 +11,7 @@ for(const s of lineage.sources){assert.equal(sha(readFileSync(s.source)),s.sha25
 for(const item of lineage.assets){const b=readFileSync(item.asset);assert.equal(sha(b),item.sha256);assert.ok(item.fullyTransparentPixels>0&&item.alphaExtrema[1]>200);assert.equal(b.subarray(0,4).toString(),'RIFF');assert.equal(b.subarray(8,12).toString(),'WEBP')}
 assert.equal(readdirSync('controls').length,48);assert.equal(Object.keys(pkg.exports).length,48);
 const runtimeLineage=JSON.parse(readFileSync('provenance/folio-h/runtime-lineage.json','utf8'));assert.equal(runtimeLineage.runtimeDerivatives.length,9);assert.equal(runtimeLineage.maxStageCSSWidth,450);for(const r of runtimeLineage.runtimeDerivatives){assert.equal(sha(readFileSync(r.source)),r.sourceSha256);assert.equal(sha(readFileSync(r.runtime)),r.runtimeSha256);assert.ok(r.runtimeBytes<r.sourceBytes&&r.alphaThreshold128IoU>=.985&&r.alphaMAE<=2&&r.compositePSNRDarkLight.every(x=>x==='exact'||x>=36))}
-for(const item of ITEMS_H){
+for(const [ordinal,item] of ITEMS_H.entries()){
  const f='controls/'+item.slug+'/index.js',s=readFileSync(f,'utf8');execFileSync(process.execPath,['--check',f]);assert.deepEqual(pkg.exports['./'+item.slug],{types:'./controls/'+item.slug+'/index.d.ts',default:'./'+f});
  assert.ok(s.includes('customElements.define("'+item.slug+'"')&&s.includes('formAssociated=true')&&s.includes('attachInternals()')&&s.includes('prefers-reduced-motion'));
  const raw=[...s.matchAll(/data:image\/webp;base64,([A-Za-z0-9+/=]+)/g)].map(m=>Buffer.from(m[1],'base64'));assert.equal(raw.length,item.embedded.length);for(const p of item.embedded)assert.ok(raw.some(b=>b.equals(readFileSync(p))));
@@ -19,7 +19,7 @@ for(const item of ITEMS_H){
  assert.ok(!/(?:\bAudioContext\b|\bfetch\s*\(|\bXMLHttpRequest\b|\bWebSocket\b|\bnavigator\.clipboard\b|\blocalStorage\b|\bsessionStorage\b|\bwindow\.open\b|\bgeolocation\b|\bimport\b\s*(?:\(|[\w{*])|https?:\/\/)/.test(code));
  assert.ok(!/\b(?:get|set)\s+(?:matches|tagName|id|title|style|dataset|className)\s*\(/.test(code));
  assert.ok(!/\bappend\s*\(i\)\s*\{/.test(code),'must not shadow native Element.append');
- const demo=readFileSync('demos/'+item.slug+'/index.html','utf8');assert.ok(demo.includes('class="kicker">'+item.category+'<')&&demo.includes('demo.js'));
+ const demo=readFileSync('demos/'+item.slug+'/index.html','utf8');assert.ok(demo.includes('class="edition">Folio H · '+(43+ordinal)+'<'));assert.ok(demo.includes('class="kicker">'+item.category+'<')&&demo.includes('demo.js'));
  assert.ok(readFileSync('controls/'+item.slug+'/index.d.ts','utf8').includes('HTMLElementTagNameMap'));
 }
 for(const f of ['gallery.js','demo.js','tests/browser-h.mjs','tests/types-h.ts'])execFileSync(process.execPath,['--check',f]);
@@ -29,3 +29,5 @@ const site='https://brajesh31-dev.github.io/sashiko-thread-controls/';const expe
 const prior=JSON.parse(readFileSync('provenance/folio-abcdefg-preservation.json','utf8'));for(const f of prior.files){const b=readFileSync(f.path);assert.equal(sha(b),f.sha256);assert.equal(b.length,f.bytes)}console.log(prior.files.length+' prior A+B+C+D+E+F+G source/art/types/demos/guide/provenance paths exact');
 
 const galleryDigest=sha(readFileSync('gallery.js')).slice(0,12);assert.ok(readFileSync('index.html','utf8').includes('src="./gallery.js?v='+galleryDigest+'"'),'gallery entrypoint must reference actual content hash');console.log('Content-versioned gallery module matches exact source hash');
+
+assert.ok(readFileSync('index.html','utf8').includes('class="edition">Folios A–H · cloth study no. 08<'));
