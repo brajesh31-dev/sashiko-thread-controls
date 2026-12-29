@@ -1,0 +1,34 @@
+import type {SashikoWarpRectangleSumBoardElement} from "../controls/sashiko-warp-rectangle-sum-board/index.js";
+const e0:SashikoWarpRectangleSumBoardElement=document.createElement("sashiko-warp-rectangle-sum-board");
+e0.matches("sashiko-warp-rectangle-sum-board");
+e0.append(document.createElement("span"),"native text");
+import type {SashikoStitchProjectionLedgerElement} from "../controls/sashiko-stitch-projection-ledger/index.js";
+const e1:SashikoStitchProjectionLedgerElement=document.createElement("sashiko-stitch-projection-ledger");
+e1.matches("sashiko-stitch-projection-ledger");
+e1.append(document.createElement("span"),"native text");
+import type {SashikoMotifMultisetCoverageElement} from "../controls/sashiko-motif-multiset-coverage/index.js";
+const e2:SashikoMotifMultisetCoverageElement=document.createElement("sashiko-motif-multiset-coverage");
+e2.matches("sashiko-motif-multiset-coverage");
+e2.append(document.createElement("span"),"native text");
+import type {SashikoSpoolInversionWitnessElement} from "../controls/sashiko-spool-inversion-witness/index.js";
+const e3:SashikoSpoolInversionWitnessElement=document.createElement("sashiko-spool-inversion-witness");
+e3.matches("sashiko-spool-inversion-witness");
+e3.append(document.createElement("span"),"native text");
+import type {SashikoThreadResidueRackElement} from "../controls/sashiko-thread-residue-rack/index.js";
+const e4:SashikoThreadResidueRackElement=document.createElement("sashiko-thread-residue-rack");
+e4.matches("sashiko-thread-residue-rack");
+e4.append(document.createElement("span"),"native text");
+import type {SashikoLoomRunHistogramElement} from "../controls/sashiko-loom-run-histogram/index.js";
+const e5:SashikoLoomRunHistogramElement=document.createElement("sashiko-loom-run-histogram");
+e5.matches("sashiko-loom-run-histogram");
+e5.append(document.createElement("span"),"native text");
+e0.value={cells:Array(16).fill(1),a:0,b:15,selected:0,corner:"a"};const total:number=e0.rectangleSum;
+e1.value={cells:Array(16).fill(false),rowTargets:[0,1,2,3],columnTargets:[0,0,0,0],row:1,column:1};const m:boolean=e1.crossingMarked;
+e2.value={required:[0,0,1,1,2,2],offered:[0,1,1,1,2,2],side:"offered",selected:0};const coverage:number=e2.coverage;
+e3.value={values:[1,2,3,4,5,0],order:[0,1,2,3,4,5],selected:0,witness:0};const pair:number[]|null=e3.selectedPair;e3.exchangeAdjacent();
+e4.value={values:[-1,0,1,2,3,4],modulus:3,selected:0,group:2};const residues:number[]=e4.residues;
+e5.value={cells:Array(12).fill(false),selected:0};const length:number=e5.selectedRun.length;
+// @ts-expect-error actual readonly sum
+e0.rectangleSum=3;
+// @ts-expect-error no unsupported corner
+e0.value={cells:[],a:0,b:0,selected:0,corner:"c"};
