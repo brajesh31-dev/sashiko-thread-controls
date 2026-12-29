@@ -1,6 +1,6 @@
 # Folio G — six original native contracts
 
-Integrated source candidate. Six additional local controls bring the implemented collection to 42; thirty-six previously verified live. Hosted verification pending. Fixed target240.
+Verified live source preview. Six additional local controls bring the implemented and verified live collection to 42. Fixed target240.
 
 ## [Patch Hole Census](../controls/sashiko-patch-hole-census/README.md)
 
@@ -42,4 +42,12 @@ See [source model](../tests/model-g.mjs), [native browser fixture](../tests/brow
 
 ## Verification boundary
 
-Folio G candidate adds six original native instruments, 42 implemented/36 previously verified live, fixed target240. All 399 protected earlier component/source/art/demos/types/guide/provenance paths remain exact. 43 intended canonical routes. The actual local source-model oracle covers 181,670 independent G state combinations. Native browser/strict TypeScript and Pages/CodeQL verification for these six is pending. The preview has no distribution, license or registry claim.
+Folio G adds six original native instruments, all 42 implemented and verified live, fixed target240. All 399 protected earlier component/source/art/demos/types/guide/provenance paths remain exact. 43 intended canonical routes. The actual local source-model oracle covers 181,670 independent G state combinations. Hosted native browser, strict TypeScript, Pages and CodeQL verification passed. The preview has no distribution, license or registry claim.
+
+## Folio G hosted and independent live evidence
+
+At exact Folio G source `5d4b906ad627104bb6c9b04a6465ddf9457a12fc`, [Pages and native verification](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52420330802) passed static checks, strict TypeScript, six actual Chrome viewport/motion jobs (930/390/320 CSS pixels × normal/reduced motion) and official Pages deployment. [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52420330781) passed. Actual public gallery contained all 42/42 entries and 42 articles.
+
+Independent live interaction: Patch Hole Census initially one enclosed hole of one cell, selected cell6. Inspect cell2, then toggle produced zero holes, cell6 outside; toggling back restored one hole. Clear all produced zero holes, and native form reset restored exact initial marked cells and selected index5; form valid throughout. Loom Pair Matching initially four pairs 1/3/2/4; D–4 Space reduced to three pairs 1/3/2/—. Allow all produced four pairs 1/2/3/4 with all16 true; Clear produced zero, all false. Native form reset restored exact initial matching, with valid form.
+
+All four actual open security alert lists were empty; only main remained, no open PRs/issues, 16 topics, website, Discussions and auto-delete confirmed. The evidence-only revision sets static and dynamic gallery labels to 42 verified live / fixed target240, exact gallery.js content version and existing hosted dynamic-label regressions. Independent direct byte-wide HTTP and exact custom404 checks remain deferred due host access boundary; no result asserted. No release, public registry or licensing grant.
