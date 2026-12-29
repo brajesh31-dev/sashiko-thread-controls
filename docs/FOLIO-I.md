@@ -1,6 +1,6 @@
 # Folio I — six original native contracts
 
-Integrated source candidate. Six additional local controls bring the implemented count to 54, 48 previously verified live. Hosted verification pending. Fixed target240.
+Six additional native controls bring the implemented and verified live count to 54. Hosted verification passed. Fixed target240.
 
 ## [Loom Missing-Link Certificate](../controls/sashiko-loom-missing-link-certificate/README.md)
 
@@ -42,4 +42,9 @@ See [source model](../tests/model-i.mjs), [native browser fixture](../tests/brow
 
 ## Verification boundary
 
-Folio I candidate adds six original native instruments, 54 implemented/48 previously verified live, fixed target240. All 561 protected earlier paths remain exact. 55 intended canonical routes. The actual local source-model oracle covers 100,047 independent I state combinations. Hosted native browser, strict TypeScript, Pages and CodeQL verification pending; this is not a distribution or release claim.
+Folio I adds six original native instruments, all 54 implemented and verified live, fixed target240. All 561 protected earlier paths remain exact. 55 intended canonical routes. The actual local source-model oracle covers 100,047 independent I state combinations (657,251 cumulative). Hosted native browser, strict TypeScript, Pages and CodeQL verification passed; this is not a distribution or release claim.
+
+
+## Folio I hosted and independent live evidence
+
+At exact Folio I source `8f96828c8e1e10836377b59cbfea7303bfc74b80`, [Pages and native verification](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52438488851) passed static checks, strict TypeScript and six actual Chrome viewport/motion jobs (930/390/320 CSS pixels × normal/reduced motion), with official Pages deployment. [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52438488825) passed JavaScript/TypeScript, Python and Actions. Actual live gallery showed all 54 article and standalone-link entries, Folios A–I · cloth study no. 09, and search returned 1/54. Independent live browser interactions: Thread Weighted Quantile default 50% D rank4/8, form weights [1,2,0,3,1,1], selected2; End 100% F rank8/8; Clear all zero showed No quantile and valid native state; native reset restored defaults. Motif Subsequence Counter began four witnesses with 1/2/4 selected; Next showed 1/2/7, then editing first pattern token to C changed pattern to [2,1,2] with one witness 4/5/7; native reset restored defaults. Four actual open security alert lists were empty, main only, no open PRs or issues. This evidence-only revision settles current static/dynamic status to 54 verified live / fixed target240 and uses the exact gallery.js content version with hosted status regressions; independent direct byte-wide HTTP and exact custom404 remain deferred due host access boundary. No public release, registry or licensing grant.
