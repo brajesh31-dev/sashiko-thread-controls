@@ -31,3 +31,7 @@ A detached brass marker travels to the actual originating token level; the hollo
 ## Folio F physical mechanisms
 
 Original separate patch inserts reveal real exposed-edge geometry and shared edges cancel. Independent spool objects resize by actual available capacity; brass marker follows selected suffix. Each original source-symbol textile tile moves to its true rotation slot with exact lexicographic minima and tie offsets. A hollow brass frame tracks selected cell within the actual disjoint rotation orbit; colored interval zones and two physical brass tabs mark ordered thresholds. Twelve separate original skeins move from actual source to destination bins only on valid conserved transfer and return on rollback. All models local symbolic state; no craft instructions, actual reservations, financial transfer, navigation or real diagnosis.
+
+## Folio G physical mechanisms
+
+Cloth patches show marked cells with exact hole/exterior region labels, original brass ring tracks selected cell. Real raster palette swatches scale by actual bin population and change graphic mapped tone. Brass endpoint tags light and actual disjoint SVG links connect only maximum matching pairs. Spool levels follow signed path and the selected slot marker moves. Actual symbol tiles and a directed transition tally show wrap witnesses independently. Original labeled cloth coupons lift to identify exact selected subset and receipt changes. Every model is finite fictional symbolic data, not real navigation, imaging calibration, finance, external assignment or textile instruction.
