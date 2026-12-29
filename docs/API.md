@@ -46,7 +46,14 @@ All exact controls use `value` as an object. With an element named "sample" insi
 | sashiko-palette-graduated-threshold-tray | low, high, selected | samples, classes, classCounts, selectedClass |
 | sashiko-fiber-allocation-exchange | bins, source, destination, amount | total, canTransfer, canUndo, lastResult, transferSelected, undoTransfer |
 
-Each property range/reset and exact algorithm is documented in [Folio A](FOLIO-A.md), [Folio B](FOLIO-B.md), [Folio C](FOLIO-C.md), [Folio D](FOLIO-D.md), [Folio E](FOLIO-E.md), [Folio F](FOLIO-F.md) and each component guide. For TypeScript use the matching type-only declaration in the private development source. Native Element.matches stays intact; no shadow property collision.
+| sashiko-patch-hole-census | cells, selected, mode | outsideCells, holes, holeCount, holeArea, selectedRegion, toggleCell |
+| sashiko-palette-cumulative-remap | counts, selected | totalPopulation, cumulativeCounts, mappedLevels, selectedLevel |
+| sashiko-loom-pair-matching | cells | assignment, pairs, matchingSize, toggleEdge |
+| sashiko-spool-deficit-waterfall | initial, increments, selected | prefixIncrements, levels, minimumInitial, shortfall, firstDeficit, recoveredLevels |
+| sashiko-needle-transition-tally | tokens, selected, from, to | transitionMatrix, matchingSteps, selectedCount |
+| sashiko-fiber-coupon-ledger | weights, enabled, selected, target, witness | distribution, witnesses, witnessCount, selectedWitness |
+
+Each property range/reset and exact algorithm is documented in [Folio A](FOLIO-A.md), [Folio B](FOLIO-B.md), [Folio C](FOLIO-C.md), [Folio D](FOLIO-D.md), [Folio E](FOLIO-E.md), [Folio F](FOLIO-F.md), [Folio G](FOLIO-G.md) and each component guide. For TypeScript use the matching type-only declaration in the private development source. Native Element.matches stays intact; no shadow property collision.
 
 No control executes a supplied string, submits a real form, or accesses remote services. Derived state arrays are defensive snapshots or newly computed arrays. A user-visible output may be rounded while canonical numeric values remain exact. The host should keep its own authoritative data model, form action and accessibility labels consistent with its application.
 
