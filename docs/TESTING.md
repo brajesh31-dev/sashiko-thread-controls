@@ -1,6 +1,6 @@
 # Verification and evidence
 
-Forty-eight implemented and verified live, fixed target240. Hosted strict TypeScript, actual native browser and Pages gates passed through Folios A–H. Independent direct byte-wide HTTP/404 checks remain separately deferred.
+Fifty-four implemented, forty-eight previously verified live, fixed target240. Hosted strict TypeScript, actual native browser and Pages gates passed through Folios A–H; I pending. Independent direct byte-wide HTTP/404 checks remain separately deferred.
 
 ## Local gates
 
@@ -121,3 +121,9 @@ At exact Folio H source `f63c2238bc8ed8011ce6cf3ed283c296e2cf3c34`, [Pages and n
 Independent live interaction: Warp Rectangle Sum Board began sum8, area4. Space on cell16 produced sum11, area16, native second corner15; ArrowLeft changed selected value to0 and sum10. Swapping corners a15/b0 preserved sum10 and area16; native form reset restored sum8/area4. Spool Inversion Witness began nine inversions. Space on Exchange produced eight, with B:1 A:4 and native label order [1,0,2,3,4,5]; the next exchange unavailable. Native reset restored nine and original order.
 
 All four actual open security alert lists were empty; main only, no open PR/issues, 16 topics, website, Discussions and auto-delete confirmed. This evidence-only revision settles static/dynamic gallery status and edition to 48 verified live / fixed target240, cloth study no.08, and corrects all six H standalone labels to Folio H · 43–48. The exact content-versioned gallery entrypoint and native status/edition checks prevent stale or incorrect labeling. Wide independent HTTP byte/custom404 verification remains deferred due host access boundary; no result asserted. No public release, registry or licensing grant.
+
+## Folio H final and I local verification
+
+Exact final H evidence source `f25456811fad9e9ed1470d18cb11ff3b4b08c048` passed [native/Pages](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52432893000) and [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52432893012). Actual settled public gallery48/48 and correct edition A–H/08, standalone headers43/46 and About48 independently confirmed. Independent direct byte-wide HTTP and custom404 checks remain deferred; no result asserted.
+
+Folio I candidate adds six original native instruments, 54 implemented/48 previously verified live, fixed target240. All 561 protected earlier paths remain exact. 55 intended canonical routes. The actual local source-model oracle covers 100,047 independent I state combinations. Hosted native browser, strict TypeScript, Pages and CodeQL verification pending; this is not a distribution or release claim. [I source models](../tests/model-i.mjs), [native fixture](../tests/browser-i.mjs), [types](../tests/types-i.ts). Includes exhaustive 6,561 ternary prefix strings, independent Euler criterion and lexical permutations, separate interval difference-array oracle, expanded quantile multiset, bitmask subsequences and signed splits.
