@@ -1,0 +1,34 @@
+import type {SashikoLoomMissingLinkCertificateElement} from "../controls/sashiko-loom-missing-link-certificate/index.js";
+const e0:SashikoLoomMissingLinkCertificateElement=document.createElement("sashiko-loom-missing-link-certificate");
+e0.matches("sashiko-loom-missing-link-certificate");
+e0.append(document.createElement("span"),"native text");
+import type {SashikoWeftCoverageDepthElement} from "../controls/sashiko-weft-coverage-depth/index.js";
+const e1:SashikoWeftCoverageDepthElement=document.createElement("sashiko-weft-coverage-depth");
+e1.matches("sashiko-weft-coverage-depth");
+e1.append(document.createElement("span"),"native text");
+import type {SashikoThreadWeightedQuantileElement} from "../controls/sashiko-thread-weighted-quantile/index.js";
+const e2:SashikoThreadWeightedQuantileElement=document.createElement("sashiko-thread-weighted-quantile");
+e2.matches("sashiko-thread-weighted-quantile");
+e2.append(document.createElement("span"),"native text");
+import type {SashikoStitchPrefixFailureBoardElement} from "../controls/sashiko-stitch-prefix-failure-board/index.js";
+const e3:SashikoStitchPrefixFailureBoardElement=document.createElement("sashiko-stitch-prefix-failure-board");
+e3.matches("sashiko-stitch-prefix-failure-board");
+e3.append(document.createElement("span"),"native text");
+import type {SashikoMotifSubsequenceCounterElement} from "../controls/sashiko-motif-subsequence-counter/index.js";
+const e4:SashikoMotifSubsequenceCounterElement=document.createElement("sashiko-motif-subsequence-counter");
+e4.matches("sashiko-motif-subsequence-counter");
+e4.append(document.createElement("span"),"native text");
+import type {SashikoSelvedgeBalanceMarkerElement} from "../controls/sashiko-selvedge-balance-marker/index.js";
+const e5:SashikoSelvedgeBalanceMarkerElement=document.createElement("sashiko-selvedge-balance-marker");
+e5.matches("sashiko-selvedge-balance-marker");
+e5.append(document.createElement("span"),"native text");
+e0.value={arcs:[[0,1],[1,0],[0,0],[2,2],[2,1],[1,2]],enabled:Array(6).fill(true),selected:0};const trail:number[]|null=e0.trail;
+e1.value={bands:[[0,1],[1,2],[2,3],[3,4],[4,5],[5,6]],selected:0,unit:0};const depth:number[]=e1.depth;
+e2.value={weights:[0,0,1,2,3,4],selected:0,percentile:0};const quantile:number|null=e2.quantileIndex;
+e3.value={tokens:[0,1,0,1,0,2,0,1],selected:4};const border:number=e3.selectedBorder;
+e4.value={source:[0,1,0,2,1,0,2,1],pattern:[0,1,2],side:"source",selected:0,witness:0};const witness:number[]|null=e4.selectedWitness;
+e5.value={values:[2,-1,1,2,-2,2],selected:0,cut:3};const cuts:number[]=e5.equalCuts;
+// @ts-expect-error readonly derived count
+e4.subsequenceCount=3;
+// @ts-expect-error unsupported side
+e4.value={source:[],pattern:[],side:"other",selected:0,witness:0};
