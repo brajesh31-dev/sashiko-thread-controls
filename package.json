@@ -149,12 +149,36 @@
     "./sashiko-fiber-allocation-exchange": {
       "types": "./controls/sashiko-fiber-allocation-exchange/index.d.ts",
       "default": "./controls/sashiko-fiber-allocation-exchange/index.js"
+    },
+    "./sashiko-patch-hole-census": {
+      "types": "./controls/sashiko-patch-hole-census/index.d.ts",
+      "default": "./controls/sashiko-patch-hole-census/index.js"
+    },
+    "./sashiko-palette-cumulative-remap": {
+      "types": "./controls/sashiko-palette-cumulative-remap/index.d.ts",
+      "default": "./controls/sashiko-palette-cumulative-remap/index.js"
+    },
+    "./sashiko-loom-pair-matching": {
+      "types": "./controls/sashiko-loom-pair-matching/index.d.ts",
+      "default": "./controls/sashiko-loom-pair-matching/index.js"
+    },
+    "./sashiko-spool-deficit-waterfall": {
+      "types": "./controls/sashiko-spool-deficit-waterfall/index.d.ts",
+      "default": "./controls/sashiko-spool-deficit-waterfall/index.js"
+    },
+    "./sashiko-needle-transition-tally": {
+      "types": "./controls/sashiko-needle-transition-tally/index.d.ts",
+      "default": "./controls/sashiko-needle-transition-tally/index.js"
+    },
+    "./sashiko-fiber-coupon-ledger": {
+      "types": "./controls/sashiko-fiber-coupon-ledger/index.d.ts",
+      "default": "./controls/sashiko-fiber-coupon-ledger/index.js"
     }
   },
   "scripts": {
-    "check": "node tests/check-a.mjs && node tests/model-a.mjs && node tests/check-b.mjs && node tests/model-b.mjs && node tests/check-c.mjs && node tests/model-c.mjs && node tests/check-d.mjs && node tests/model-d.mjs && node tests/check-e.mjs && node tests/model-e.mjs && node tests/check-f.mjs && node tests/model-f.mjs",
-    "test": "node tests/browser-a.mjs && node tests/browser-b.mjs && node tests/browser-c.mjs && node tests/browser-d.mjs && node tests/browser-e.mjs && node tests/browser-f.mjs",
-    "typecheck": "tsc --noEmit -p tests/tsconfig-a.json && tsc --noEmit -p tests/tsconfig-b.json && tsc --noEmit -p tests/tsconfig-c.json && tsc --noEmit -p tests/tsconfig-d.json && tsc --noEmit -p tests/tsconfig-e.json && tsc --noEmit -p tests/tsconfig-f.json"
+    "check": "node tests/check-a.mjs && node tests/model-a.mjs && node tests/check-b.mjs && node tests/model-b.mjs && node tests/check-c.mjs && node tests/model-c.mjs && node tests/check-d.mjs && node tests/model-d.mjs && node tests/check-e.mjs && node tests/model-e.mjs && node tests/check-f.mjs && node tests/model-f.mjs && node tests/check-g.mjs && node tests/model-g.mjs",
+    "test": "node tests/browser-a.mjs && node tests/browser-b.mjs && node tests/browser-c.mjs && node tests/browser-d.mjs && node tests/browser-e.mjs && node tests/browser-f.mjs && node tests/browser-g.mjs",
+    "typecheck": "tsc --noEmit -p tests/tsconfig-a.json && tsc --noEmit -p tests/tsconfig-b.json && tsc --noEmit -p tests/tsconfig-c.json && tsc --noEmit -p tests/tsconfig-d.json && tsc --noEmit -p tests/tsconfig-e.json && tsc --noEmit -p tests/tsconfig-f.json && tsc --noEmit -p tests/tsconfig-g.json"
   },
   "devDependencies": {
     "playwright": "1.62.1",
