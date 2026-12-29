@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "maxStageCSSWidth": 450,
+  "runtimeDerivatives": [
+    {
+      "source": "assets/sashiko-g-patch.webp",
+      "sourceSha256": "e52672bb33c78fe7d236bc12d8e848798b4cb4c85c93b5a3effa69d0f6dc2481",
+      "sourceSize": [
+        416,
+        419
+      ],
+      "runtime": "assets/runtime/sashiko-g-patch.webp",
+      "runtimeSha256": "54480406dda10a0b322d74da7d42a571a12099e0ea2a7573741cbff15bb539f2",
+      "runtimeSize": [
+        208,
+        210
+      ],
+      "sourceBytes": 258450,
+      "runtimeBytes": 66190,
+      "filter": "Pillow RGBA LANCZOS; lossless WebP, exact decoded output",
+      "testedDPR2Rectangle": [
+        162,
+        162
+      ],
+      "alphaThreshold128IoU": 0.9998,
+      "alphaMAE": 0.127991,
+      "compositePSNRDarkLight": [
+        47.701,
+        47.467
+      ]
+    },
+    {
+      "source": "assets/sashiko-g-ring.webp",
+      "sourceSha256": "4c3b807d38704023ce1098197cfce7afaece64f378377f3cadd770f5aa4ef57c",
+      "sourceSize": [
+        427,
+        432
+      ],
+      "runtime": "assets/runtime/sashiko-g-ring.webp",
+      "runtimeSha256": "0aa097fe2c0c50da505df909a8bf25ca229bf686fa807eb8a720c58a2ca1cabc",
+      "runtimeSize": [
+        217,
+        220
+      ],
+      "sourceBytes": 119104,
+      "runtimeBytes": 34880,
+      "filter": "Pillow RGBA LANCZOS; lossless WebP, exact decoded output",
+      "testedDPR2Rectangle": [
+        170,
+        170
+      ],
+      "alphaThreshold128IoU": 0.999375,
+      "alphaMAE": 0.207197,
+      "compositePSNRDarkLight": [
+        51.099,
+        49.357
+      ]
+    },
+    {
+      "source": "assets/sashiko-g-swatch.webp",
+      "sourceSha256": "e5720c88922aac119d6bccba30c557f4f51da73a4de8d1ee80c9bc21a8409a24",
+      "sourceSize": [
+        447,
+        425
+      ],
+      "runtime": "assets/runtime/sashiko-g-swatch.webp",
+      "runtimeSha256": "0b5dab3a026c0360ea1c7f113d91daf9a5feb576054c987ffe605da905a8952b",
+      "runtimeSize": [
+        263,
+        250
+      ],
+      "sourceBytes": 257238,
+      "runtimeBytes": 94096,
+      "filter": "Pillow RGBA LANCZOS; lossless WebP, exact decoded output",
+      "testedDPR2Rectangle": [
+        250,
+        125
+      ],
+      "alphaThreshold128IoU": 0.999912,
+      "alphaMAE": 0.133536,
+      "compositePSNRDarkLight": [
+        46.591,
+        46.557
+      ]
+    },
+    {
+      "source": "assets/sashiko-g-connector-tag.webp",
+      "sourceSha256": "20e0dc983425945f4c3b8e9c80bd59a3740c868005203dacef47069ba31b27a7",
+      "sourceSize": [
+        382,
+        215
+      ],
+      "runtime": "assets/runtime/sashiko-g-connector-tag.webp",
+      "runtimeSha256": "51e540d3c551effff9c385163a218a3ce64ed1b95d913a65f8dc95718381c9ec",
+      "runtimeSize": [
+        210,
+        118
+      ],
+      "sourceBytes": 84922,
+      "runtimeBytes": 27494,
+      "filter": "Pillow RGBA LANCZOS; lossless WebP, exact decoded output",
+      "testedDPR2Rectangle": [
+        170,
+        70
+      ],
+      "alphaThreshold128IoU": 0.999342,
+      "alphaMAE": 0.16084,
+      "compositePSNRDarkLight": [
+        50.583,
+        49.51
+      ]
+    },
+    {
+      "source": "assets/sashiko-g-spool.webp",
+      "sourceSha256": "7ebbbec492aed66c2ad6e34903470055c95efc9cb4e1556956c2a3021b528e24",
+      "sourceSize": [
+        347,
+        338
+      ],
+      "runtime": "assets/runtime/sashiko-g-spool.webp",
+      "runtimeSha256": "a71527fe1882ab8fffabda69073c7814845b8e11c872a80cc8766b2a9f77a566",
+      "runtimeSize": [
+        180,
+        175
+      ],
+      "sourceBytes": 145018,
+      "runtimeBytes": 43232,
+      "filter": "Pillow RGBA LANCZOS; lossless WebP, exact decoded output",
+      "testedDPR2Rectangle": [
+        135,
+        135
+      ],
+      "alphaThreshold128IoU": 0.99982,
+      "alphaMAE": 0.191056,
+      "compositePSNRDarkLight": [
+        48.941,
+        48.021
+      ]
+    },
+    {
+      "source": "assets/sashiko-g-pointer.webp",
+      "sourceSha256": "c4aa0bd0168a5ada3f9622beddc2af8428b91604da25da7f80ca86ad5ef0b076",
+      "sourceSize": [
+        380,
+        318
+      ],
+      "runtime": "assets/runtime/sashiko-g-pointer.webp",
+      "runtimeSha256": "ba7ada915333640290d29633fedc78fd35a88a67b426b8967c586c380afca81f",
+      "runtimeSize": [
+        120,
+        100
+      ],
+      "sourceBytes": 89364,
+      "runtimeBytes": 10386,
+      "filter": "Pillow RGBA LANCZOS; lossless WebP, exact decoded output",
+      "testedDPR2Rectangle": [
+        84,
+        80
+      ],
+      "alphaThreshold128IoU": 1.0,
+      "alphaMAE": 0.30119,
+      "compositePSNRDarkLight": [
+        51.134,
+        48.082
+      ]
+    },
+    {
+      "source": "assets/sashiko-g-tile-ring.webp",
+      "sourceSha256": "ac8d9c80677e0535a202decda2484d9ffbb8d1b786224db7837c2b7ddee33e28",
+      "sourceSize": [
+        415,
+        415
+      ],
+      "runtime": "assets/runtime/sashiko-g-tile-ring.webp",
+      "runtimeSha256": "2f203b66d18ebb6e107c407a60badebe78aba6451794dd445896e5510a7fd006",
+      "runtimeSize": [
+        190,
+        190
+      ],
+      "sourceBytes": 268468,
+      "runtimeBytes": 58546,
+      "filter": "Pillow RGBA LANCZOS; lossless WebP, exact decoded output",
+      "testedDPR2Rectangle": [
+        150,
+        150
+      ],
+      "alphaThreshold128IoU": 0.999945,
+      "alphaMAE": 0.134267,
+      "compositePSNRDarkLight": [
+        46.89,
+        46.712
+      ]
+    },
+    {
+      "source": "assets/sashiko-g-tile-stripe.webp",
+      "sourceSha256": "72b1bb21c2711a77dd6fcd989ed227990fa22f45a91e99f09caaf4d40c4594f9",
+      "sourceSize": [
+        407,
+        415
+      ],
+      "runtime": "assets/runtime/sashiko-g-tile-stripe.webp",
+      "runtimeSha256": "e5526318955ac62b01fa54ca21e038d98efbb9dce973d42db5d7ba93145e47a5",
+      "runtimeSize": [
+        186,
+        190
+      ],
+      "sourceBytes": 258332,
+      "runtimeBytes": 56218,
+      "filter": "Pillow RGBA LANCZOS; lossless WebP, exact decoded output",
+      "testedDPR2Rectangle": [
+        150,
+        150
+      ],
+      "alphaThreshold128IoU": 0.999833,
+      "alphaMAE": 0.171956,
+      "compositePSNRDarkLight": [
+        45.918,
+        46.033
+      ]
+    },
+    {
+      "source": "assets/sashiko-g-tile-cross.webp",
+      "sourceSha256": "e8418a5b883cc82b4fade057074bbfbeca1dcbbf20f953190738104a441cd3b6",
+      "sourceSize": [
+        447,
+        415
+      ],
+      "runtime": "assets/runtime/sashiko-g-tile-cross.webp",
+      "runtimeSha256": "49679b739eb6b9aa3863c3f878ed29b1c074a1025f39ec32e8b4b302b1946680",
+      "runtimeSize": [
+        190,
+        176
+      ],
+      "sourceBytes": 278790,
+      "runtimeBytes": 54606,
+      "filter": "Pillow RGBA LANCZOS; lossless WebP, exact decoded output",
+      "testedDPR2Rectangle": [
+        150,
+        150
+      ],
+      "alphaThreshold128IoU": 0.999765,
+      "alphaMAE": 0.165156,
+      "compositePSNRDarkLight": [
+        43.621,
+        43.526
+      ]
+    }
+  ]
+}
