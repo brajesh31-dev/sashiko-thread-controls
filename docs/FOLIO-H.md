@@ -1,6 +1,6 @@
 # Folio H — six original native contracts
 
-Integrated source candidate. Six additional local controls bring the implemented count to 48, 42 previously verified live. Hosted verification pending. Fixed target240.
+Verified live source preview. Six additional local controls bring the implemented and verified live count to48. Fixed target240.
 
 ## [Warp Rectangle Sum Board](../controls/sashiko-warp-rectangle-sum-board/README.md)
 
@@ -42,4 +42,12 @@ See [source model](../tests/model-h.mjs), [native browser fixture](../tests/brow
 
 ## Verification boundary
 
-Folio H candidate adds six original native instruments, 48 implemented/42 previously verified live, fixed target240. All 489 protected earlier paths remain exact. 49 intended canonical routes. The actual local source-model oracle covers 123,263 independent H state combinations. Hosted native browser, strict TypeScript, Pages and CodeQL verification pending; this is not a distribution or release claim.
+Folio H adds six original native instruments, all 48 implemented and verified live, fixed target240. All 489 protected earlier paths remain exact. 49 intended canonical routes. The actual local source-model oracle covers 123,263 independent H state combinations. Hosted native browser, strict TypeScript, Pages and CodeQL verification passed; this is not a distribution or release claim.
+
+## Folio H hosted and independent live evidence
+
+At exact Folio H source `f63c2238bc8ed8011ce6cf3ed283c296e2cf3c34`, [Pages and native verification](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52427549870) passed static checks, strict TypeScript, six actual Chrome viewport/motion jobs (930/390/320 CSS pixels × normal/reduced motion) and official Pages deployment. [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52427549867) passed. Actual public gallery contained all48 articles/link entries, and search returned 1/48.
+
+Independent live interaction: Warp Rectangle Sum Board began sum8, area4. Space on cell16 produced sum11, area16, native second corner15; ArrowLeft changed selected value to0 and sum10. Swapping corners a15/b0 preserved sum10 and area16; native form reset restored sum8/area4. Spool Inversion Witness began nine inversions. Space on Exchange produced eight, with B:1 A:4 and native label order [1,0,2,3,4,5]; the next exchange unavailable. Native reset restored nine and original order.
+
+All four actual open security alert lists were empty; main only, no open PR/issues, 16 topics, website, Discussions and auto-delete confirmed. This evidence-only revision settles static/dynamic gallery status and edition to 48 verified live / fixed target240, cloth study no.08, and corrects all six H standalone labels to Folio H · 43–48. The exact content-versioned gallery entrypoint and native status/edition checks prevent stale or incorrect labeling. Wide independent HTTP byte/custom404 verification remains deferred due host access boundary; no result asserted. No public release, registry or licensing grant.
