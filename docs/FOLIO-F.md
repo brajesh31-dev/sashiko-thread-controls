@@ -1,6 +1,6 @@
 # Folio F — six original native contracts
 
-Integrated source candidate. Six additional local controls bring the implemented collection to 36; thirty previously verified live. Hosted verification pending. Fixed target240.
+Verified live source preview. Six additional original controls bring the implemented and verified live collection to 36. Fixed target240.
 
 ## [Patch Boundary Register](../controls/sashiko-patch-boundary-register/README.md)
 
@@ -42,4 +42,12 @@ See [source model](../tests/model-f.mjs), [native browser fixture](../tests/brow
 
 ## Verification boundary
 
-Folio F candidate adds six original native instruments, 36 implemented/30 previously verified live, fixed target240. All 330 protected earlier component/source/art/demos/types/guide/provenance paths remain exact. 37 intended canonical routes. The actual local source-model oracle covers 108,926 independent F state combinations. Native browser/strict TypeScript and Pages/CodeQL verification for these six is pending. The preview has no distribution, license or registry claim.
+Folio F adds six original native instruments, all 36 implemented and verified live, fixed target240. All 330 protected earlier component/source/art/demos/types/guide/provenance paths remain exact. 37 intended canonical routes. The actual local source-model oracle covers 108,926 independent F state combinations. Native browser/strict TypeScript and Pages/CodeQL verification passed. The preview has no distribution, license or registry claim.
+
+## Folio F hosted and independent live evidence
+
+At exact Folio F source `fe90b27124b72ffea06c61057b224afd4d925fbb`, [Pages and native verification](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52412825681) passed static checks, strict TypeScript, six actual Chrome viewport/motion jobs (930/390/320 CSS pixels × normal/reduced motion) and official Pages deployment. [CodeQL](https://github.com/brajesh31-dev/sashiko-thread-controls/actions/runs/52412825732) passed. The actual public gallery showed all 36/36 controls.
+
+Independent live browser interaction: Patch Boundary Register initial 3 cells/8 exposed edges. Cell6 Space produced 4 cells/8 exposed edges with canonical native marked cells; Mark all produced 16 cells/16 exposed edges; Clear produced 0/0; native reset restored 3/8. Fiber Allocation Exchange initial bins [6,2,4,0], source0/destination3/amount2, total12. Transfer produced [4,2,4,2], total12; Undo restored exact prior value. Selecting source D automatically swapped destination to A; amount2 from empty source rejected with insufficient tokens, bins unchanged, undo disabled, native form valid. Native reset restored source0/destination3/amount2 and original bins.
+
+All four actual open security alert lists were empty; only main remained, no open PRs/issues, 16 topics, website, Discussions and auto-delete confirmed. The evidence-only revision sets static and dynamic gallery labels to 36 verified live / fixed target240 with exact gallery.js content version and existing hosted dynamic-label regressions. Independent direct byte-wide HTTP and exact custom404 checks remain deferred due host access boundary; no result asserted. No release, public registry or licensing grant.
